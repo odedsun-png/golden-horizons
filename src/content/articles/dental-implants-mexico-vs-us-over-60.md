@@ -3,7 +3,7 @@ title: "Dental Implants Over 60: $1,320 in Mexico vs. $4,259 at Aspen Dental —
 category: Healthcare
 slug: dental-implants-mexico-vs-us-over-60
 date: 2026-11-29
-image: https://images.unsplash.com/photo-1615695478392-af177ac550b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNZXhpY28lMjBjb2FzdHxlbnwwfDB8fHwxNzk1OTk1MjQwfDA&ixlib=rb-4.1.0&q=80&w=1080
+image: https://images.unsplash.com/photo-1615695478392-af177ac550b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNZXhpY28lMjBjb2FzdHxlbnwwfDB8fHwxNzk2MDcxMDg4fDA&ixlib=rb-4.1.0&q=80&w=1080
 description: "A Mexico implant and crown from $1,320 vs. a $4,259 U.S. average. Medicare pays $0 for either, so travel and follow-up decide your real savings."
 featured: false
 ---
@@ -104,7 +104,7 @@ Read the state-level entry for your destination, book daytime arrivals, and pric
 
 **What you may give up:** Continuity with a dentist near home, a clear warranty path, and the cost of extra trips. A second round trip can erase most of the savings on one tooth.
 
-![Mexico daily life](https://images.unsplash.com/photo-1585464231875-d9ef1f5ad396?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxNZXhpY298ZW58MHwwfHx8MTc5NjAwMDg5OHww&ixlib=rb-4.1.0&q=80&w=1080)
+![Mexico street scene](https://images.unsplash.com/photo-1585464231875-d9ef1f5ad396?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxNZXhpY298ZW58MHwwfHx8MTc5NjAwMDg5OHww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
@@ -117,7 +117,7 @@ Give yourself a month to turn price ranges into a personal decision.
 - Ask the surgeon for their license number and where complications would be treated, then confirm any hospital accreditation with the issuing body.
 - Read the State Department entry for your destination state and book your travel only after the aftercare plan is in writing.
 
-![Mexico neighborhood](https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNZXhpY298ZW58MHwwfHx8MTc5NjAwMDg5OHww&ixlib=rb-4.1.0&q=80&w=1080)
+![Mexico cityscape](https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNZXhpY298ZW58MHwwfHx8MTc5NjAwMDg5OHww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
