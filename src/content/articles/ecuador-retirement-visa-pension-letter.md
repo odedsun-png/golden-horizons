@@ -1,181 +1,183 @@
 ---
-title: "Ecuador's Retirement Visa for Americans Over 60: What Your Pension Letter Must Show (PARTIAL)"
+title: "Ecuador's Retirement Visa for Americans Over 60: What Your Pension Letter Must Show"
 category: Visa
 slug: ecuador-retirement-visa-pension-letter
 date: 2026-11-29
-image: https://images.unsplash.com/photo-1603854690030-13b18ce2a495?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxFY3VhZG9yJTIwY29hc3R8ZW58MHwwfHx8MTc5NTk5NjE2M3ww&ixlib=rb-4.1.0&q=80&w=1080
-description: "How Ecuador’s Jubilado visa pension threshold works, what documents support it, and what Americans should confirm before applying."
+image: "https://images.unsplash.com/photo-1603854690030-13b18ce2a495?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxFY3VhZG9yJTIwY29hc3R8ZW58MHwwfHx8MTc5NTk5NjE2M3ww&ixlib=rb-4.1.0&q=80&w=1080"
+description: "Ecuador's Jubilado visa needs a foreign pension of three minimum wages: $1,446 now, $1,500 from January 2027. Here's what your pension letter must show."
 featured: false
 ---
 
-# Ecuador's Retirement Visa for Americans Over 60: What Your Pension Letter Must Show (PARTIAL)
+# Ecuador's Retirement Visa for Americans Over 60: What Your Pension Letter Must Show
 
 **Golden Horizons Status:** 🟢 STRONG FIT TO TEST
 
-A retirement visa can turn on one surprisingly ordinary piece of paper: the letter that proves where your monthly pension comes from. For Ecuador’s temporary Jubilado residence visa, the key is not merely having income in the bank. You need to show a qualifying pension from abroad that meets Ecuador’s three–Unified Basic Salary standard, along with a document package that holds together from pension letter to health coverage.
+A retirement visa can turn on one surprisingly ordinary piece of paper: the letter that proves where your monthly pension comes from. For Ecuador's temporary Jubilado visa, having money in the bank isn't enough. You need an official document from the institution paying your pension, and it has to show a monthly amount of at least three Unified Basic Salaries.
 
-> **THE SHORT ANSWER:** Ecuador’s temporary Jubilado residence visa generally requires proof of a monthly pension from abroad equal to three Unified Basic Salaries. With the 2026 SBU listed at $482, that works out to about $1,446 per month. Your pension document, background check, health insurance, passport, and housing evidence all need to meet the instructions of the consulate or Ecuadorian office handling your application.
+> **THE SHORT ANSWER:** Ecuador's Jubilado visa requires a monthly pension from abroad of at least three Unified Basic Salaries (SBU). With the 2026 SBU at $482, that's $1,446 a month. The SBU rises to $500 on January 1, 2027, which lifts the threshold to $1,500. Each dependent adds $250 a month. Your pension certificate must come from the institution that pays it, with an apostille, alongside a criminal-record certificate, a passport, and health insurance that covers Ecuador. Government fees are $320, or half that if you're 65 or older.
 
 ## Retirement Snapshot
 
-**Primary decision:** Whether your pension documentation clearly shows qualifying foreign monthly income for Ecuador’s temporary Jubilado visa.  
-**Best fit:** Retirees with a documented pension from abroad of at least three Unified Basic Salaries per month.  
-**Biggest warning:** The dollar equivalent can change when Ecuador updates the Unified Basic Salary, and document instructions can vary by processing jurisdiction.  
-**Residency:** The Jubilado route is a temporary-residence visa, distinct from a tourist stay and from Ecuador’s Rentista category.  
-**Healthcare:** Health insurance valid in Ecuador for the visa stay is required.  
-**Housing / daily life:** Housing proof is part of the typical document package, but current city-specific living costs require fresh local quotes.
+**Primary decision:** Whether your pension letter shows a qualifying foreign pension, and whether to file before or after the January 2027 increase.
+
+**Best fit:** Retirees drawing a public or private pension from abroad, such as U.S. Social Security, of at least $1,446 a month.
+
+**Biggest warning:** The threshold is written as three minimum wages, not a fixed dollar amount, so it moves every January. Bank statements, rent, and savings don't count as a pension.
+
+**Residency:** The Jubilado visa is a two-year temporary residence, renewable. Permanent residence becomes available after 21 continuous months.
+
+**Healthcare:** You need health insurance, Ecuadorian or foreign, valid for the whole visa period. A foreign policy must state on its face that it covers Ecuador.
+
+**Housing / daily life:** The official checklist doesn't ask for housing proof. Rent and insurance costs are separate from the visa test and need your own quotes.
 
 ## The Letter That Opens the Door
 
-The figure to remember is **three Unified Basic Salaries**, not a pension amount someone recalls from an older online post. With the 2026 SBU reference of $482, the planning threshold is about **$1,446 per month**.
+The key figure is **three Unified Basic Salaries**. The SBU is Ecuador's monthly minimum wage, set each year by the Ministry of Labour. For 2026 it's $482, so the threshold is $1,446 a month. Ecuador uses the U.S. dollar, so the number doesn't drift with exchange rates. It only moves when the SBU is reset. ([Ministry of Labour](https://www.trabajo.gob.ec/despues-de-casi-una-decada-hay-consenso-gobierno-empleadores-y-trabajadores-acuerdan-fijar-el-salario-basico-unificado-de-2026-en-usd-482-no-hay-imposicion-hay-union/))
 
-That is the income benchmark for the Jubilado temporary-residence route. It is not an automatic approval: your pension letter and the rest of the application still have to meet the requirements of the office handling your case.
+That reset is coming. President Noboa signed Executive Decree 538 on November 23, 2026, raising the SBU to $500 from January 1, 2027. Three times $500 is $1,500. The SBU stays at $482 through December 31, 2026. ([Presidency](https://www.comunicacion.gob.ec/el-gobierno-de-daniel-noboa-acoge-el-pedido-de-los-trabajadores-el-salario-basico-subira-a-usd-500/), [Extra](https://www.extra.ec/noticia/economia/salario-basico-500-ecuador-dice-decreto-firmo-daniel-noboa-168720.html))
 
-Your central document is an original pension certificate or letter from abroad. It should make clear that the income is a recurring pension, identify its source, and show the monthly amount. A bank statement may show that money arrived, but it does not replace an official document that explains what the payment is.
+If your pension sits between $1,446 and $1,500, the timing of your filing could matter. I couldn't find guidance on which year's SBU applies to an application filed in December and decided in January. Ask your consulate.
 
-The usual supporting package includes:
+### What the Letter Must Show
 
-- An original pension document from abroad, translated and apostilled or legalized as required.
-- A criminal-background certificate from the country of origin or residence during the preceding five years, also translated and apostilled or legalized as required.
-- A passport valid for at least six months.
-- Health insurance valid in Ecuador for the intended stay.
-- Proof of housing or accommodation.
+The official checklist asks for a document from the competent institution abroad that certifies your monthly pension payment at three SBUs or more. Ecuador's description covers pensions from public or private institutions abroad. The document must be apostilled if the issuing country is in the Hague Apostille Convention, which includes the U.S. ([Ecuador's official procedure page](https://gobec-dev02.gobiernoelectronico.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado))
 
-It is not the romantic part of considering Quito or Cuenca. It is, however, the part that determines whether your plans get off the ground. Ask the office handling your application for its current list before ordering translations or apostilles. A perfectly prepared document for the wrong jurisdiction is still the wrong document.
+Three details trip people up:
+- **It must be a pension, and it must come from abroad.** A pension paid by an Ecuadorian institution doesn't qualify. Rent or investment income belongs to the separate Rentista visa. ([NextSpring](https://nextspring.org/countries/ecuador/residency-retiree))
+- **A bank statement or tax form isn't the document.** The letter has to come from the paying institution. One visa-service guide says a U.S. Social Security benefit verification letter, available through your my Social Security account, is the usual document. It also says letters older than six months get rejected, so check that with your consulate. ([MyEcuadorVisa](https://myecuadorvisa.com/blog/ecuador-pensioner-visa-income-requirement-2026/))
+- **Dependents cost extra.** Each person added to your visa requires another $250 a month of income. A couple needs $1,696 a month in 2026, or $1,750 from 2027. The $250 is a flat amount, so it doesn't change with the SBU. ([NextSpring](https://nextspring.org/countries/ecuador/residency-retiree))
 
-### What Your Pension Letter Needs to Establish
+### The Rest of the File
 
-Think of the pension letter as the document that connects your retirement income to Ecuador’s visa category. It should establish that you receive a recurring pension from abroad and that the monthly amount meets the applicable three-SBU standard.
+Besides the pension letter, the official checklist asks for:
+- A valid passport with at least six months remaining.
+- A recent photo, 5 × 5 cm, in color on a white background.
+- A criminal-record certificate from your home country or any country where you lived in the past five years, translated and apostilled. It counts as valid for 180 days, measured from its issue date to your last entry into Ecuador.
+- Proof of lawful means of support under Ministerial Agreement No. 70.
+- Health insurance valid for the same period as the visa, which for a foreign policy must state that it covers Ecuador.
+- The fee.
 
-For 2026 planning, that reference amount is about $1,446 per month. But the formal rule is expressed in SBUs, so confirm the current SBU figure when you apply. If Ecuador changes the basic salary, the dollar figure attached to the threshold can change with it.
+A federal certificate is accepted if it covers criminal records nationally, so state or county records likely won't do. For Americans, that points to a federal check rather than a local one. Confirm with your consulate. ([Ecuador's official procedure page](https://gobec-dev02.gobiernoelectronico.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado), [NextSpring](https://nextspring.org/countries/ecuador/residency-retiree))
 
-If your income comes from something other than a pension, pause before choosing this category. Ecuador’s Rentista route is separate and is intended for applicants with other stable passive income.
+### Where and How to Apply
 
-### Consulate or Direcciones Zonales?
+The ministry's page describes an online route through its digital services portal and in-person submission at consulates abroad or zonal offices (Direcciones Zonales) in Ecuador. One guide says filing is online only, so check how your consulate wants the file submitted before you start. The visa is issued at either a consulate or a zonal office. ([Ecuador's official procedure page](https://gobec-dev02.gobiernoelectronico.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado), [NextSpring](https://nextspring.org/countries/ecuador/residency-retiree))
 
-Ecuador’s official process materials describe two broad application channels: Ecuadorian embassies or consulates abroad, and zonal immigration offices in Ecuador known as **Direcciones Zonales**.
+### Fees and Validity
 
-Both routes can be available, but the practical details may differ. The consulate serving your jurisdiction may have its own instructions for document handling, while a Direcciones Zonales office may have its own administrative steps. Applying from abroad is not simply a longer tourist visit with extra paperwork, and applying from within Ecuador is not an automatic shortcut.
+Government fees are $50 when you apply and $270 when the visa is granted, for $320 total. Applicants 65 and older get 50% off. A first identity card (cédula) costs another $10. The visa lasts two years. ([Ecuador's official procedure page](https://gobec-dev02.gobiernoelectronico.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado), [NextSpring](https://nextspring.org/countries/ecuador/residency-retiree))
 
-Before you begin gathering documents, confirm which office has jurisdiction over your application and use that office’s current instructions.
+## Staying Long Term: The 90-Day Rule
 
-### Insurance Is Not an Afterthought
-
-A qualifying pension is only one part of the file. Ecuador’s visa guidance also requires health insurance valid in Ecuador for the duration of your stay.
-
-Ask the insurer directly whether the policy applies in Ecuador and whether its period of coverage matches the visa period you seek. The premium will be personal to your policy and circumstances, but it belongs in your relocation planning from the start.
+Permanent residence opens after 21 continuous months on temporary residence, and you must file before your temporary visa expires. NextSpring reports that Reglamento article 84 allows no more than 90 days outside Ecuador across the whole life of the temporary visa, not 90 days a year. A retiree who spends three months abroad each summer could use the entire allowance in year one. Time away doesn't void the visa itself, but it can break the clock toward permanence. Confirm the count with your consulate or an Ecuadorian immigration attorney. ([NextSpring](https://nextspring.org/countries/ecuador/residency-retiree))
 
 ## A Visa Threshold Is Not a Monthly Budget
 
-The Jubilado threshold is an income test, not a promise about what daily life will cost. Meeting the three-SBU benchmark may satisfy one part of the visa requirement, but it does not tell you what you will spend on housing, insurance, groceries, utilities, transportation, or healthcare.
+The Jubilado threshold is an income test, not a promise about what daily life costs. Meeting $1,446 may satisfy the visa, but it doesn't tell you what rent, groceries, utilities, or healthcare will run in Quito, Cuenca, or anywhere else.
 
-Quito and Cuenca are frequent starting points for Americans considering Ecuador. Yet their costs depend on the neighborhood, the lease terms, the kind of apartment you choose, and the way you prefer to live. In Cuenca, for example, housing searches often distinguish **Centro Histórico** from areas such as **El Vergel**. Those names can help you organize a scouting trip, but they are not a substitute for current quotes.
-
-The useful move is straightforward: get real prices before you let a visa threshold shape your expectations. Request current one-bedroom quotes for the lease length and housing style you would actually consider.
-
-### Build Your Own Pre-Move Number
-
-Start with two short-stay housing quotes and two long-term rental quotes in the areas you are considering. Keep them separate. A furnished month of exploration answers a different question than a resident lease.
-
-Then request written health-insurance estimates for coverage valid during the visa period. Add your likely utilities, groceries, transportation, flights, taxes, residency fees, and out-of-pocket healthcare. Only then can you see what remains after the expenses that vary most from one household to another.
-
-The pension threshold may get you to the application stage. Your own quotes tell you whether the life you want is comfortable once you arrive.
+The costs the visa does fix are small: $320 in fees, or $160 at 65 and older. The cost it doesn't publish is the health policy, which is priced by age and recurs every year. NextSpring calls it usually the largest single item. Get written quotes before you let the visa threshold shape your expectations.
 
 ## Practical Comparison
 
 ### Pension threshold
 
-**What the evidence says:**  
-The Jubilado route uses a monthly income threshold of three Unified Basic Salaries. With a 2026 SBU reference of $482, the planning figure is about $1,446 per month.
+**What the evidence says:**
+Three SBUs a month: $1,446 in 2026 and $1,500 from January 1, 2027. Each dependent adds a flat $250.
 
-**What to check next:**  
-Confirm the current SBU value and the three-SBU requirement in the ministerial guidance in force when you apply.
+**What to check next:**
+Ask your consulate which year's SBU applies if your filing straddles January 1.
 
-### Pension documentation
+### Pension letter
 
-**What the evidence says:**  
-An original pension certificate from abroad is part of the standard visa documentation, with translation and apostille or legalization requirements as applicable.
+**What the evidence says:**
+The document must come from the institution abroad that pays your pension, with an apostille, and must certify the monthly amount. A pension paid from inside Ecuador doesn't count.
 
-**What to check next:**  
-Ask the relevant consulate or Direcciones Zonales what the pension letter must state and whether your pension type meets the category’s requirements.
+**What to check next:**
+Request the letter from your pension source and confirm how recent it must be and whether translation is required.
 
-### Application channel
+### Application and fees
 
-**What the evidence says:**  
-Applications may be handled through Ecuadorian consular offices abroad or through Direcciones Zonales in Ecuador.
+**What the evidence says:**
+Fees total $320, half for applicants 65 and older. The visa lasts two years and is filed through the ministry's portal or a consulate.
 
-**What to check next:**  
-Confirm which office has jurisdiction over your application and obtain its current process instructions before preparing documents.
+**What to check next:**
+Confirm with your consulate how it wants the file submitted, and when payment is due.
 
 ### Health insurance
 
-**What the evidence says:**  
-Health insurance valid in Ecuador for the visa stay is required as part of the eligibility package.
+**What the evidence says:**
+Insurance must cover the same period as the visa, and a foreign policy must state on its face that it covers Ecuador. The rules set no minimum coverage amount.
 
-**What to check next:**  
-Request policy documents showing territorial coverage in Ecuador and coverage for the period required by your visa application.
+**What to check next:**
+Get a written quote showing Ecuador coverage and the policy period before you buy.
 
-### Household budget
+### Staying long term
 
-**What the evidence says:**  
-The visa’s income threshold does not establish a universal cost of living in Quito, Cuenca, or any other Ecuadorian city.
+**What the evidence says:**
+Permanent residence opens at 21 continuous months, and absences over 90 days in total across the temporary visa can break continuity, according to NextSpring.
 
-**What to check next:**  
-Gather current housing and insurance quotes for your preferred areas before deciding whether the qualifying income also supports your preferred lifestyle.
+**What to check next:**
+Plan your travel calendar around the 90-day limit, and confirm the count with your consulate.
 
 ## The Trade-Off
 
-The appeal is clarity: Ecuador provides a formal temporary-residence route with a defined pension-income benchmark and a recognizable set of documents to prepare.
+The appeal is clarity. Ecuador offers a formal residence route with a defined pension threshold and a short checklist, and U.S. Social Security can serve as the pension.
 
-The less convenient reality is that the benchmark is tied to the Unified Basic Salary rather than permanently fixed in dollars. Your paperwork also has to work for the specific consulate or Direcciones Zonales office processing it. And even a qualifying pension does not answer the personal question beneath the visa question: what will your preferred version of life in Quito or Cuenca actually cost?
+The less convenient side is that the dollar threshold moves every January, the paperwork has to survive apostille and translation, and the 90-day absence rule is stricter than most retirees expect. Meeting the income test also leaves the lifestyle question open.
 
 ![Ecuador daily life](https://images.unsplash.com/photo-1597091379881-57568496f1ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxFY3VhZG9yJTIwc3RyZWV0JTIwbGlmZXxlbnwwfDB8fHwxNzk1OTkzNzU1fDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Confirm the current Unified Basic Salary and calculate the active three-SBU pension threshold using Ecuador’s latest ministerial guidance.
-2. Ask the Ecuadorian consulate serving your jurisdiction, or the relevant Direcciones Zonales, for its current Jubilado document checklist.
-3. Request pension-letter guidance and confirm whether your pension source is considered a qualifying ongoing pension for this category.
-4. Obtain your criminal-background certificate early, then confirm translation, apostille, or legalization requirements before spending money on document preparation.
-5. Request health-insurance quotes that state coverage is valid in Ecuador for the required visa period.
-6. Collect current one-bedroom housing quotes in Centro Histórico and El Vergel, separating short-stay furnished options from long-term resident leases.
+1. Check your pension against the threshold: $1,446 now, $1,500 from January 1, 2027, plus $250 for each dependent.
+2. Request the pension letter from your paying institution, and ask your consulate how recent it must be.
+3. Order the criminal-record certificate early, then confirm the apostille and translation steps before paying for them.
+4. Call the consulate serving your area and ask how to submit the file and which SBU applies to your filing date.
+5. Get written health-insurance quotes that state Ecuador coverage for the full visa period.
+6. Map a year of travel against the 90-day limit, and price a month of short-term rental in the city you'd try first.
+
+At the end, you'll know whether your pension qualifies and what a real application would cost, before you buy a flight or sign a lease.
 
 ![Ecuador cityscape](https://images.unsplash.com/photo-1611460414660-9b102659991e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxFY3VhZG9yJTIwc3RyZWV0JTIwbGlmZXxlbnwwfDB8fHwxNzk1OTkzNzU1fDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### What is the minimum monthly pension for Ecuador’s Jubilado visa in 2026?
+### What is the minimum monthly pension for Ecuador's Jubilado visa?
 
-The general standard is three Unified Basic Salaries. Using the 2026 SBU reference of $482, that is approximately $1,446 per month. Confirm the current SBU amount before applying because the dollar equivalent can change. ([LatAm Plan](https://latamplan.com/countries/ecuador/residency/retiree))
+Three Unified Basic Salaries: $1,446 a month with the 2026 SBU of $482, rising to $1,500 when the SBU becomes $500 on January 1, 2027. Each dependent adds $250 a month. ([NextSpring](https://nextspring.org/countries/ecuador/residency-retiree))
 
-### Can I apply for the Jubilado visa from Ecuador or must I apply abroad?
+### Can I apply from Ecuador, or must I apply abroad?
 
-Current guidance describes processing through Ecuadorian embassies or consulates abroad and through Direcciones Zonales in Ecuador. The right route depends on your location and the instructions of the office with jurisdiction over your case. ([Gobierno de Ecuador – Jubilado visa procedure](https://gobec-dev02.gobiernoelectronico.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado))
+Both routes exist. The ministry says the visa is issued at zonal offices in Ecuador and at consulates abroad. Applying from inside Ecuador requires a regular migration status, such as a valid visa or tourist permission. ([Ecuador's official procedure page](https://gobec-dev02.gobiernoelectronico.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado), [NextSpring](https://nextspring.org/countries/ecuador/residency-retiree))
 
 ### What documents go with my pension letter?
 
-Typical requirements include the original pension document from abroad, a criminal-background certificate, a valid passport, health insurance, and housing evidence. Translation and apostille or legalization requirements apply to relevant foreign documents. ([Gobierno de Ecuador – Jubilado visa procedure](https://gobec-dev02.gobiernoelectronico.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado))
+A valid passport, a criminal-record certificate (translated and apostilled), a color photo, health insurance covering Ecuador, proof of lawful means of support, and the fee. ([Ecuador's official procedure page](https://gobec-dev02.gobiernoelectronico.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado))
 
 ### Do I need health insurance for the Ecuador retirement visa?
 
-Yes. The visa guidance requires health insurance valid in Ecuador for the intended stay. Check that the policy covers Ecuador and the applicable visa period rather than assuming a travel policy meets the requirement. ([NextSpring](https://nextspring.org/countries/ecuador/residency-retiree))
+Yes. It must be valid for the same period as the visa, and a foreign policy must state that it covers Ecuador. A generic travel policy that doesn't mention Ecuador is a risk. ([NextSpring](https://nextspring.org/countries/ecuador/residency-retiree))
 
 ### Can rental income qualify me for the Jubilado visa?
 
-The Jubilado category centers on pension income from abroad. Ecuador’s Rentista category is a separate route for applicants using other stable passive income, including income sources that are not pensions. ([LatAm Plan](https://latamplan.com/countries/ecuador/residency/retiree))
+No. The Jubilado category requires a pension paid from abroad. Rent and investment income belong to the Rentista category, which has the same $1,446 floor in 2026 and also accepts income earned in Ecuador. ([NextSpring](https://nextspring.org/countries/ecuador/residency-retiree))
 
-## Check Today’s Information Before You Decide
+## Check Today's Information Before You Decide
 
-- [Gobierno de Ecuador – Concesión de visa de residencia temporal jubilado](https://gobec-dev02.gobiernoelectronico.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado)
-- [LatAm Plan – Retiree visa Ecuador](https://latamplan.com/countries/ecuador/residency/retiree)
-- [NextSpring – Residency as a retiree in Ecuador](https://nextspring.org/countries/ecuador/residency-retiree)
+- [Ecuador's official Jubilado visa procedure](https://gobec-dev02.gobiernoelectronico.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado)
+- [Ecuador's visa services portal](https://serviciosdigitales.cancilleria.gob.ec/)
+- [NextSpring: Residency as a retiree in Ecuador](https://nextspring.org/countries/ecuador/residency-retiree)
 
 ## Sources & Verification
 
-- [Gobierno de Ecuador – Concesión de visa de residencia temporal jubilado](https://gobec-dev02.gobiernoelectronico.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado) — official process flow, document categories, and application channels.
-- [LatAm Plan – Retiree visa Ecuador](https://latamplan.com/countries/ecuador/residency/retiree) — the three-SBU threshold and the approximately $1,446 2026 reference figure.
-- [NextSpring – Residency as a retiree in Ecuador](https://nextspring.org/countries/ecuador/residency-retiree) — pension-threshold overview, documentation context, and health-insurance requirement.
-- [UK GOV – Ecuador entry requirements](https://www.gov.uk/foreign-travel-advice/ecuador/entry-requirements) — general Ecuador entry context, separate from residence-visa requirements.
+- [Ecuador's official Jubilado visa procedure](https://gobec-dev02.gobiernoelectronico.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado) — Ministry of Foreign Affairs guide, last updated December 2024: documents, fees, validity, and channels.
+- [NextSpring: Residency as a retiree in Ecuador](https://nextspring.org/countries/ecuador/residency-retiree) — verified November 13, 2026; threshold math, dependents, permanent-residence and absence rules, and application steps.
+- [Ministry of Labour: 2026 SBU](https://www.trabajo.gob.ec/despues-de-casi-una-decada-hay-consenso-gobierno-empleadores-y-trabajadores-acuerdan-fijar-el-salario-basico-unificado-de-2026-en-usd-482-no-hay-imposicion-hay-union/) — 2026 basic salary of $482.
+- [Presidency of Ecuador: $500 SBU for 2027](https://www.comunicacion.gob.ec/el-gobierno-de-daniel-noboa-acoge-el-pedido-de-los-trabajadores-el-salario-basico-subira-a-usd-500/) — announcement of the increase.
+- [Extra: Executive Decree 538](https://www.extra.ec/noticia/economia/salario-basico-500-ecuador-dice-decreto-firmo-daniel-noboa-168720.html) — decree setting $500 from January 1, 2027.
+- [MyEcuadorVisa: pensioner income requirement](https://myecuadorvisa.com/blog/ecuador-pensioner-visa-income-requirement-2026/) — visa-service guide on U.S. benefit letters; commercial source.
+
+Information checked: November 29, 2026
 
 ## Related Golden Horizons Guides
 
@@ -192,4 +194,6 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟢 STRONG FIT TO TEST**
 
-Ecuador’s Jubilado visa suits retirees whose documented foreign pension meets the three-SBU standard and who are prepared to assemble a careful, jurisdiction-specific application. It may frustrate anyone hoping for one permanent dollar figure or a simple bank-balance test. Confirm the current SBU, get the pension letter requirements from the office handling your case, and spend time pricing insurance and housing in the city you intend to try. The strongest first step is not a lease or a flight—it is a document file that gives your plans a solid beginning.
+Ecuador's Jubilado visa suits retirees with a documented foreign pension of at least $1,446 a month, which includes many Americans on Social Security. The paperwork is manageable if you start early, and the checklist is short.
+
+The threshold moves to $1,500 on January 1, 2027, so check which side of that date your filing lands on. Then order the pension letter and background check, price insurance that names Ecuador, and plan your travel around the 90-day absence limit. A clean file is the best first step.
