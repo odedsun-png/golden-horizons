@@ -1,172 +1,147 @@
 ---
-title: "Nursing Home Care in Costa Rica vs. the U.S. for American Retirees: What Monthly Costs, Access, and Medicare Considerations Really Look Like"
+title: "Nursing Home Cost Comparison: Costa Rica vs. U.S. for American Retirees (monthly living costs, 60–75)"
 category: Healthcare
 slug: nursing-home-cost-costa-rica-vs-us
 date: 2026-11-30
-image: https://images.unsplash.com/photo-1674170110772-2fc6b278658e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxDb3N0YSUyMFJpY2ElMjBjb2FzdHxlbnwwfDB8fHwxNzk1OTkzMzU1fDA&ixlib=rb-4.1.0&q=80&w=1080
-description: "Costa Rica elder-care costs vary by facility and services. Learn what to compare with U.S. care, Medicare, residency, and coverage."
+image: https://images.unsplash.com/photo-1536709017021-ce8f99c17e38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxDb3N0YSUyMFJpY2ElMjBjb2FzdHxlbnwwfDB8fHwxNzk2MDYyMjAxfDA&ixlib=rb-4.1.0&q=80&w=1080
+description: "A careful framework for comparing Costa Rica elder-care quotes with U.S. long-term-care benchmarks and residency rules."
 featured: false
 ---
 
-# Nursing Home Care in Costa Rica vs. the U.S. for American Retirees: What Monthly Costs, Access, and Medicare Considerations Really Look Like
+# Nursing Home Cost Comparison: Costa Rica vs. U.S. for American Retirees (monthly living costs, 60–75)
 
-**Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY COSTS
+**Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
 
-> **THE SHORT ANSWER:** Costa Rica may offer private elder-care options that cost less in nominal terms than some U.S. alternatives, but there is no reliable single monthly bill to place beside a U.S. nursing-home quote. Costa Rican residences vary by room type, care level, meals, medical support, and supplies. Medicare generally does not pay for care outside the United States, so the practical comparison starts with detailed facility quotes and your own coverage.
+> **THE SHORT ANSWER:** The U.S. comparison point is the CareScout/Genworth Cost of Care Survey. In Costa Rica, private elder-care charges can vary sharply by room, care level, and what the facility includes. Pensionado residency is often cited as requiring at least $1,000 a month in lifetime pension income; confirm the current rule before building a plan around it.
 
-A monthly price can look reassuring—until you ask what it actually buys. In Costa Rica, one private residence may quote a shared room while another offers a private room with a broader level of support. Neither quote means much until you know who is available overnight, how meals and medications are handled, and what happens when a resident needs hospital care.
+The question is not simply whether Costa Rica costs less. It is whether the monthly quote in front of you pays for the same life—and the same level of care—as the U.S. alternative.
 
-The U.S. comparison has its own hard line: Medicare generally does not pay for care received outside the United States. That rule, reflected in Medicare.gov guidance, means a move to Costa Rica for future care cannot rest on a Medicare card alone. The question is not simply whether care may cost less. It is whether you can arrange the right care, legally stay, and pay for the parts that a monthly facility rate does not cover.
+A private room, meals, help with daily routines, medication handling, overnight staffing, medical supervision, transportation: each can change a facility’s price. Families often discover that the lowest-looking number is also the least complete. Start with the care your parent or spouse actually needs, then make the monthly bills speak the same language.
 
 ## Retirement Snapshot
 
-**Primary decision:** Whether a Costa Rican private residence can provide the level of long-term support needed at a clearly defined monthly price.  
+**Primary decision:** Whether a Costa Rica elder-care quote provides care and services genuinely comparable to a U.S. long-term-care benchmark.  
+**Best fit:** Retirees and families willing to compare written, service-by-service quotes before considering a move or care arrangement.  
+**Biggest warning:** There is no single nationwide Costa Rica nursing-home price that fairly matches a U.S. national median across room types and care needs.  
+**Residency:** Pensionado residency is commonly described as requiring $1,000 per month in lifetime pension income; confirm current requirements with Costa Rica’s immigration authorities.  
+**Healthcare:** Residents enrolled in Costa Rica’s CCSS public system can use clinics and hospitals, while private elder-care facilities can package services very differently.  
+**Housing / daily life:** In residential care, apartment rent is beside the point. What matters is whether the monthly facility quote covers the room, meals, staffing, supervision, medications, transportation, and the care level you need.
 
-**Best fit:** Retirees and families willing to compare several private-care contracts, confirm residency and insurance arrangements, and keep a U.S. care alternative in view.  
+## What a Costa Rica Monthly Quote Really Has to Cover
 
-**Biggest warning:** A shared room, a private room, and a full-care arrangement may be priced very differently—and the list of included services is not standardized.  
+A Costa Rica elder-care quote may look refreshingly simple at first glance. But the monthly figure only becomes meaningful once you know what sits behind it.
 
-**Residency:** Retirement-residency routes exist, but requirements and procedures should be confirmed with the Costa Rica consulate serving the applicant’s home jurisdiction.  
+Private facilities can differ by room type, level of assistance, medical supervision, and the services folded into the monthly charge. One quote may cover lodging and meals; another may include round-the-clock staffing, medication management, transportation, or higher-acuity support. Those are not minor details when care needs change.
 
-**Healthcare:** Costa Rica’s public healthcare system and private long-term-care residences are separate arrangements. Medicare generally does not pay for care abroad.  
+The U.S. side has its own moving parts, but families commonly use the CareScout/Genworth Cost of Care Survey as a national reference for long-term-care settings, including nursing-home care. Treat it as a starting point rather than a promise from a particular community, then match it to the same care level you are considering in Costa Rica.
 
-**Housing / daily life:** A private residence is a care contract, not ordinary long-term housing. Room type, supervision, meals, supplies, and medical support need to be listed in writing.  
+**What's included:** Ask whether the quote covers the room, meals, care staff, medical supervision, medication handling, transportation, activities, and staff availability.
 
-**Safety:** Relocation planning should include a current, region-specific safety review along with the care evaluation.
+**Not included:** Do not assume a monthly quote covers medications, specialist services, hospital care, personal supplies, excursions, insurance, family travel, or care beyond the stated level.
 
-## What a Costa Rican Private-Care Quote Actually Needs to Cover
+Prices are often set locally in colones, so request the original written quote, its validity date, and a dated exchange-rate reference before converting it to U.S. dollars. The conversion matters, but the care details matter first.
 
-Costa Rica does not offer one national nursing-home price list. Private residencias can vary widely by room type and the level of support included, so a lower-looking rate may reflect a different care arrangement—not a better bargain.
+## Healthcare, Residency, and the Fine Print That Changes the Decision
 
-A shared room, a private room, and a package with more complete support can each carry very different terms. The monthly number matters, of course. But it is only the beginning of the conversation.
+Do not assume Medicare will fund a Costa Rica residential-care arrangement. Review current Medicare coverage guidance before treating it as part of an elder-care funding plan abroad.
 
-**What's included:** Ask whether the quoted monthly amount covers the room, meals, personal care, overnight staffing, medication support, medical appointments, diapers or other supplies, laundry, and transportation.
+Costa Rica’s public healthcare system, the Caja Costarricense de Seguro Social (CCSS), provides clinic and hospital access for residents enrolled in the system. Pensionado residents are typically required to enroll, with contributions based on reported income. That can be an important part of a wider care plan, but it does not mean a private elder-care residence or its particular package is covered.
 
-**Not included:** Do not assume that specialist visits, medications, hospital care, emergency transport, personal supplies, private insurance, or added care hours are part of the residence’s monthly price.
+For Americans looking beyond a brief exploratory stay, the Pensionado route is often cited as requiring at least $1,000 per month in lifetime pension income. Use that figure to begin the conversation, not to make a final eligibility decision. Documentation requirements and local interpretation can change.
 
-That distinction is the heart of the Costa Rica-versus-U.S. comparison. You will need to compare each private-residence contract carefully because pricing is less standardized from one residence to the next.
+The practical work is less glamorous than comparing brochures, but it protects you from a costly mismatch:
 
-Independent in-home support is another path to consider. Reporting on Costa Rica’s aging economy has cited domestic caregiver support at around a monthly level in local currency, though duties, hours, and supervision vary widely. That may suit someone who needs help at home, but it is not the same as a staffed residence with ongoing supervision or medical coordination.
-
-Before comparing any option with a U.S. nursing-home arrangement, define the care you need. If the decision involves a clinical condition or changing level of support, ask your doctor what type of care and supervision would be appropriate. Then ask each residence whether it can provide that care consistently.
-
-## Medicare Is Not a Payment Plan for Care in Costa Rica
-
-The U.S. side of this decision begins with a rule, not a price: Medicare generally does not pay for care outside the United States. That comparison point comes from Medicare.gov, and it matters more than a broad U.S. cost estimate when you are considering long-term care abroad.
-
-A Medicare card should not be treated as payment for a Costa Rican private residence, hospital stay, or ongoing elder-care arrangement. Some private U.S. plans may have different international terms, but coverage varies by plan. Emergency coverage abroad is not the same thing as coverage for ongoing residential elder care.
-
-Costa Rica’s public system, known as CCSS, provides public hospital and clinic care through a framework separate from private elder-care residences. A residence may help coordinate appointments or transfers, but its monthly contract is not public healthcare coverage. Access to public care can depend on residency and insurance arrangements.
-
-This is where the calculation changes. A facility quote may appear manageable, yet the larger plan must account for insurance, medical care outside the residence, and the practical rules that govern access. Get written confirmation from your insurer before you make assumptions about overseas benefits.
-
-## Safety and Residency: The Parts of the Plan That Do Not Fit on an Invoice
-
-A private residence can accept a prospective client without establishing that person’s long-term right to remain in Costa Rica. Retirement-residency pathways exist, but the applicable requirements can vary by jurisdiction and change over time.
-
-Confirm the current process with the Costa Rica consulate serving your home jurisdiction. Ask about documentation, insurance arrangements, and timing before you treat a residence quote as a permanent plan.
-
-Safety is also local. As you review facilities, gather current regional information and ask practical questions: How far would relatives need to travel? How are hospital transfers arranged? Who is contacted in an emergency? What transportation does the residence use?
-
-These are not dramatic questions. They are the questions that make a care arrangement workable after the first month.
+- Request written quotes from several facilities for the same defined level of care.
+- Ask what changes the price: private versus shared room, assistance needs, overnight staffing, and medical supervision.
+- Confirm Pensionado requirements with Costa Rica’s immigration authority before assuming a care plan can double as a residency plan.
+- Ask CCSS directly how enrollment obligations fit alongside private residential care.
+- Compare Costa Rica quotes with the current CareScout/Genworth benchmark for an equivalent service level.
 
 ## Practical Comparison
 
-### Facility package and room type
+### Start with an apples-to-apples monthly bill
 
-**What the evidence says:** Costa Rican private residences can differ substantially between shared rooms, private rooms, and more comprehensive care packages. There is no standardized national monthly basket.
+**What the evidence says:** The CareScout/Genworth Cost of Care Survey provides U.S. national medians for long-term-care settings. In Costa Rica, private elder-care charges vary by room type, care level, and services included, so a single monthly figure does not describe every facility.
 
-**What to check next:** Request itemized quotes from several residences and compare room type, supervision, meals, personal care, supplies, and emergency procedures line by line.
+**What to check next:** Request dated written quotes from two or three Costa Rican facilities for the same room type and defined care level.
 
-### Medicare and insurance
+### The services behind the number matter most
 
-**What the evidence says:** Medicare generally does not pay for care outside the United States. Private U.S. plans and international coverage vary by plan.
+**What the evidence says:** A lower-looking Costa Rica quote may not include the same staffing, medications, transportation, or supervision as a U.S. comparison. Room type and level of care can change the monthly charge.
 
-**What to check next:** Ask your insurer for written confirmation of overseas benefits and whether ongoing residential care is covered.
+**What to check next:** Request a line-by-line list covering lodging, meals, care staff, medical supervision, medications, transport, activities, and 24-hour availability.
 
-### Public care versus private residence
+### Residency begins with a $1,000 monthly income question
 
-**What the evidence says:** CCSS public healthcare and private elder-care residences are separate systems with different access and payment structures.
+**What the evidence says:** Costa Rica’s Pensionado route is commonly cited as requiring $1,000 per month in lifetime pension income. Residents are typically required to enroll in CCSS, with contributions based on reported income.
 
-**What to check next:** Ask the residence how it coordinates clinic visits, hospital transfers, prescriptions, and emergency care.
+**What to check next:** Confirm the current Pensionado threshold, required documentation, and CCSS enrollment process with Costa Rica’s immigration and health authorities.
 
-### Residency status
+### Build a separate long-term-care funding plan
 
-**What the evidence says:** Costa Rica has retirement-residency pathways, but the applicable process depends on the applicant’s jurisdiction and current rules.
+**What the evidence says:** The CareScout/Genworth survey remains a common U.S. benchmark for the underlying cost of long-term care. Review current Medicare guidance before treating benefits as funding for residential elder care abroad.
 
-**What to check next:** Confirm the current requirements with the Costa Rica consulate serving your area before relying on a long-term placement plan.
-
-### In-home support
-
-**What the evidence says:** Independent caregiver support may be available at a lower cost than a facility arrangement, but it is not the same as a staffed residential-care package.
-
-**What to check next:** Define the needed hours, tasks, overnight supervision, and medical coordination before comparing an in-home arrangement with a residence.
+**What to check next:** Review your current Medicare guidance and ask a benefits professional how your coverage handles long-term-care-related services.
 
 ## The Trade-Off
 
-Costa Rica may open the door to private elder-care arrangements that appear less expensive than some U.S. alternatives and may feel more individualized. But the lower-looking number is not the finish line.
+Costa Rica may offer lower private elder-care costs for some levels of care, along with a residency pathway and public healthcare access for enrolled residents. That possibility is worth exploring.
 
-What you give up is predictability. There is no simple nationwide rate sheet, no automatic Medicare fit, and no one-stop arrangement for care, coverage, and residency. You will need to compare contracts, ask direct questions, and be prepared for the answers to differ from one provider to the next.
+But the trade-off is complexity. You may give up the comfort of a neat, one-line comparison and need to work through care standards, insurance coverage, language, residency requirements, and the practical reality of family logistics. If a loved one needs more help next year, ask now how that changes both the care plan and the bill.
 
-![Costa Rica neighborhood](https://images.unsplash.com/photo-1759934512883-e4403b0c02bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxDb3N0YSUyMFJpY2ElMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTU5OTMzNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080)
+![Costa Rica daily life](https://images.unsplash.com/photo-1759934512883-e4403b0c02bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxDb3N0YSUyMFJpY2ElMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTYwNTcyNTB8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Request written quotes from three Costa Rican private residencias: one shared-room option, one private-room option, and one package that includes more comprehensive care.  
+- Contact two or three Costa Rican elder-care facilities and request dated quotes for the same defined care level, such as a private room with full assistance.
+- Ask every facility for a written breakdown of lodging, meals, medical supervision, medications, transportation, activities, and overnight staffing.
+- Ask how the quote changes if care needs increase; do not assume one price covers every level of assistance.
+- Confirm Pensionado residency requirements, including the commonly cited $1,000 monthly lifetime-pension threshold, with Costa Rica’s immigration authority.
+- Ask CCSS about enrollment requirements and how public-system access works for a Pensionado resident using private elder care.
+- Retrieve the latest CareScout/Genworth benchmark and compare it only with a Costa Rica quote offering equivalent services.
+- Ask each facility how hospital transfers, emergency contacts, family visits, and communication with relatives are handled.
 
-2. Ask every residence for an itemized list of what is included and excluded, plus the date on which its quoted rate would take effect.  
-
-3. Compare supervision, meals, personal care, medication support, supplies, medical coordination, and emergency procedures—not just room price.  
-
-4. Contact your Medicare or private-plan administrator and ask for written clarification of overseas coverage, including ongoing residential care.  
-
-5. Confirm how CCSS access would work for a hypothetical retiree using international health coverage and considering residency.  
-
-6. Contact the Costa Rica consulate serving your home jurisdiction to verify the current retirement-residency process before treating a facility quote as a long-term plan.  
-
-![Costa Rica daily life](https://images.unsplash.com/photo-1759544351075-caef300775df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxDb3N0YSUyMFJpY2ElMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTU5OTMzNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080)
+![Costa Rica neighborhood](https://images.unsplash.com/photo-1759544351075-caef300775df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxDb3N0YSUyMFJpY2ElMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTYwNTcyNTB8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### Do Costa Rica private residencias publish monthly prices with included services?
+### What is the Costa Rica Pensionado income threshold?
 
-Some private-care discussions provide ranges, but included services are not standardized between facilities. A shared room, private room, and higher-support package can have very different terms. Request an itemized contract rather than relying on a headline price. ([Costa Rica Mayor](https://costaricamayor.com/quiero-cuidar-a-mi-mama-pero-tambien-quiero-vivir-mi-vida-que-dice-la-ley-sobre-el-cuido-de-los-padres-en-costa-rica/?utm_source=openai))
+The Pensionado route is commonly cited as requiring $1,000 per month in lifetime pension income. Rules and interpretation can change, so confirm the current requirement with Costa Rica’s immigration authority before making plans around that figure. ([The Costa Rica List](https://thecostaricalist.com/article/costa-rica-pensionado-visa-guide-for-retirees))
 
-### Can I directly compare a Costa Rican residence with a U.S. nursing home?
+### Must Pensionado residents enroll in CCSS?
 
-Only after matching the care provided. Compare room type, staffing, meals, personal assistance, medication support, supplies, medical coordination, and emergency arrangements. A lower monthly quote is not automatically a like-for-like comparison. ([Costa Rica Mayor](https://costaricamayor.com/quiero-cuidar-a-mi-mama-pero-tambien-quiero-vivir-mi-vida-que-dice-la-ley-sobre-el-cuido-de-los-padres-en-costa-rica/?utm_source=openai))
+Pensionado residents are typically required to enroll in Costa Rica’s CCSS public healthcare system, with contributions based on reported income. Confirm the current enrollment process and contribution calculation before relying on public-system access. ([Settled Overseas](https://settledoverseas.com/costa-rica/))
 
-### Does Medicare pay for elder care while living in Costa Rica?
+### Do private Costa Rican elder-care facilities have fixed monthly rates?
 
-Medicare generally does not pay for care received outside the United States. Coverage from private U.S. plans varies, so obtain written confirmation from your insurer before assuming a Costa Rican care arrangement is covered. ([Medicare.gov](https://www.medicare.gov))
+Facilities can publish or provide monthly prices, but rates vary by room type, care level, and included services. Request a dated quote with explicit inclusions rather than relying on a broad national estimate. ([Ticot Times](https://ticotimes.net/2026/07/03/elder-care-costa-rica))
 
-### Are retirement-residency visas available for Americans in Costa Rica?
+### What U.S. benchmark should families use?
 
-Costa Rica has retirement-residency pathways, but requirements should be confirmed with the Costa Rica consulate responsible for your home jurisdiction. A private-care placement does not by itself establish residency eligibility. ([Estado de la Nación 2025](https://estadonacion.or.cr/wp-content/uploads/2025/11/ESTADO-NACION-2025-WEB.pdf))
-
-### How does Costa Rica’s public healthcare system relate to private elder-care facilities?
-
-CCSS public healthcare is separate from private elder-care residences. A private residence may have its own approach to care coordination, while public-system access and costs depend on the individual’s status and coverage arrangements. Ask the facility how it handles clinic visits, hospital transfers, and emergencies. ([Meridian Residency](https://meridianresidency.com/healthcare-costa-rica-expats?utm_source=openai))
+The CareScout/Genworth Cost of Care Survey is a commonly used U.S. benchmark for long-term-care costs and national medians. Use the latest edition, then compare it with Costa Rica quotes only after matching the care level and included services. ([Kiplinger](https://www.kiplinger.com/retirement/planning-for-care-if-you-can-no-longer-care-for-yourself))
 
 ## Check Today’s Information Before You Decide
 
+- [What Private Elder Care Really Costs in Costa Rica](https://ticotimes.net/2026/07/03/elder-care-costa-rica)
+- [Costa Rica Cost of Living 2026](https://www.riotimesonline.com/costa-rica-cost-of-living)
+- [Move to Costa Rica: Pensionado, Costs & Healthcare](https://settledoverseas.com/costa-rica/)
+- [Pensionado Visa Guide for Retirees](https://thecostaricalist.com/article/costa-rica-pensionado-visa-guide-for-retirees)
 - [Medicare.gov](https://www.medicare.gov)
-- [Estado de la Nación 2025](https://estadonacion.or.cr/wp-content/uploads/2025/11/ESTADO-NACION-2025-WEB.pdf)
-- [Costa Rica Mayor: Private Elder-Care Discussion](https://costaricamayor.com/quiero-cuidar-a-mi-mama-pero-tambien-quiero-vivir-mi-vida-que-dice-la-ley-sobre-el-cuido-de-los-padres-en-costa-rica/?utm_source=openai)
-- [El Financiero: Aging and Household Economics in Costa Rica](https://www.elfinancierocr.com/economia-y-politica/envejecimiento-y-economia-ingresos-de-los-hogares/ODRMI3D3VFFCXE2AFTD57STLLQ/story/?utm_source=openai)
 
 ## Sources & Verification
 
-- [Medicare.gov](https://www.medicare.gov) — Medicare coverage context for care received outside the United States.
-- [Estado de la Nación 2025](https://estadonacion.or.cr/wp-content/uploads/2025/11/ESTADO-NACION-2025-WEB.pdf) — Costa Rica’s aging-population pressures, care models, and public-private care context.
-- [Costa Rica Mayor: Private Elder-Care Discussion](https://costaricamayor.com/quiero-cuidar-a-mi-mama-pero-tambien-quiero-vivir-mi-vida-que-dice-la-ley-sobre-el-cuido-de-los-padres-en-costa-rica/?utm_source=openai) — Private-residence pricing variability and distinctions between care arrangements.
-- [El Financiero: Aging and Household Economics in Costa Rica](https://www.elfinancierocr.com/economia-y-politica/envejecimiento-y-economia-ingresos-de-los-hogares/ODRMI3DFFCXE2AFTD57STLLQ/story/?utm_source=openai) — Affordability pressures and independent caregiver-cost context.
+- [Ticot Times: What Private Elder Care Really Costs in Costa Rica](https://ticotimes.net/2026/07/03/elder-care-costa-rica) — variation in private elder-care pricing by room type, care level, and included services.
+- [Settled Overseas: Move to Costa Rica: Pensionado, Costs & Healthcare](https://settledoverseas.com/costa-rica/) — general Pensionado residency and CCSS enrollment context.
+- [The Costa Rica List: Pensionado Visa Guide for Retirees](https://thecostaricalist.com/article/costa-rica-pensionado-visa-guide-for-retirees) — commonly cited Pensionado income threshold for retirees.
+- [Kiplinger: Planning for Care if You Can No Longer Care for Yourself](https://www.kiplinger.com/retirement/planning-for-care-if-you-can-no-longer-care-for-yourself) — context on CareScout/Genworth long-term-care cost benchmarks.
+- [Riotimes Online: Costa Rica Cost of Living 2026](https://www.riotimesonline.com/costa-rica-cost-of-living) — general Costa Rica cost context and limitations of broad expat budget estimates.
 
 ## Related Golden Horizons Guides
 
 - [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
 - [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans)
+- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
 - [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
@@ -175,8 +150,6 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 ## Final Verdict
 
-**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY COSTS**
+**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY HEALTHCARE**
 
-Costa Rica is worth a close look for families exploring private long-term elder care, especially if they are open to individualized arrangements rather than a familiar U.S.-style package. It will frustrate anyone who wants one dependable monthly number, automatic Medicare coverage, and a settled residency path before making calls.
-
-The practical next step is a month of careful comparison: gather detailed residence quotes, ask what happens when care needs change, confirm what insurance will not pay, and verify residency requirements. The right choice is not the one with the lowest-looking rate. It is the one that can still work when ordinary care becomes more complicated.
+Costa Rica may offer lower private elder-care costs for some care levels than a U.S. long-term-care arrangement, but the decision cannot be reduced to one national monthly bill. It fits families prepared to compare written quotes, ask hard questions about what happens when care needs rise, and confirm residency and CCSS obligations before moving forward. The right test is simple: find out whether the care on paper is the care your family would want on an ordinary day.

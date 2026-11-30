@@ -104,7 +104,7 @@ Read the state-level entry for your destination, book daytime arrivals, and pric
 
 **What you may give up:** Continuity with a dentist near home, a clear warranty path, and the cost of extra trips. A second round trip can erase most of the savings on one tooth.
 
-![Mexico clinic street scene](https://images.unsplash.com/photo-1585464231875-d9ef1f5ad396?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxNZXhpY298ZW58MHwwfHx8MTc5NjAwMDg5OHww&ixlib=rb-4.1.0&q=80&w=1080)
+![Mexico daily life](https://images.unsplash.com/photo-1585464231875-d9ef1f5ad396?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxNZXhpY298ZW58MHwwfHx8MTc5NjAwMDg5OHww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
@@ -117,7 +117,7 @@ Give yourself a month to turn price ranges into a personal decision.
 - Ask the surgeon for their license number and where complications would be treated, then confirm any hospital accreditation with the issuing body.
 - Read the State Department entry for your destination state and book your travel only after the aftercare plan is in writing.
 
-![Mexico clinic neighborhood scene](https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNZXhpY298ZW58MHwwfDB8fHwxNzk2MDAwODk4fDA&ixlib=rb-4.1.0&q=80&w=1080)
+![Mexico neighborhood](https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNZXhpY298ZW58MHwwfHx8MTc5NjAwMDg5OHww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
