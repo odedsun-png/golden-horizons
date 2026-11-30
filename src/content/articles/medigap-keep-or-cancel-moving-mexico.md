@@ -1,5 +1,5 @@
 ---
-title: "Medigap and Moving to Mexico: Keep Paying or Cancel?"
+title: "Moving to Mexico? Don't Cancel Medigap Until You Ask These 5 Questions"
 category: Healthcare
 slug: medigap-keep-or-cancel-moving-mexico
 date: 2026-11-23
@@ -8,7 +8,7 @@ description: "Medigap pays 80% of foreign emergencies up to $50,000 for life, bu
 featured: false
 ---
 
-# Medigap and Moving to Mexico: Keep Paying or Cancel?
+# Moving to Mexico? Don't Cancel Medigap Until You Ask These 5 Questions
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
 
