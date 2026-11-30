@@ -1,159 +1,163 @@
 ---
-title: "Dental Implants for Americans Over 60: Mexico vs. U.S. Prices — what a realistic retiree should know"
+title: "Dental Implants for Americans Over 60: Mexico vs. U.S. prices (costs, coverage, and decision criteria)"
 category: Healthcare
 slug: dental-implants-mexico-vs-us-over-60
-date: 2026-11-29
+date: 2026-11-30
 image: https://images.unsplash.com/photo-1615695478392-af177ac550b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNZXhpY28lMjBjb2FzdHxlbnwwfDB8fHwxNzk1OTk1MjQwfDA&ixlib=rb-4.1.0&q=80&w=1080
-description: "Mexico’s implant prices can be far lower than U.S. prices, but retirees should compare components, travel, follow-up, and coverage."
+description: "A practical look at Mexico and U.S. dental implant price ranges, Medicare limits, package details, and follow-up planning."
 featured: false
 ---
 
-# Dental Implants for Americans Over 60: Mexico vs. U.S. Prices — what a realistic retiree should know
+# Dental Implants for Americans Over 60: Mexico vs. U.S. prices (costs, coverage, and decision criteria)
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY COSTS
 
-A dental implant can look like a straightforward purchase until you ask one essential question: does that number include the tooth you will actually leave with? The implant, abutment, and crown are separate parts of one restoration, and they can make a striking difference to a quote.
+> **THE SHORT ANSWER:** Original Medicare generally does not cover routine dental implants, so this is usually an out-of-pocket decision on either side of the border. Mexico clinic and broker listings from 2025–2026 commonly show roughly $600–$3,000 per implant. This article does not use a nationwide U.S. price benchmark; request an itemized U.S. quote for the same treatment plan before comparing it with a Mexico quote. Grafts, anesthesia, crowns, travel, lodging, and follow-up can change the final bill.
 
-For Americans over 60, Mexico’s lower published prices deserve a close look. But the real decision is not Mexico versus the United States in the abstract. It is whether a complete treatment plan, travel schedule, follow-up arrangement, and warranty still make financial and medical sense for you.
+The first surprise is not that Mexico may cost less. It is that Medicare usually will not settle the question for you. For many Americans over 60, a dental implant is paid for personally whether it is done near home or during a treatment stay in Mexico.
 
-> **THE SHORT ANSWER:** Published 2026 pricing commonly puts a single implant package—including implant, abutment, and crown—at roughly $850–$1,500 in Mexico City or the Cancún region, versus about $3,000–$6,000 in many U.S. clinics. That sticker-price gap is meaningful, but flights, lodging, multiple visits, follow-up care, and warranty terms can change the personal calculation.
+That makes the real question more practical: when a Mexican clinic advertises a lower figure, are you comparing the same treatment, the same materials, and the same plan for care after you return home?
 
 ## Retirement Snapshot
 
-**Primary decision:** Decide whether Mexico’s lower implant package prices still leave meaningful savings after travel, follow-up care, and possible repeat visits.  
+**Primary decision:** Does a lower advertised implant price in Mexico still make sense after travel, treatment stages, and follow-up care are included?  
 
-**Best fit:** A retiree who can compare written treatment plans, travel without rushing recovery, and arrange post-procedure care before leaving home.  
+**Best fit:** You are comfortable requesting detailed written quotes, comparing the same treatment components, and planning for aftercare before the procedure.  
 
-**Biggest warning:** A low quote is not a full comparison unless it clearly includes the implant, abutment, crown, follow-up visits, and warranty terms.  
+**Biggest warning:** A quoted “implant” may not include the abutment, crown, bone grafting, anesthesia, or follow-up visits.  
 
-**Healthcare:** Medicare generally does not cover routine dental implants. Private dental-plan coverage varies and is often limited.  
+**Residency:** A treatment visit and legal long-term residence are different matters. Confirm current Mexican entry and residency rules directly before planning an extended stay.  
 
-**Safety:** Mexico travel advisories vary by destination and can change; check current U.S. State Department guidance for the specific city under consideration.
+**Healthcare:** Original Medicare generally excludes routine dental implants, except in limited circumstances tied to a covered procedure. Medicare Advantage dental benefits vary by plan.  
 
-## What a Complete Implant Price Needs to Include
+## What an Implant Price Really Has to Cover
 
-The word “implant” can hide a great deal. A complete single-tooth restoration commonly includes the implant itself, the abutment that connects it to the visible tooth, and the crown. If a quote covers only one of those pieces, the lowest number on the page may not be the lowest final bill.
+Mexico clinic pages, medical-tourism brokers, and price guides commonly publish figures of roughly **$600–$3,000 per implant**. That wide range comes from real differences: the city, the clinic, the implant system, and—most important—what the listed price includes. [Aurum Dental Mexico’s 2026 guide](https://www.aurumdental.mx/dental-implants-cost-mexico/) and [Bookimed’s 2026 listings](https://us-uk.bookimed.com/clinics/country%3Dmexico/procedure%3Ddental-implant/cost/) illustrate the variation.
 
-Published 2026 pricing commonly places a full single-tooth package in Mexico City or the Cancún region at about **$850–$1,500**. Many U.S. clinics commonly quote about **$3,000–$6,000** per tooth for comparable components, although prices can shift with the provider, region, implant brand, and treatment plan.
+No single nationwide U.S. price benchmark is used here. U.S. clinic price lists and consumer guides vary by treatment components, implant system, grafting needs, and crown type. Request an itemized quote from a U.S. dental office for the same treatment plan before deciding whether a Mexico listing represents a meaningful saving.
 
-That difference is substantial enough to merit a careful comparison. Even the upper end of the Mexican published range can fall below the lower end of many U.S. quotes. Medical-tourism comparison sites often describe Mexican per-tooth prices as 60%–70% lower, but those broad estimates are not a guarantee of what your own treatment will cost.
+The comparison becomes useful only when both quotes describe the same work.
 
-Larger treatment plans can widen the dollar gap. Some Mexican bundled offers for All-on-4 or full-arch care list roughly **$9,000–$14,000 per arch**, while published U.S. totals are generally higher. Yet a full-arch plan also brings more appointments, more recovery planning, and more reason to know exactly who will handle an adjustment or complication.
+**Mexico reported price range:** Roughly **$600–$3,000 per implant**, based on 2025–2026 clinic and broker listings.  
 
-The useful comparison is not “cheap versus expensive.” It is one written treatment plan beside another, with the tooth count, implant system, abutment, crown, imaging, follow-up visits, warranty, and any preparatory work clearly stated.
+**U.S. price comparison:** Request an itemized quote for the same treatment plan; no single nationwide U.S. price benchmark is used here.  
 
-## Healthcare May Cost Less — But Follow-Up Still Matters
+**What's included:** The implant fixture may be included in an advertised price; some packages also include an abutment.  
 
-An implant is not a souvenir purchase. The procedure is only one point in a longer care path, and the plan for aftercare matters as much as the first appointment.
+**Not included:** A crown, bone grafting, anesthesia, imaging, follow-up appointments, travel, lodging, and treatment for complications may be separate charges.
 
-Medicare generally excludes routine dental implants. Private dental coverage differs by plan and may offer limited implant benefits, so check what may be covered in the United States and what could remain your responsibility after treatment abroad. A lower initial price can feel less reassuring if you later need care from a dentist near home.
+An implant is not a shelf item. It is a sequence of care, and the price can shift once a dentist reviews your records, imaging, and treatment needs. A lower starting figure can still matter. It just needs to be a lower figure for the treatment you actually need.
 
-Then there is the warranty. U.S. clinics may offer follow-up care and warranties under their own terms. Mexican clinics may have different arrangements and may require a return visit for later adjustments or corrective work. Ask, in writing, what happens if the implant, abutment, or crown needs attention—and whether remote consultations are available between visits.
+## Coverage, Candidacy, and Care After You Return
 
-Travel can reshape the savings, too. Flights, lodging, meals, local transportation, and the possibility of multiple trips do not appear in a published per-tooth price. Before booking, total the care and travel required by your actual treatment plan, not the simplest possible version of it.
+Original Medicare generally does not cover routine dental services or implants. Limited exceptions can apply when dental treatment is integral to a covered medical procedure, but that is not the usual implant situation. If you use Original Medicare, ask for the self-pay price rather than assuming the treatment will be covered.
+
+Medicare Advantage plans may offer dental benefits, but the details differ by plan. Before arranging care, ask whether your plan covers implants, grafting, crowns, imaging, and related visits, and ask what limits or requirements apply.
+
+For care in Mexico, do not assume a U.S. dental plan will pay the clinic or handle later follow-up. Review Medicare’s rules for care outside the United States before treating foreign treatment as a covered benefit.
+
+A dentist should determine whether implant treatment fits your individual circumstances and how it should be coordinated with your other care.
 
 ## Practical Comparison
 
-### The upfront price gap
+### Price structure
 
-**What the evidence says:**  
-Published 2026 ranges commonly show single-tooth packages at roughly $850–$1,500 in Mexico City or the Cancún region, compared with about $3,000–$6,000 in many U.S. clinics. The city, provider, implant brand, and included components can all change the final quote.
+**What the evidence says:** Mexico clinic and broker listings from 2025–2026 commonly show about $600–$3,000 per implant. Neither those figures nor U.S. clinic pricing represents a uniform national price, and a listed amount can represent a very different bundle of services.
 
-**What to check next:**  
-Request written quotes for your planned tooth count and confirm that the implant, abutment, and crown are all included.
+**What to check next:** Request written quotes from three to five Mexican clinics and a U.S. dental office using the same list of treatment components.
 
-### Follow-up care and warranty
+### Medicare coverage
 
-**What the evidence says:**  
-Post-treatment care and warranty arrangements can differ between U.S. and Mexican clinics. Later adjustments or corrective work may require additional travel.
+**What the evidence says:** Original Medicare generally excludes routine dental implants, apart from limited situations in which dental treatment is tightly connected to a covered procedure. Medicare Advantage dental benefits can differ from plan to plan.
 
-**What to check next:**  
-Get written warranty terms for the implant, abutment, and crown, along with a list of included follow-up visits and responsibility for complications.
+**What to check next:** Review your plan documents and ask the plan directly whether implants, grafting, crowns, imaging, and related visits are covered.
 
-### Insurance and your out-of-pocket total
+### Package inclusions
 
-**What the evidence says:**  
-Medicare generally does not cover routine dental implants. Private dental plans vary, and coverage may be limited.
+**What the evidence says:** Mexico price listings may be “from” prices or package estimates within the $600–$3,000 per-implant range. An implant fixture, abutment, crown, anesthesia, grafting, and follow-up care are not always included together.
 
-**What to check next:**  
-Ask your insurer which parts of the treatment plan, if any, are covered and whether it will pay for follow-up care after treatment outside the United States.
+**What to check next:** Ask each clinic to identify, in writing, every included component and every possible additional charge.
 
-### Travel and destination planning
+### Follow-up care
 
-**What the evidence says:**  
-Travel, lodging, and repeat-visit costs can reduce the advantage of a lower treatment price. Mexico travel advisories vary by city and are periodically updated.
+**What the evidence says:** A lower upfront price may come with practical questions about warranty terms, cross-border travel, and where you would receive follow-up care after returning home.
 
-**What to check next:**  
-Price a complete travel plan for every anticipated visit and review current U.S. State Department guidance for the specific destination.
+**What to check next:** Ask the clinic what follow-up schedule it recommends, what its warranty covers, and how it handles a problem after you are back in the United States.
 
-### Clinic quality information
+### Length of stay
 
-**What the evidence says:**  
-A published price comparison does not tell you enough about a clinic’s credentials, standards, or patient-care arrangements.
+**What the evidence says:** Dental travel may involve more than one stage of care, and a short treatment trip is not the same as establishing Mexican residency.
 
-**What to check next:**  
-Request clinic accreditation information, the treating surgeon’s credentials, patient testimonials, and the clinic’s post-operative care policy.
+**What to check next:** Confirm the clinic’s expected appointment sequence and verify current entry or residency requirements if you expect to stay for an extended period.
 
 ## The Trade-Off
 
-Mexico can offer substantial sticker-price savings per implant and possible access to specialist clinics with modern equipment. Some destinations may also offer shorter waits.
+The appeal is easy to understand: a Mexican clinic’s advertised implant price may be lower than an individual U.S. quote, especially when you expect to pay out of pocket because Original Medicare generally excludes routine implants.
 
-The trade-off is a more complicated recovery plan. You may give up continuity of care near home, face warranty terms that require another trip, and find less insurance support for treatment outside the United States. The lower quote may still be worth it—but only after the aftercare plan is as clear as the treatment plan.
+But a lower initial quote does not automatically mean an easier experience. The question is whether the clinic’s treatment plan, follow-up schedule, warranty terms, and records will work for you once you are back home.
 
-![Mexico dental care cityscape](https://images.unsplash.com/photo-1585464231875-d9ef1f5ad396?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxNZXhpY298ZW58MHwwfHx8MTc5NjAwMDg5OHww&ixlib=rb-4.1.0&q=80&w=1080)
+**What you may gain:**
+- A potentially lower advertised upfront implant price in Mexico.
+- More ability to compare package prices when clinics provide detailed written estimates.
+
+**What you may give up:**
+- Simple continuity of care close to home.
+- Clear warranty, follow-up, and cross-border logistics if additional treatment is needed.
+
+![Mexico clinic street scene](https://images.unsplash.com/photo-1585464231875-d9ef1f5ad396?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxNZXhpY298ZW58MHwwfHx8MTc5NjAwMDg5OHww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-Give yourself a month to turn broad price ranges into a personal decision.
+1. Identify three to five Mexican clinics with published 2026 implant prices and request formal written estimates.  
+2. Ask every clinic whether its quote includes the implant fixture, abutment, crown, imaging, anesthesia, bone grafting, and follow-up visits.  
+3. Obtain a U.S. estimate for the same treatment plan rather than comparing a U.S. all-in quote with a Mexico implant-only price.  
+4. Review your Medicare Advantage dental benefit, if you have one, and ask specifically about implant-related coverage and annual limits.  
+5. Ask the Mexico clinic how it handles follow-up care, warranty questions, treatment records, and treatment issues after you return to the United States.  
+6. Confirm the expected appointment sequence, likely length of stay, and the current travel or residency requirements that apply to your plans.  
 
-- Obtain at least three written quotes from comparable U.S. clinics and clinics in the Mexico City area or Cancún region.
-- Ask every clinic to itemize the implant, abutment, crown, imaging, follow-up visits, and warranty in the same document.
-- Confirm the clinic’s accreditation and request the treating surgeon’s credentials.
-- Request written warranty terms for the implant, abutment, and crown, including what happens if corrective work is needed.
-- Build a travel estimate covering flights, hotel, local transportation, and the possibility of more than one visit.
-- Review the current U.S. State Department advisory for the proposed Mexican destination and confirm your insurance position before committing.
-
-![Mexico dental care neighborhood](https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNZXhpY298ZW58MHwwfHx8MTc5NjAwMDg5OHww&ixlib=rb-4.1.0&q=80&w=1080)
+![Mexico clinic neighborhood scene](https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNZXhpY298ZW58MHwwfDB8fHwxNzk2MDAwODk4fDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### Are dental implants more affordable in Mexico than in the U.S. for Americans over 60?
-
-Published 2026 ranges commonly show lower sticker prices in Mexico: roughly $850–$1,500 for a single implant package, compared with about $3,000–$6,000 in many U.S. clinics. Your own total depends on treatment complexity, travel, follow-up care, and warranty terms. ([La Clínica Dental, 2026](https://laclinicadental.org/en/cost-of-dental-implants-mexico-city-vs-united-states-vs-canada-2026/); [Aurum Dental, 2026](https://www.aurumdental.mx/dental-implants-cost-mexico/); [ToothAbroad, 2026](https://www.toothabroad.com/stats); [MX Smiles, 2026](https://mxsmiles.com/blog/dental-implants-mexico-vs-us-cost-comparison))
-
 ### Does Medicare cover dental implants?
 
-Medicare generally does not cover routine dental implants. Private dental coverage varies by plan and may be limited, so do not assume an implant will be covered in the United States or abroad. ([Delta Dental, 2026](https://www.deltadentalins.com/content/dam/ddins/en/pdf/wellness-calendar/implantsdw-8x11.pdf))
+Generally, Original Medicare does not cover routine dental implants. Limited exceptions may apply when dental treatment is integral to a covered medical procedure, but that is not the standard implant case. Review Medicare’s dental-services guidance and ask your plan about your own coverage. ([Medicare.gov](https://www.medicare.gov/coverage/dental-services))
 
-### Does the Mexico price normally include the crown and abutment?
+### What do dental implants in Mexico cost?
 
-Some published Mexican package prices include the implant, abutment, and crown, but that must be confirmed in a clinic-specific quote. Ask whether imaging, follow-up appointments, temporary restorations, and any preparatory work are separate charges—and ask how later follow-up will be handled. ([Aurum Dental, 2026](https://www.aurumdental.mx/dental-implants-cost-mexico/); clinic and medical-tourism pricing pages, 2025–2026)
+Mexico clinic and medical-tourism listings from 2025–2026 commonly report roughly $600–$3,000 per implant. The range is wide because listings may include different combinations of the implant fixture, abutment, crown, grafting, anesthesia, and follow-up care. ([Aurum Dental Mexico](https://www.aurumdental.mx/dental-implants-cost-mexico/))
 
-### Can travel costs erase the savings?
+### Are U.S. implant prices always higher than Mexico prices?
 
-They can reduce savings, especially if your treatment plan requires multiple trips or follow-up care. Compare the whole treatment-and-travel total with a comparable U.S. plan rather than comparing one clinic’s implant price with another clinic’s headline number. ([ToothAbroad, 2026](https://www.toothabroad.com/stats); [MX Smiles, 2026](https://mxsmiles.com/blog/dental-implants-mexico-vs-us-cost-comparison))
+No. U.S. quotes vary by the treatment components and the patient’s needs, and no single nationwide U.S. price benchmark is used here. Request a complete U.S. quote for the implant fixture, abutment, crown, imaging, grafting, anesthesia, and follow-up, then compare it with a Mexico quote containing the same items.
 
-### What safety checks should I make before traveling to Mexico for dental care?
+### What should I ask a clinic before accepting an implant quote?
 
-Review current U.S. State Department guidance for the particular city, then evaluate the clinic’s credentials, accreditation information, treatment plan, warranty, and post-operative care policy. A clinic should be able to provide clear written answers before you book travel.
+Ask whether the quote includes the implant type, abutment, crown, imaging, anesthesia, bone grafting, clinic fees, follow-up visits, and warranty terms. Also ask whether the dentist expects additional treatment after reviewing your records or examining you. ([La Clínica Del Valle](https://laclinicadelvalle.com.mx/en/service/implantologia/))
+
+### Can I return to the United States for long-term care after getting an implant in Mexico?
+
+You can plan to return home, but follow-up, warranty, and treatment logistics should be settled before the procedure. Ask both the Mexico clinic and a U.S. dental provider what records, imaging, and care arrangements would be needed if further treatment becomes necessary. ([AP News](https://apnews.com/article/2abf4d198a3bbad9260bfd9d52067ba2))
 
 ## Check Today’s Information Before You Decide
 
-- [Mexico City and U.S. implant price comparison](https://laclinicadental.org/en/cost-of-dental-implants-mexico-city-vs-united-states-vs-canada-2026/)
-- [Mexico dental implant pricing guide](https://www.aurumdental.mx/dental-implants-cost-mexico/)
-- [Dental procedure cost statistics](https://www.toothabroad.com/stats)
-- [U.S. dental implant cost guide](https://www.aspendental.com/dental-implants/dental-implants-cost/)
-- [Dental implant coverage information](https://www.deltadentalins.com/content/dam/ddins/en/pdf/wellness-calendar/implantsdw-8x11.pdf)
+- [Medicare dental services coverage](https://www.medicare.gov/coverage/dental-services)
+- [CMS Medicare Benefit Policy Manual, Chapter 15](https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/Downloads/bp102C15.pdf)
+- [Aurum Dental Mexico implant cost guide](https://www.aurumdental.mx/dental-implants-cost-mexico/)
+- [La Clínica Del Valle implant services](https://laclinicadelvalle.com.mx/en/service/implantologia/)
+- [Bookimed Mexico dental implant listings](https://us-uk.bookimed.com/clinics/country%3Dmexico/procedure%3Ddental-implant/cost/)
+- [Medicare coverage outside the United States](https://www.medicare.gov/coverage/outside-the-united-states.pdf)
 
 ## Sources & Verification
 
-- [La Clínica Dental: Mexico City vs. United States implant costs](https://laclinicadental.org/en/cost-of-dental-implants-mexico-city-vs-united-states-vs-canada-2026/) — published single-tooth package ranges for Mexico City and U.S. comparisons.
-- [Aurum Dental: Dental implants cost in Mexico](https://www.aurumdental.mx/dental-implants-cost-mexico/) — clinic pricing context for the Cancún and Riviera Maya region.
-- [ToothAbroad statistics](https://www.toothabroad.com/stats) — medical-tourism cost comparisons for implant procedures.
-- [Aspen Dental: Dental implant cost](https://www.aspendental.com/dental-implants/dental-implants-cost/) — U.S. provider cost context.
-- [Delta Dental implant information](https://www.deltadentalins.com/content/dam/ddins/en/pdf/wellness-calendar/implantsdw-8x11.pdf) — dental insurance and implant coverage context.
+- [Medicare.gov: Dental services coverage](https://www.medicare.gov/coverage/dental-services) — Original Medicare’s general limits on routine dental coverage and limited exceptions.
+- [CMS Medicare Benefit Policy Manual, Chapter 15](https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/Downloads/bp102C15.pdf) — Medicare coverage exclusions and the limited circumstances affecting dental services.
+- [Aurum Dental Mexico: Dental implants cost in Mexico](https://www.aurumdental.mx/dental-implants-cost-mexico/) — Clinic-published Mexico implant price range and package variability.
+- [La Clínica Del Valle: Implantology](https://laclinicadelvalle.com.mx/en/service/implantologia/) — Clinic information on implant and abutment package components.
+- [Bookimed: Dental implant cost in Mexico](https://us-uk.bookimed.com/clinics/country%3Dmexico/procedure%3Ddental-implant/cost/) — Medical-tourism broker listings showing clinic-to-clinic price variation.
+- [AP News: Medical tourism and care outside the U.S.](https://apnews.com/article/2abf4d198a3bbad9260bfd9d52067ba2) — Context on cross-border care considerations.
 
-Information checked: November 29, 2026
+Source dates: November 29–30, 2026
 
 ## Related Golden Horizons Guides
 
@@ -170,4 +174,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY COSTS**
 
-Mexico’s published implant prices can be dramatically lower than typical U.S. figures, making it a reasonable option to investigate rather than dismiss. It suits the retiree who is willing to compare complete written plans, travel with time for recovery, and settle the follow-up question before boarding a flight. If you want local continuity of care and a simple warranty path, a U.S. clinic may still be the better fit. The next step is not booking—it is putting two matched treatment plans side by side and seeing what remains after every obligation is visible.
+Mexico may offer a lower advertised implant price than an individual U.S. quote, especially if you are paying out of pocket because Original Medicare generally excludes routine implants. It fits best for someone who can compare complete written treatment plans and is comfortable arranging follow-up before leaving home. If continuity of care nearby matters more than the initial quote, a U.S. provider may be the more comfortable choice. The price that matters is not the first number on a clinic page; it is the full plan you can live with after the dental work is done.
