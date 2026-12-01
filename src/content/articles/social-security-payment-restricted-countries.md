@@ -1,143 +1,146 @@
 ---
-title: "Check carefully: The headline’s central promise is that SSA payments can be withheld in certain countries; current official SSA guidance confirms restricted countries and exceptions, but practical availability depends on country of residence and ongoing eligibility. A narrower headline focusing on “countries where SSA payments can be sent or withheld and the impact on retirees abroad” would be safer given cited rules."
+title: "Where Social Security Won't Pay: 9 Restricted Countries Retirees Should Know"
 category: Finance
 slug: social-security-payment-restricted-countries
 date: 2026-11-29
 image: https://images.unsplash.com/photo-1508963493744-76fce69379c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxzdW5ueSUyMHJldGlyZW1lbnQlMjBsaWZlc3R5bGV8ZW58MHwwfHx8MTc5NTk5OTg4N3ww&ixlib=rb-4.1.0&q=80&w=1080
-description: "Social Security can be withheld in some countries. Learn what to verify before planning retirement abroad."
+description: "SSA cannot send checks to Cuba or North Korea, and 7 former Soviet states need visits every 6 months. Check the list before you pick a country."
 featured: false
 ---
 
-# Check carefully: The headline’s central promise is that SSA payments can be withheld in certain countries; current official SSA guidance confirms restricted countries and exceptions, but practical availability depends on country of residence and ongoing eligibility. A narrower headline focusing on “countries where SSA payments can be sent or withheld and the impact on retirees abroad” would be safer given cited rules.
+# Where Social Security Won't Pay: 9 Restricted Countries Retirees Should Know
 
-**Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
+**Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY RESIDENCY
 
-A retirement plan can look perfectly sound on paper until one quiet question changes the whole calculation: can Social Security actually send your check to the country where you plan to live?
+Your retirement budget can look solid until one question changes it. Can Social Security actually reach you in the country where you plan to live?
 
-For many Americans abroad, the answer is yes. But not everywhere, and not under every residence arrangement. In certain restricted countries, SSA may withhold benefits rather than send them. That distinction matters. A withheld payment may not be permanently lost, but it is not available for next month’s insurance premium, apartment rent, or medical bill.
+For most Americans, the answer is yes. But SSA keeps a short list of countries where it cannot send your check, or sends it only on strict conditions. If you land on that list, your monthly income stops working for rent, insurance and medical bills.
 
-> **THE SHORT ANSWER:** Yes, Social Security payments can be withheld when a beneficiary resides in certain restricted countries. SSA guidance says withheld benefits are not necessarily forfeited and may become payable after a move to a country where payments can be sent. The practical answer depends on your country of residence, eligibility, and possible exceptions—so do not build a retirement budget around an overseas check until SSA confirms your situation.
+> **THE SHORT ANSWER:** SSA cannot deliver payments to beneficiaries living in 2 Treasury-restricted countries, Cuba and North Korea, and it limits payments in 7 former Soviet republics. In those 7, you get paid only if you appear in person at a U.S. embassy or Federal Benefits Unit every 6 months. The catch: living in one of these 9 countries can suspend your check, and Original Medicare will not pick up the slack, since the 2026 Part B premium is $202.90 a month and Medicare usually does not cover care abroad. Confirm your exact country with SSA before you sign a lease.
 
 ## Retirement Snapshot
 
-**Primary decision:** Can Social Security send your payment to the country where you intend to live?  
-**Best fit:** Retirees willing to confirm payment rules before choosing a long-term home abroad.  
-**Biggest warning:** A country that suits a short visit may not be a workable retirement base if SSA cannot send your payment there.  
-**Planning-budget lens:** Treat a potentially withheld payment as unavailable until your residence and eligibility have been confirmed.  
-**Residency:** Visitor status and long-term residence are different questions, and payment rules may turn on where you reside.  
-**Healthcare:** Plan for healthcare and insurance without assuming an interrupted Social Security payment can cover them.
+**Primary decision:** Can SSA send your payment to the country where you plan to live?
+**Best fit:** Retirees who confirm payment rules before choosing a long-term home abroad.
+**Biggest warning:** A country that works for a 2-week visit may be unworkable as a home if SSA suspends your check.
+**Planning-budget lens:** Count a check as income only after SSA confirms it can reach your country of residence.
+**Residency:** SSA rules turn on where you live, not where you travel.
+**Healthcare:** Original Medicare usually does not cover care abroad, so a suspended check and a medical bill can arrive together.
 
-## The Retirement Detail That Can Change the Whole Plan
+## The 9 Countries Where Social Security Is Restricted
 
-Social Security does not simply stop at the border. SSA can send payments to many countries, yet it maintains a list of places where it cannot send them. When that rule applies, the issue is generally withholding—not automatically forfeiting—the benefit.
+SSA's own manual names two groups. The first is set by the U.S. Treasury. The second comes from SSA's inability to confirm that it can reach beneficiaries and check their records.
 
-Cuba and North Korea are frequently cited in coverage of Treasury-related payment restrictions. Still, the practical lesson is not to memorize a short list from a news story. Your own answer can depend on the country where you reside, your continuing eligibility, and whether an exception applies to you.
+**Treasury-restricted (2 countries):** Cuba and North Korea. SSA's manual says Treasury rules prohibit delivering U.S. Government checks, including Social Security checks, to beneficiaries there. The one stated exception is Guantanamo Bay Naval Station, Cuba. When a beneficiary moves to either country, SSA suspends payment.
 
-That makes this a cash-flow question, not a paperwork detail. If a payment is withheld, you may be able to receive it after moving to a country where SSA can send benefits. But while you remain in the restricted country, that money cannot do the everyday work of retirement income.
+**Former Soviet republics (7 countries):** Azerbaijan, Belarus, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan. SSA's manual says payment is possible only if you can visit a U.S. Foreign Service Post or a Federal Benefits Unit in person every 6 months. Miss a visit and payments stop until you appear again and re-establish eligibility.
+
+SSA's manual also lists other former Soviet states, including Russia and Ukraine, in a broader group. Its restriction text points to the 7 named above, so ask SSA directly about any other former Soviet country on your shortlist.
+
+| Country | SSA treatment | State Dept advisory |
+|---|---|---|
+| Cuba | Treasury-restricted | Level 2, May 6, 2025 |
+| North Korea | Treasury-restricted | Level 4, April 28, 2025 |
+| Azerbaijan | In-person visit every 6 months | Level 3, April 27, 2026 |
+| Belarus | In-person visit every 6 months | Level 4, December 28, 2025 |
+| Kazakhstan | In-person visit every 6 months | Level 1, August 17, 2026 |
+| Kyrgyzstan | In-person visit every 6 months | Level 1, February 9, 2026 |
+| Tajikistan | In-person visit every 6 months | Level 2, September 3, 2026 |
+| Turkmenistan | In-person visit every 6 months | Level 1, August 20, 2026 |
+| Uzbekistan | In-person visit every 6 months | Level 1, January 25, 2026 |
 
 ## A Visit Is Not the Same as a New Home
 
-A scouting trip can tell you whether you enjoy a place. It cannot, by itself, answer the Social Security question.
+SSA's manual says residence, not presence, is what triggers nonpayment. You count as a resident if you stay a significant period and make, or intend to make, your home there. A scouting trip does not change your payment.
 
-SSA payment rules can turn on residence, which is different from visiting for a few weeks. Before you sign a lease, arrange insurance, or start a residency application, identify the country where you would actually live and ask SSA about payment delivery under that arrangement.
+Before you rent, buy or file a residency application, name the country where you would actually live. Then ask SSA whether it can pay you there.
 
-A Totalization agreement deserves the same care. It may be part of a larger Social Security conversation, but it does not automatically settle whether payments can be delivered to every beneficiary in every situation. Keep each question in its own lane: where you reside, whether SSA can send your payment there, your ongoing eligibility, taxes, and healthcare funding.
+Do not assume a Totalization agreement settles it. Those agreements cover who pays into which system. They do not override the restrictions above.
 
-It may feel less exciting than comparing neighborhoods or planning a first long stay. It is also the question that keeps a retirement budget from becoming wishful thinking.
+One more rule is easy to confuse with this list. SSA generally stops paying noncitizens after 6 full calendar months outside the United States unless an exception applies. That is a different rule from the country list. If you are a U.S. citizen, it does not apply to you.
 
 ## Practical Comparison
 
 ### Payment destination
 
-**What the evidence says:**  
-SSA can send payments to many countries, but it maintains restrictions for countries where payments cannot be sent. The agency’s country-specific guidance is the key reference.
+**What the evidence says:** SSA's manual names Cuba and North Korea as Treasury-restricted and 7 former Soviet republics as restricted under a separate SSA policy. Everywhere else, citizens' payments are generally not blocked by these lists.
 
-**What to check next:**  
-Review SSA’s current handbook entry, then confirm the status of your intended country of residence directly with SSA.
+**What to check next:** Ask SSA at 1-800-772-1213 whether your exact country of residence is restricted. Write down the date and the name of the representative.
 
-### Withheld versus lost benefits
+### Health coverage
 
-**What the evidence says:**  
-SSA guidance distinguishes withheld payments from forfeited benefits. Payments may become payable after relocation to a country where SSA can send them.
+**What the evidence says:** Medicare.gov says Original Medicare usually does not cover care abroad. It will not cover prescription drugs you buy outside the U.S. The 2026 Part B premium is $202.90 a month, and the Part B deductible is $283.
 
-**What to check next:**  
-Ask how a move from a restricted country to a permitted country could affect withheld benefits in your circumstances.
+**What to check next:** Price a private international health plan before you leave. Ask whether it pays hospitals directly, and ask whether it covers you at your age.
 
-### Residency status
+### Tax filing
 
-**What the evidence says:**  
-Payment availability may depend on where you reside, not merely where you travel. A short exploratory trip does not answer the long-term payment question.
+**What the evidence says:** The IRS says U.S. citizens abroad generally must file on worldwide income. Social Security benefits are taxable once your income passes the base amount for your filing status.
 
-**What to check next:**  
-Be clear about the residence status you expect to hold before you treat a destination as a retirement base.
-
-### Healthcare funding
-
-**What the evidence says:**  
-A withheld payment can disrupt the income stream used for insurance, medical care, and ordinary expenses.
-
-**What to check next:**  
-Test whether your healthcare and insurance plan remains affordable without relying on a Social Security payment that has not been confirmed as payable there.
+**What to check next:** Ask a preparer who handles expat returns whether any of your benefit is taxable. You can ask SSA to withhold tax with IRS Form W-4V.
 
 ## The Trade-Off
 
-The upside is clarity. Confirming payment rules early can spare you from building an otherwise appealing retirement around income that may not arrive each month. And if benefits are withheld, SSA guidance indicates they may become payable after a move to a country where payments can be sent.
+**What you may gain:** Knowing the rules early lets you build a budget on income that will arrive. It also lets you pick among every country outside these 9 without a payment risk.
 
-The trade-off is real: a destination you love may not be a sensible long-term base if benefit delivery is unresolved. You may have less freedom to settle there, and less confidence in the budget that supports your housing, healthcare, and daily life.
+**What you may give up:** A country you love may not work as a retirement base if SSA cannot pay you there. You may also pay for healthcare out of pocket, with a Medicare premium of $202.90 a month still running.
 
-That does not mean crossing a country off your travel list. It means separating a good place to visit from a place where your income can reliably follow you.
+That does not mean crossing a country off your travel list. It means separating a good place to visit from a place where your income can follow you.
 
 ![Social Security retirement abroad daily life](https://images.unsplash.com/photo-1553632168-eb4237620881?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxTb2NpYWwlMjBTZWN1cml0eSUyMG9mZmljZSUyMFVTQXxlbnwwfDB8fHwxNzk1OTk5ODg4fDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Read SSA’s guidance on payments outside the United States and its handbook entry on countries where payments cannot be sent.
-2. Write down the country where you would actually reside, rather than the country you might visit first.
-3. Confirm whether SSA can send benefits to that country under your expected residence arrangement.
-4. Ask SSA whether any exception could apply to your situation and what continuing eligibility rules you must meet.
-5. Build a temporary cash-flow plan that does not count on a payment that could be withheld.
-6. Review your healthcare and insurance funding plan separately from your Social Security payment arrangements.
-7. Check current U.S. tax guidance for the treatment of Social Security benefits while abroad.
+1. Write down the country where you would live, not the one you would visit first.
+2. Check it against the 9 countries above and against SSA's current manual pages.
+3. Call SSA at 1-800-772-1213 and ask whether payment can be sent there. Note the date and the name of the representative.
+4. If your country needs a 6-month in-person visit, price the trip to the nearest U.S. embassy or Federal Benefits Unit. Add it to your yearly budget.
+5. Build a 3-month cash buffer in case a payment is suspended during your move.
+6. Get a written quote for private health insurance in your country. Keep paying your $202.90 Part B premium until you have it.
+7. Ask a tax preparer how your benefit is taxed while you live abroad.
 
 ![Social Security retirement abroad cityscape](https://images.unsplash.com/photo-1610307513730-d28f8639f1c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxTb2NpYWwlMjBTZWN1cml0eSUyMG9mZmljZSUyMFVTQXxlbnwwfDB8fHwxNzk1OTk5ODg4fDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### Can Social Security really be withheld if I live abroad?
+### Which countries can Social Security not send payments to?
 
-Yes. SSA says it cannot send payments to beneficiaries residing in certain countries. The result can be withholding rather than a permanent loss of benefits. (Source: [SSA’s handbook guidance](https://www.ssa.gov/OP_Home/handbook/handbook.27/handbook-2715.html))
+SSA's manual lists 2 Treasury-restricted countries, Cuba and North Korea, with a Guantanamo Bay exception, and 7 former Soviet republics with an in-person rule. Check the current page for your country before you plan. ([secure.ssa.gov](https://secure.ssa.gov/poms.nsf/lnx/0302650001))
 
-### Are Cuba and North Korea the only places I need to worry about?
+### Which of these 9 countries has the highest State Department warning?
 
-They are notably cited in coverage of Treasury-related payment restrictions, but do not use a news summary as a complete planning list. Check current SSA guidance for the country where you plan to reside. (Source: [SSA’s payments-abroad publication](https://www.ssa.gov/pubs/EN-05-10137.pdf))
+Belarus and North Korea are both Level 4: Do Not Travel. Azerbaijan is Level 3, Cuba and Tajikistan are Level 2, and the other 4 are Level 1. ([cadataapi.state.gov](https://cadataapi.state.gov/api/TravelAdvisories))
 
-### If SSA withholds my payment, do I lose the money forever?
+### Does Original Medicare cover me if I live abroad?
 
-Not necessarily. SSA says benefits may be withheld when they cannot be sent and may become payable after you move to a country where SSA can send them. The result for a particular person depends on the person and country involved. (Source: [SSA’s retirement and survivors guidance](https://www.ssa.gov/pubs/EN-05-10077.pdf))
+Usually not. Medicare.gov says it usually does not cover care outside the U.S., though 3 narrow exceptions exist. Part A covers only inpatient care in a foreign hospital in limited cases, and Part D does not cover drugs bought abroad. ([medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.))
 
-### Does a short visit abroad affect my Social Security the same way as moving abroad?
+### What do Medicare Part B and Part A cost in 2026?
 
-Not automatically. These rules focus on where a beneficiary resides, and an exploratory visit is different from long-term residence. Confirm your expected status with SSA before you make plans around benefit delivery. (Source: [SSA’s payments-abroad publication](https://www.ssa.gov/pubs/EN-05-10137.pdf))
+The standard Part B premium is $202.90 a month and the Part B deductible is $283. The Part A inpatient deductible is $1,736. ([cms.gov](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles))
 
-### Does a Totalization agreement guarantee that I can receive Social Security in another country?
+### Do I still owe U.S. tax on Social Security if I live abroad?
 
-No blanket assumption is safe. Payment delivery, eligibility, residence status, and bilateral agreements can involve different rules. Review country-specific information and confirm the details with SSA before relying on your benefit abroad. (Source: [AARP: Collecting Social Security While Living Abroad](https://www.aarp.org/social-security/faq/collecting-while-living-abroad/))
+Possibly. The IRS says benefits are taxable once your modified adjusted gross income plus half your benefits passes the base amount for your filing status. You can request withholding with Form W-4V. ([irs.gov](https://www.irs.gov/taxtopics/tc423))
 
 ## Check Today's Information Before You Decide
 
-- [Social Security Administration: What countries can we not send payments to?](https://www.ssa.gov/OP_Home/handbook/handbook.27/handbook-2715.html)
-- [Social Security Administration: Your Payments While You Are Outside the United States](https://www.ssa.gov/pubs/EN-05-10137.pdf)
-- [Social Security Administration: Retirement or Survivors Benefits](https://www.ssa.gov/pubs/EN-05-10077.pdf)
-- [AARP: Collecting Social Security While Living Abroad](https://www.aarp.org/social-security/faq/collecting-while-living-abroad/)
+- [SSA POMS RS 02650.001: Treasury restricted countries](https://secure.ssa.gov/poms.nsf/lnx/0302650001)
+- [SSA POMS RS 02650.040: Payment in certain former Soviet republics](https://secure.ssa.gov/poms.nsf/lnx/0302650040)
+- [State Department travel advisories (data feed)](https://cadataapi.state.gov/api/TravelAdvisories)
+- [Medicare.gov: Travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
 
 ## Sources & Verification
 
-- [Social Security Administration: What countries can we not send payments to?](https://www.ssa.gov/OP_Home/handbook/handbook.27/handbook-2715.html) — SSA’s guidance on countries where the agency cannot send payments.
-- [Social Security Administration: Your Payments While You Are Outside the United States](https://www.ssa.gov/pubs/EN-05-10137.pdf) — withholding, exceptions, and payment considerations for beneficiaries abroad.
-- [Social Security Administration: What You Need to Know When You Get Retirement or Survivors Benefits](https://www.ssa.gov/pubs/EN-05-10077.pdf) — payment restrictions and circumstances in which benefits may become payable after relocation.
-- [AARP: Collecting Social Security While Living Abroad](https://www.aarp.org/social-security/faq/collecting-while-living-abroad/) — practical context for Americans receiving Social Security abroad.
+- [SSA POMS RS 02650.001](https://secure.ssa.gov/poms.nsf/lnx/0302650001) — Cuba and North Korea restrictions, Guantanamo Bay exception, residence rule. Revised March 7, 2018.
+- [SSA POMS RS 02650.040](https://secure.ssa.gov/poms.nsf/lnx/0302650040) — 7 former Soviet republics, 6-month in-person visit. Revised December 15, 2021.
+- [SSA POMS RS 02650.020](https://secure.ssa.gov/POMS.NSF/LNX/0302650020) — former Soviet republics, exceptions need approval. Effective August 27, 2026.
+- [State Department Travel Advisories feed](https://cadataapi.state.gov/api/TravelAdvisories) — country advisory levels and dates in the table.
+- [Medicare.gov: Travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — Original Medicare abroad.
+- [CMS: 2026 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles) — $202.90, $283, $1,736.
+- [IRS: Topic 423, Social Security benefits taxability](https://www.irs.gov/taxtopics/tc423) — base-amount test, Form W-4V.
 
-Source access date: November 29, 2026
+Information checked: November 30, 2026
 
 ## Related Golden Horizons Guides
 
@@ -152,8 +155,6 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 ## Final Verdict
 
-**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY HEALTHCARE**
+**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY RESIDENCY**
 
-Social Security can be withheld in certain countries, so settle the payment question before you settle on a destination. This is best suited to retirees who are willing to confirm the rules before moving—and to keep healthcare, taxes, and a backup cash-flow plan separate from the promise of an overseas check.
-
-A country may still be well worth exploring. Just do not let a beautiful future address get ahead of the income that must support life there.
+Social Security cannot reach 2 countries and limits payment in 7 more, so settle the payment question before you settle on a destination. If your shortlist avoids those 9, your check should arrive. Confirm that with SSA, and confirm your health plan separately.
