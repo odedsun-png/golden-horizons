@@ -1,4 +1,4 @@
----
+--
 title: "Could You Live Here? Tavira, Portugal for an American Retiree on $2,500/mo — Reality Check on Rent, Groceries, Utilities, Transit, and Healthcare"
 category: Hidden Gem
 slug: could-you-live-here-tavira-portugal
