@@ -4,197 +4,166 @@ category: Visa
 slug: life-in-pereira-on-a-retirement-visa-what-the-three-year-option-may-mean
 date: 2026-10-05
 image: https://images.unsplash.com/photo-1653302800525-691aecfbfc03?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxQZXJlaXJhJTIwQ29sb21iaWElMjBsYW5kc2NhcGV8ZW58MHwwfHx8MTc5MTIwODIzNnww&ixlib=rb-4.1.0&q=80&w=1080
-description: "Pereira retirement-visa basics: pension proof, health coverage, rent, daily costs, and what to test before a three-year stay."
+description: "Colombia's Pensionado visa needs a pension of three minimum wages, about $1,503 a month. See costs, health coverage rules, and the safety advisory."
 featured: false
 ---
 
 # Life in Pereira on a Retirement Visa: What the Three-Year Option May Mean
 
-> **THE SHORT ANSWER:** Pereira gives you a Colombian Pensionado route built around a pension of at least 3 minimum monthly wages and health coverage valid in Colombia. A one-bedroom runs about $670 in the city centre or $510 outside it, while basic utilities, mobile service, and broadband can total about $204 monthly. A local bus fare is about $1.13, a cappuccino is about $2.74, and a casual meal is about $8.39. The visa path can suit someone with documented pension income, but health coverage, exchange rates, and the neighborhood you choose deserve a month of careful testing.
+**Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY SAFETY
 
-Picture a weekday morning in Centro: shop shutters rising, buses moving through the streets, and a $2.74 cappuccino before the day gets underway. The appealing part is not simply that daily prices can look lighter than they do in many American cities. It is that ordinary life—rent, errands, a bus ride, a meal out—can begin to feel within reach.
+> **THE SHORT ANSWER:** Colombia's Pensionado visa requires a lifelong pension of at least three monthly minimum wages: COP 5,252,715 in 2026, about $1,503 at the December 1 rate of 3,495.77 pesos per dollar. It lasts up to three years, doesn't allow work, and requires health coverage valid in Colombia. Guide-reported asking rents for a one-bedroom in Pinares run about $257–$400 a month, and Colombia is under a State Department Level 3 advisory.
 
-But a retirement move is never made on coffee prices alone. The larger question is whether your pension documentation, health coverage, and preferred neighborhood can work together over time.
+How much pension do you need to retire in Pereira, and what does a three-year visa let you do? The first answer is a number that moves. Colombia sets it in pesos, so what it costs you in dollars changes with the exchange rate.
+
+The second answer is shorter. The Pensionado visa lets you live in Colombia for up to three years, but it doesn't let you work, and it doesn't let you join Colombia's social security system unless a treaty allows it.
 
 ## Retirement Snapshot
 
-**Primary decision:**  
-Can your documented pension meet Colombia’s requirement of 3 minimum monthly wages while leaving room for housing, health coverage, and the life you want in Pereira?
+**Primary decision:** Whether your documented pension meets Colombia's three-wage standard and you can arrange health coverage that works in Colombia.
 
-**Best fit:**  
-Americans ages 60–75 with stable pension paperwork, flexibility around exchange-rate shifts, and time to compare Centro and Pinares before signing a lease.
+**Best fit:** A retiree with a lifelong pension, time to gather apostilled paperwork, and willingness to scout Pereira before committing to a lease.
 
-**Biggest warning:**  
-The Pensionado requirement is tied to 3 minimum wages, not a fixed U.S. dollar amount. Your income paperwork and the current exchange rate matter right up to the application date.
+**Biggest warning:** The threshold is set in pesos, so its dollar value moves with the exchange rate, and Colombia is under a State Department Level 3 advisory.
 
-**Residency:**  
-Colombia’s Cancillería requires pension documentation and proof of health coverage in Colombia for the Pensionado route in 2026. The research used here does not provide a verified processing timeline in weeks or months.
+**Planning-budget lens:** User-reported prices put a one-bedroom outside the center at about $458 a month, and basic utilities, mobile, and broadband at about $183 combined.
 
-**Healthcare:**  
-Health coverage is part of the visa file. Before committing, ask providers such as Clínica Los Rosales and Clínica Comfamiliar what your chosen plan covers, and request a written quote from an insurer such as SURA.
+**Residency:** The visa is a temporary stay. Time on it counts toward a Resident visa after five years.
 
-**Housing / daily life:**  
-Numbeo’s October 2026 data places a one-bedroom around $670 in the city centre and $510 outside it. Centro and Pinares offer distinctly different daily rhythms.
+**Healthcare:** The visa file needs health coverage valid in Colombia, and U.S. Medicare doesn't work abroad.
 
-**Safety:**  
-Pereira is not one simple safety story. ColombiaMove’s neighborhood guidance points to different day-and-night considerations in Centro and Pinares, making a scouting stay more useful than a broad safety label.
+**Safety:** Colombia is Level 3, "Reconsider travel," issued March 31, 2026.
 
-## The Visa Question Starts With Your Paperwork
+## What the Pensionado Visa Requires
 
-The Pensionado path begins with one clear standard: a monthly pension equal to at least 3 Colombian minimum legal monthly wages. Because that standard changes when the minimum wage changes, there is no permanent U.S. dollar figure to carry forward from one year to the next.
+**Income requirement:** A certified lifetime pension of at least three monthly minimum legal wages. In 2026 the minimum wage is COP 1,750,905, so the threshold is COP 5,252,715.
 
-Your application also needs pension documentation and proof of health coverage that works in Colombia. Cancillería’s rules put both items at the center of the file; insurance is not something to leave for after arrival.
+The documents Cancillería lists:
 
-A second route, Rentista, may be relevant if you rely on documented income from outside Colombia rather than a retirement pension. It follows a different evidence trail, with financial documentation from public or private entities rather than pension records alone.
+- A pension certification that is apostilled and translated, or issued through a Colombian consulate.
+- A police record covering the last three years, apostilled and translated.
+- A medical certificate showing physical and mental fitness.
+- Proof of health coverage in Colombia, or a policy with national coverage against accident, illness, maternity, disability, hospitalization, death, and repatriation for the length of your stay.
 
-That makes the three-year question more practical than abstract. You are not only asking whether you can complete an application. You are asking whether you can keep your pension records, passport documents, income evidence, and health-coverage paperwork clean and current.
+The visa lasts up to three years and doesn't allow work. Cancillería also says it doesn't let the holder join Colombia's social security system unless a bilateral or multilateral agreement allows it. Fees have changed, and sources disagree, so ask the consulate for the current schedule.
 
-### Prepare the file before you fall in love with the listing
+## What the Exchange Rate Does to Your Threshold
 
-Start with the pension record that demonstrates recurring income. Then find a policy that explicitly covers care in Colombia and check the current 3-wage requirement with Cancillería before submitting anything.
+At the December 1 rate of 3,495.77 pesos per dollar, the threshold is about $1,503. Over November the peso weakened about 9.8%, with a high of 3,630.89, where the same threshold was about $1,447. A weaker peso lowers the dollars you need, but it also moves your costs. The 2027 minimum wage is now under negotiation, so the peso threshold will change on January 1.
 
-Bring together these documents before you apply:
+## What Pereira Costs
 
-- A valid passport and passport copy
-- Pension letters and payment records showing recurring income
-- Proof that your pension meets the 3-minimum-wage standard
-- Health-coverage evidence valid in Colombia
-- For Rentista applicants, statements or letters tracing outside income to its source
+These figures are user-reported and converted at 3,495.77 pesos per dollar. Numbeo's Pereira page, last updated November 16, 2026, rests on 8 contributors in the past 18 months, and its city-center rent is a single data point.
 
-The official sources in this research do not state Colombia’s tax-treaty status with the United States. Treat your U.S. and Colombian tax position as a separate planning task before you move.
+**One-bedroom outside the center:** about $458 a month (range $343–$572).
 
-And do not treat a favorable exchange rate as permanent. A change in the dollar’s buying power can affect how your pension feels in Pereira over a year, even when your routine remains the same.
+**One-bedroom in the center:** about $595 (single data point).
 
-## What Everyday Pereira Prices Can Tell You
+**Basic utilities:** about $143. **Mobile:** about $13. **Broadband:** about $27.
 
-Housing is where the comparison becomes real. A one-bedroom in the city-centre market, useful for comparing Centro listings, averages about $670. A one-bedroom outside the centre averages about $510; use that as a starting point when you look beyond the central area, including Pinares.
+**Casual restaurant meal:** about $8.58. **Dinner for two, mid-range:** about $42.91. **Cappuccino:** about $2.43. **One-way local bus ticket:** about $1.00.
 
-The rent is only half the story. Basic utilities for a typical apartment average about $161.29 monthly. Mobile service is about $13.69, and broadband is about $29.28. Before you compare apartments, ask which of those costs are included, because the answer can matter more than a small difference in advertised rent.
+ColombiaMove, an expat marketplace guide, gives neighborhood asking rents: Pinares about $257–$400 unfurnished, or $343–$515 furnished, and Álamos about $200–$315 unfurnished. These are asking ranges, not signed leases.
 
-Food and transportation help fill in the picture. A casual restaurant meal is about $8.39, while a modest mid-range dinner for 2 comes to about $48.39. A local bus ticket is about $1.13. A small grocery basket of milk, bread, and eggs is about $6.43.
+## Healthcare Starts With the Visa File
 
-### A Typical Day in Pereira
+The Pensionado file needs proof of health coverage that works in Colombia before you arrive. U.S. Medicare and Medicaid don't work abroad, and Colombian hospitals may ask for payment up front.
 
-Picture a Tuesday like this: begin with a $2.74 cappuccino, pick up milk, bread, and eggs for about $6.43, then take a $1.13 bus ride for an errand or an afternoon change of scenery. A casual lunch at about $8.39 keeps the day easy, while a dinner for 2 at about $48.39 is more of an occasion than an everyday habit.
+ColombiaMove names Clínica Los Rosales as the private hospital most expats use, and Clínica Comfamiliar and Hospital Universitario San Jorge for public care. It puts private "prepagada" insurance from insurers such as Sura or Compensar at 400,000–900,000 pesos a month depending on age, about $114–$257. That's a guide figure, not a quote.
 
-The point is not to build a perfect daily budget from a handful of prices. It is to see how a routine might feel. A small purchase at the market, a bus route, a walk through the neighborhood, and the distance to care all matter once you are imagining more than a vacation.
+One guide says you can enroll in Colombia's health system after arrival, while Cancillería says this visa doesn't allow joining it except under an agreement. Ask the consulate which applies to you.
 
-The Colombian peso is the local currency, and its movement against the dollar is part of the retirement calculation. Pereira’s price board is encouraging, but it is not a promise that every month will look the same.
+## Safety and Where You Live
+
+The State Department rates Colombia Level 3 for crime, terrorism, unrest, kidnapping, and natural disasters. It lists four departments and the Venezuela border region as Do Not Travel areas, and Risaralda, where Pereira sits, isn't one of them. It also warns that street crime occurs throughout the country and advises against hailing taxis on the street.
+
+ColombiaMove calls Pinares, El Vergel, and Álamos easy places to live and Centro fine for daytime errands but less comfortable at night. Test a neighborhood at different times of day before you sign a lease.
 
 ## Practical Comparison
 
-### Pensionado versus Rentista: two different proof trails
+### The threshold
 
-**What the evidence says:**  
-Pensionado relies on a retirement pension of at least 3 minimum monthly wages plus health coverage in Colombia. Rentista can rest on documented income from outside Colombia, with its own financial-evidence rules.
+**What the evidence says:** The requirement is COP 5,252,715 a month. That's about $1,503 today and moves with the peso.
 
-**What to check next:**  
-Put your most recent pension or outside-income records in one folder and compare them against current Cancillería instructions before choosing a route.
+**What to check next:** Get a pension certification that states the monthly amount, and check it against the current minimum wage.
 
-### Centro versus Pinares: the address changes the day
+### Neighborhoods
 
-**What the evidence says:**  
-Centro and Pinares are the 2 Pereira areas most often raised in expat-oriented neighborhood discussions. Their daily convenience, street activity, and after-dark comfort can differ across a 24-hour day.
+**What the evidence says:** Pinares asks about $257–$400 unfurnished, Álamos about $200–$315, and Numbeo's single center data point is about $595.
 
-**What to check next:**  
-Spend time in each area, walking to groceries, cafés, a bus stop, and a clinic in daylight and early evening.
+**What to check next:** Ask several agents for current asking rents and what each lease includes.
 
-### Health coverage before arrival versus care after arrival
+### Health coverage
 
-**What the evidence says:**  
-Health coverage is required for the Pensionado visa file. Clínica Los Rosales, Clínica Comfamiliar, and insurers such as SURA are practical names to bring into your comparison, though plan benefits vary.
+**What the evidence says:** The file needs coverage valid in Colombia, and private plans reportedly run about $114–$257 a month depending on age.
 
-**What to check next:**  
-Request written coverage details for routine visits, specialists, prescriptions, and emergency treatment. Then compare the terms before you decide which policy belongs in your visa file.
+**What to check next:** Request written quotes that name hospitalization, repatriation, and the length of coverage.
 
-### Price-board value versus exchange-rate risk
+### Price reliability
 
-**What the evidence says:**  
-Numbeo’s Pereira data was updated October 2, 2026, while Expatistan provides a second crowd-sourced cost reference from September 2026. Both are useful indicators, not fixed lease offers.
+**What the evidence says:** Numbeo's Pereira data comes from 8 contributors, and its center rent is one data point.
 
-**What to check next:**  
-Track the dollar’s purchasing power during your scouting period. Ask each landlord whether rent is set in local currency, whether utilities are separate, and how often the lease terms may change.
+**What to check next:** Compare Numbeo with listings and prices you see in person.
 
 ## The Trade-Off
 
-### What you may gain:
+You may gain a three-year legal stay, a path toward residence after five years, and a mid-sized city where a documented pension can cover everyday costs.
 
-- A legal Pensionado path based on documented pension income of at least 3 minimum monthly wages.
-- A city-centre one-bedroom benchmark of about $670 a month.
-- An outside-centre one-bedroom benchmark of about $510 a month.
-- A daily cost pattern that includes a $1.13 bus fare, a $2.74 cappuccino, and an $8.39 casual meal.
-- Two distinct areas, Centro and Pinares, to compare during a scouting stay.
+You may give up work rights, a fixed dollar threshold, simple access to Colombian public health coverage, and a calm safety picture. Colombia is Level 3, and street crime is a nationwide issue.
 
-### What you may give up:
-
-- A fixed dollar visa threshold, since the Pensionado standard is tied to 3 Colombian minimum wages.
-- A guaranteed lease price, since Numbeo’s October 2026 figures are market benchmarks rather than landlord offers.
-- Simple health-cost assumptions, since coverage depends on the policy you choose and the care you need.
-- An all-purpose safety answer, since Centro and Pinares can feel different by time of day and by street.
-- A quick processing estimate, because the official material in this research does not provide a verified timeline in weeks or months.
-
-Pereira may offer a gentler cost structure, but it asks you to be a careful observer—not just a hopeful applicant.
-
-![Pereira Colombia neighborhood daily life](https://images.unsplash.com/photo-1752337102930-ff0516093012?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxQZXJlaXJhJTIwQ29sb21iaWElMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTEyMDgyMzd8MA&ixlib=rb-4.1.0&q=80&w=1080)
-
-**Income requirement:** A documented monthly pension equal to at least 3 Colombian minimum legal monthly wages, plus health coverage valid in Colombia.
+![Pereira, Colombia neighborhood](https://images.unsplash.com/photo-1752337102930-ff0516093012?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxQZXJlaXJhJTIwQ29sb21iaWElMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTEyMDgyMzd8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. **Days 1–7:** Compare furnished one-bedrooms in Centro and Pinares. Ask whether utilities, broadband, and building charges are included in the monthly lease.
+1. Ask a Colombian consulate for the current Pensionado checklist and fee schedule, and how long processing takes.
+2. Get your pension certified and check the monthly amount against COP 5,252,715.
+3. Request written quotes from at least two insurers for coverage that meets the visa's list of risks.
+4. Spend time in Pinares, Álamos, and Centro in the morning and evening, and ask agents about current asking rents.
+5. Ask Clínica Los Rosales and Clínica Comfamiliar which plans they accept.
+6. Track the peso rate for a few weeks and recompute the threshold.
 
-2. **Days 8–14:** Assemble pension letters, payment records, your passport copy, and health-coverage evidence against Cancillería’s 3-minimum-wage Pensionado standard.
-
-3. **Days 15–21:** Contact Clínica Los Rosales and Clínica Comfamiliar to ask which insurers they accept for routine care, specialist appointments, and urgent treatment. Request written coverage details from SURA or another Colombian insurer, including whether the policy meets the visa health-coverage requirement.
-
-4. **Days 22–25:** Ride local buses between Centro and Pinares in the morning, afternoon, and early evening. Notice the walking distance to groceries, cafés, and medical services.
-
-5. **Days 26–30:** Compare Numbeo and Expatistan with the actual prices you encounter for meals, transport, market items, and housing inquiries. Keep those notes beside your pension-income records before deciding whether to apply.
-
-![Pereira Colombia street scene](https://images.unsplash.com/photo-1789009839449-86f86ed54c26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxQZXJlaXJhJTIwQ29sb21iaWElMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTEyMDgyMzd8MA&ixlib=rb-4.1.0&q=80&w=1080)
+![Pereira, Colombia street scene](https://images.unsplash.com/photo-1789009839449-86f86ed54c26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxQZXJlaXJhJTIwQ29sb21iaWElMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTEyMDgyMzd8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### What pension income is required for Colombia’s Pensionado visa?
+### What pension do I need for Colombia's Pensionado visa?
 
-Colombia’s Pensionado route requires a monthly pension equal to at least 3 minimum legal monthly wages. This is not a permanent dollar amount because Colombia’s minimum wage can change. You must also show health coverage that works in Colombia. (Cancillería — Visa M Pensionado)
+A certified lifetime pension of at least three monthly minimum legal wages, or COP 5,252,715 in 2026, about $1,503 at the December 1 rate. ([Cancillería](https://www.cancilleria.gov.co/node/26976))
 
-### What does a one-bedroom apartment cost in Pereira?
+### How long does the visa last, and can I work?
 
-Numbeo’s October 2, 2026 data lists a one-bedroom at about $670 in the city centre and about $510 outside the centre. Use the $670 figure when comparing central listings around Centro. Ask for a current furnished-lease quote and a written list of included utilities before you sign. (Numbeo — Cost of Living in Pereira)
+It lasts up to three years and doesn't allow work. Time on it counts toward the Resident visa after five years. ([Cancillería](https://www.cancilleria.gov.co/node/26976))
 
-### What do ordinary grocery and coffee prices look like in Pereira?
+### What does a one-bedroom cost in Pereira?
 
-A small basket of milk, bread, and eggs is about $6.43. A cappuccino is about $2.74, and a casual restaurant meal averages about $8.39. These prices give you a useful starting point for testing your own routine in person. (Numbeo — Cost of Living in Pereira)
+Numbeo's user-reported average is about $458 outside the center, and Pinares asking rents run about $257–$400 unfurnished. ([Numbeo](https://www.numbeo.com/cost-of-living/in/Pereira), [ColombiaMove](https://colombiamove.com/blog/living-in-pereira-colombia-expat-guide/))
 
-### How much should the exchange rate matter to a retiree?
+### Do I need health insurance for the visa?
 
-It matters each month because pension income may arrive in dollars while rent, food, transport, and services are paid locally. A one-bedroom benchmark of $510 or $670 can feel different when the dollar’s buying power shifts. Track the exchange rate alongside your actual expenses during a 30-day stay. (Investing.com — USD/COP Historical Data)
+Yes. You must show coverage in Colombia, or a policy with national coverage for accident, illness, maternity, disability, hospitalization, death, and repatriation. ([Cancillería](https://www.cancilleria.gov.co/node/26976))
 
-### Are Centro and Pinares equally suitable for retirees?
+### Is Pereira safe?
 
-No. Expat guidance treats Centro and Pinares as different choices, with Centro offering a more central daily rhythm and Pinares often drawing people who want a different residential feel. Spend at least 2 early evenings in each area before choosing where you would be comfortable living. (ColombiaMove — Living in Pereira, Colombia)
+The State Department rates Colombia Level 3 and lists Do Not Travel areas that don't include Risaralda. Street crime occurs throughout the country. ([State Department](https://travel.state.gov/en/international-travel/travel-advisories/colombia.html))
 
-## Check Today's Information Before You Decide
+## Check Today’s Information Before You Decide
 
-These 5 links cover the three official visa references and two current Pereira cost trackers used here.
-
-- [Cost of Living in Pereira](https://www.numbeo.com/cost-of-living/in/Pereira)
-- [Expatistan Cost of Living in Pereira](https://expatistan.com/cost-of-living/pereira)
-- [Visa M Pensionado](https://www.cancilleria.gov.co/node/26976)
-- [Special Temporary Pensioner’s Visa](https://www.cancilleria.gov.co/en/special-temporary-pensioners-visa)
-- [Normograma del Ministerio de Relaciones Exteriores](https://www.cancilleria.gov.co/normograma/compilacion/docs/pdf/resolucion_minrelaciones_5477_2022.pdf)
+- [Cancillería: Visa M Pensionado](https://www.cancilleria.gov.co/node/26976)
+- [Cancillería: Special Temporary Pensioner's Visa](https://www.cancilleria.gov.co/en/special-temporary-pensioners-visa)
+- [State Department: Colombia Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/colombia.html)
+- [Numbeo: Cost of Living in Pereira](https://www.numbeo.com/cost-of-living/in/Pereira)
 
 ## Sources & Verification
 
-- [Numbeo — Cost of Living in Pereira](https://www.numbeo.com/cost-of-living/in/Pereira) — Pereira rent categories, food items, utilities, dining, and transport prices; updated October 2, 2026.
-- [Expatistan — Cost of Living in Pereira](https://expatistan.com/cost-of-living/pereira) — a second crowd-sourced Pereira cost reference, updated September 2026.
-- [Cancillería — Visa M Pensionado](https://www.cancilleria.gov.co/node/26976) — Pensionado income threshold and health-coverage requirement.
-- [Cancillería — Special Temporary Pensioner’s Visa](https://www.cancilleria.gov.co/en/special-temporary-pensioners-visa) — official overview of pensioner visa categories.
-- [Ministerio de Relaciones Exteriores — Resolution 5477 of 2022](https://www.cancilleria.gov.co/normograma/compilacion/docs/pdf/resolucion_minrelaciones_5477_2022.pdf) — visa-category rules and supporting regulatory context.
-- [ColombiaMove — Living in Pereira, Colombia](https://colombiamove.com/blog/living-in-pereira-colombia-expat-guide/) — neighborhood context for Centro and Pinares.
+- [Cancillería: Visa M Pensionado](https://www.cancilleria.gov.co/node/26976) — threshold, documents, validity, and the social security note.
+- [Cancillería: Special Temporary Pensioner's Visa](https://www.cancilleria.gov.co/en/special-temporary-pensioners-visa) — English summary of the pensioner visa and its older fee figures.
+- [State Department: Colombia Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/colombia.html) — Level 3, issued March 31, 2026, and the Do Not Travel list.
+- [Numbeo: Cost of Living in Pereira](https://www.numbeo.com/cost-of-living/in/Pereira) — user-reported prices, last updated November 16, 2026.
+- [ColombiaMove: Living in Pereira](https://colombiamove.com/blog/living-in-pereira-colombia-expat-guide/) — neighborhood asking rents, hospitals, and insurance ranges.
+- [Caracol Radio: 2026 minimum wage](https://caracol.com.co/2026/11/30/como-se-liquida-la-prima-de-servicios-de-un-salario-minimo-2026-este-es-el-calculo-para-diciembre/) — COP 1,750,905 minimum wage.
+- [Noticias Caracol: TRM, December 1, 2026](https://www.noticiascaracol.com/economia/asi-quedo-el-precio-del-dolar-en-colombia-para-este-1-de-diciembre-subio-o-bajo-la-trm-so35) — 3,495.77 pesos per dollar, from the Banco de la República.
 
-Information checked: October 5, 2026
+Information checked: December 2, 2026
 
 ## Related Golden Horizons Guides
 
@@ -209,8 +178,6 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 ## Final Verdict
 
-**Golden Horizons Verdict: 🟢 SOLID OPTION**
+**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY SAFETY**
 
-For Americans ages 60–75 with pension income that meets Colombia’s 3-minimum-wage standard, Pereira is a credible retirement-visa option with manageable everyday costs and a clear official framework. It fits someone willing to organize the paperwork, compare health coverage carefully, and spend time in both Centro and Pinares before moving.
-
-If you want certainty from a fixed dollar threshold, a guaranteed lease price, or a neighborhood answer from afar, Pereira may frustrate you. If you are comfortable testing the details in person, it may be the kind of place where an ordinary Tuesday begins to look like a life you could genuinely enjoy.
+Pereira can suit a retiree with a documented lifetime pension of about $1,503 a month, who plans for private health coverage and accepts that the visa doesn't allow work. Colombia is under a State Department Level 3 advisory, so scout your neighborhood by day and by evening before you sign a lease. Test the paperwork and the street first, then decide.
