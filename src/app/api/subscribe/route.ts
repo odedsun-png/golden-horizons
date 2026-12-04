@@ -1,42 +1,22 @@
 // src/app/api/subscribe/route.ts
+// Server-side newsletter signup -> beehiiv. Logic lives in src/lib/beehiiv.ts.
 import { NextRequest, NextResponse } from "next/server";
-
-const BREVO_API_KEY = process.env.BREVO_API_KEY!;
-const BREVO_LIST_ID = 7;
+import { handleSubscribe, MSG_INVALID_EMAIL } from "@/lib/beehiiv";
 
 export async function POST(req: NextRequest) {
-  const { email, firstName, lastName } = await req.json();
-
-  if (!email || !email.includes("@")) {
-    return NextResponse.json({ error: "Valid email required" }, { status: 400 });
+  let body: unknown;
+  try {
+    body = await req.json();
+  } catch {
+    return NextResponse.json({ error: MSG_INVALID_EMAIL }, { status: 400 });
   }
 
-  const res = await fetch("https://api.brevo.com/v3/contacts", {
-    method: "POST",
-    headers: {
-      "api-key": BREVO_API_KEY,
-      "Content-Type": "application/json",
-      Accept: "application/json",
+  const result = await handleSubscribe(body, {
+    env: {
+      BEEHIIV_API_KEY: process.env.BEEHIIV_API_KEY,
+      BEEHIIV_PUBLICATION_ID: process.env.BEEHIIV_PUBLICATION_ID,
     },
-    body: JSON.stringify({
-      email,
-      attributes: {
-        FIRSTNAME: firstName || "",
-        LASTNAME: lastName || "",
-      },
-      listIds: [BREVO_LIST_ID],
-      updateEnabled: true,
-    }),
   });
 
-  if (res.status === 201 || res.status === 204) {
-    return NextResponse.json({ success: true });
-  }
-
-  const data = await res.json();
-  console.error("Brevo error:", data);
-  return NextResponse.json(
-    { error: data.message || "Subscription failed" },
-    { status: 500 }
-  );
+  return NextResponse.json(result.body, { status: result.status });
 }

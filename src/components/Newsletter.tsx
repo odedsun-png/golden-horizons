@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { getPageUtm, getHoneypotValue } from "@/lib/signup-attribution";
 
 export default function Newsletter() {
   const [firstName, setFirstName] = useState("");
@@ -20,7 +21,14 @@ export default function Newsletter() {
       const res = await fetch("/api/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, firstName, lastName }),
+        body: JSON.stringify({
+          email,
+          firstName,
+          lastName,
+          location: "global_footer",
+          utm: getPageUtm(),
+          company_website: getHoneypotValue(e.currentTarget as HTMLFormElement),
+        }),
       });
 
       const data = await res.json();
@@ -348,6 +356,9 @@ export default function Newsletter() {
                   >
                     {loading ? "Subscribing…" : "Get My Free Guide →"}
                   </button>
+                  <div aria-hidden="true" style={{ position: "absolute", left: "-10000px", top: "auto", width: "1px", height: "1px", overflow: "hidden" }}>
+                    <input type="text" name="company_website" tabIndex={-1} autoComplete="off" defaultValue="" />
+                  </div>
                 </form>
 
                 <div className="nl-trust">

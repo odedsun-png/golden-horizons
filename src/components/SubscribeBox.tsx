@@ -2,6 +2,7 @@
 "use client";
 
 import { useState } from "react";
+import { getPageUtm, getHoneypotValue } from "@/lib/signup-attribution";
 
 interface SubscribeBoxProps {
   variant?: "sidebar" | "inline";
@@ -40,6 +41,9 @@ export default function SubscribeBox({
         body: JSON.stringify({
           email,
           firstName: firstName || "",
+          location: "homepage_box",
+          utm: getPageUtm(),
+          company_website: getHoneypotValue(e.currentTarget as HTMLFormElement),
         }),
       });
 
@@ -194,6 +198,9 @@ export default function SubscribeBox({
                   ? "Sending..."
                   : "Get the Free Starter Kit →"}
               </button>
+              <div aria-hidden="true" style={{ position: "absolute", left: "-10000px", top: "auto", width: "1px", height: "1px", overflow: "hidden" }}>
+                <input type="text" name="company_website" tabIndex={-1} autoComplete="off" defaultValue="" />
+              </div>
             </form>
 
             {message && status === "error" && (
