@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { getPageUtm, getHoneypotValue } from "@/lib/signup-attribution";
 import s from "./subscribe.module.css";
 
 const TICKER_TEXT =
@@ -22,7 +23,12 @@ export default function SubscribeClient() {
       const res = await fetch("/api/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email: heroEmail }),
+        body: JSON.stringify({
+          email: heroEmail,
+          location: "subscribe_page",
+          utm: getPageUtm(),
+          gh_hp_ref: getHoneypotValue(e.currentTarget as HTMLFormElement),
+        }),
       });
       if (res.ok) {
         setHeroSuccess(true);
@@ -118,6 +124,9 @@ export default function SubscribeClient() {
                   >
                     {heroLoading ? "Sending…" : "Get Tomorrow's Story Free →"}
                   </button>
+                  <div aria-hidden="true" style={{ position: "absolute", left: "-10000px", top: "auto", width: "1px", height: "1px", overflow: "hidden" }}>
+                    <input type="text" name="gh_hp_ref" tabIndex={-1} autoComplete="new-password" defaultValue="" />
+                  </div>
                 </form>
                 {heroError && <p className={s.heroErrorMsg}>{heroError}</p>}
               </>

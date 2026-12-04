@@ -257,7 +257,7 @@ export default function TravelInsurancePage() {
         </footer>
       </main>
 
-      {/* Fires GA4 events on CTA clicks — use these to define your Brevo/GA conversion. */}
+      {/* Fires GA4 events on CTA clicks — use these to define your GA conversion. */}
       <Script id="ti-analytics" strategy="afterInteractive">
         {`
           document.querySelectorAll('[data-analytics-event]').forEach(function(link){
