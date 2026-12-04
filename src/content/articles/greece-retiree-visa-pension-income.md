@@ -2,9 +2,9 @@
 title: "Greece Retirement Residence for Americans: Who Qualifies, Required Income, and Key Caveats"
 category: Visa
 slug: greece-retiree-visa-pension-income
-date: 2026-12-03
+date: 2026-12-04
 image: https://images.unsplash.com/photo-1616763866684-b215941fae5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxHcmVlY2UlMjBjb2FzdHxlbnwwfDB8fHwxNzk2MzQ5NzUxfDA&ixlib=rb-4.1.0&q=80&w=1080
-description: "How Greece’s FIP and Golden Visa routes differ for American retirees, with key income, insurance, tax, and residency questions."
+description: "Greece's retirement permit asks for $3,789 a month in outside income, plus 20% for a spouse. See the 7% tax rule, insurance, and Golden Visa costs."
 featured: false
 ---
 
@@ -12,77 +12,80 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY RESIDENCY
 
-> **THE SHORT ANSWER:** Greece's retirement path is the Financially Independent Person permit, which asks for proof of at least about $3,789 a month in income from outside Greece, plus 20% for a spouse and 15% per child. You also need health insurance valid in Greece, a Greek address, and a promise not to work. The permit lasts three years and renews. The investment-based Golden Visa is a separate route starting near $270,675.
+> **THE SHORT ANSWER:** Greece's retirement path is the Financially Independent Person permit, which law firms say requires $3,789 a month in income from outside Greece, plus 20% for a spouse and 15% per child. The permit lasts three years and bars any work. The catch is that an official Greek regional page still lists an older, lower figure, so you must confirm the number with your consulate. The 7% pension tax rate is a separate application with its own October 31 deadline.
 
-How much income does Greece want to see from an American retiree? The figure is €3,500 a month for a single applicant, set by a 2024 ministerial decision, which comes to about $3,789 at the European Central Bank's December 3 reference rate. That's the first number to check against your pension, Social Security, and investment income.
+Start with the income number. The $3,789 figure is the legal euro amount, converted at the European Central Bank rate of 1.0827 on December 3, 2026. It comes from Greek law firm summaries of Article 163 of Law 5038/2023, not from a current official page.
 
-The famous 7% tax rate is a separate matter. It depends on where your tax residence sits, not on whether your permit is approved, and as an American you'll still owe the IRS on worldwide income. So the order of operations is income first, insurance second, tax third.
+That matters because the Attica regional administration's page, dated November 2023, still shows the older monthly floor of about $2,165, and a two-year permit. Treat the higher figure as the planning number until your consulate says otherwise.
 
 ## Retirement Snapshot
 
-**Primary decision:** Whether your documented foreign income clears Greece's monthly floor for a non-working permit, and whether you want to move your tax residence there.
+**Primary decision:** Whether your documented foreign income clears Greece's monthly floor for a non-working permit, and whether you also want to move your tax residence there.
 
-**Best fit:** Retirees with steady pension, Social Security, or investment income comfortably above the floor, who plan to live in Greece rather than visit.
+**Best fit:** Retirees with steady pension, Social Security, or investment income well above the floor, who plan to live in Greece rather than visit.
 
-**Biggest warning:** The permit bars work, and some official regional pages still show an older, lower income figure, so ask your consulate which one it applies.
+**Biggest warning:** The permit bars work, and official and law-firm sources disagree on the income figure and permit length.
 
-**Planning-budget lens:** The floor is an entry test, not a budget. Rent, insurance, taxes, and fees all come out of the same income.
+**Planning-budget lens:** The floor is an entry test, not a budget. Numbeo shows a one-bedroom in central Athens at about $712 a month and a single person's other costs at about $921, based on 2,404 entries across the city in the past 12 months, as of December 3, 2026.
 
-**Residency:** The permit is the I.8 permit, valid three years and renewable, and you first need a national D visa from your consulate.
+**Residency:** You first get a national D visa from the Greek consulate covering your state, then apply for the residence permit after you arrive.
 
-**Healthcare:** Insurance valid in Greece is required, advisers cite about $32,481 of cover including repatriation, and Medicare usually doesn't pay for care abroad.
+**Safety:** The State Department rates Greece Level 1, Exercise Normal Precautions, in an advisory last updated October 22, 2025. It notes petty crime in tourist areas and possible demonstrations that disrupt transport.
+
+**Healthcare:** The permit file needs a private insurance policy. Medicare usually won't pay for care in Greece.
 
 ## The Income Test
 
-Greece's rule for "persons with sufficient resources," known as the FIP route, is set in Article 163(8) of the Migration Code (Law 5038/2023) and a joint ministerial decision from 2024. [553][536] The floor is €3,500 a month for the main applicant. It rises by 20% for a spouse or partner, about $758, and by 15% for each child, about $568. [535] A couple therefore needs about $4,547 a month.
+The rule for "persons with sufficient resources" sits in Article 163, case 8, of Law 5038/2023. A Greek law firm's October 2024 note says the floor is about $3,789 a month in euro terms. It rises 20% for a spouse, about $758, and 15% for each child, about $568. A couple needs about $4,547 a month.
 
-The income has to come from outside Greece and arrive on its own: pensions, Social Security, dividends, interest, or rent. Remote work income isn't what the permit is designed for. [535] Foreigner, a reference site that links each figure to the Greek source, lists pension statements and Social Security award letters as proof. [535]
+The income has to come from outside Greece without you working there. Pensions, Social Security, dividends, interest, and rent are the usual proof. The Foreigner reference site says remote work for a U.S. employer is not the intended basis.
 
-Two cautions. The old threshold was €2,000 a month, and some official regional pages still show it. [535] And advisers disagree on a savings alternative, citing 12 months of the requirement, about $45,473, while no official figure was found. [535] Ask your consulate which numbers it uses.
+Two cautions. First, the Attica administration page still lists the old floor, and Foreigner says some regional pages do the same. Second, advisers cite about 12 months of the requirement, roughly $45,473, as a savings alternative, but no official figure was found. Ask your consulate which numbers it applies.
 
 ## How the Permit Works
 
-You apply in two steps. First you get a national D visa from the Greek consulate covering your U.S. state. After entering Greece, you file for the residence permit. [535]
+You apply in two steps. First you get a Type D national visa from the Greek consulate that covers your U.S. state. After you arrive in Greece, you file for the residence permit.
 
-The file usually includes:
+The Attica administration's page lists these items:
 
-- A passport and certified copy.
-- Proof of income, such as pension statements or a Social Security award letter.
-- A private health insurance policy valid in Greece.
-- An apostilled FBI background check and an apostilled birth certificate.
-- A Greek lease or property deed.
-- Four passport photos.
+- A certified copy of a valid passport.
+- The Type D visa.
+- A private insurance policy.
+- Proof of income, mainly a foreign pension or a bank statement.
+- Four passport-size photos for the card.
 
-After arrival, you get an AFM tax number, open a Greek bank account, pay the €1,000 permit fee, about $1,083, plus a small card fee, and give biometrics. [535] The permit lasts three years and renews for equal periods while you meet the income test. It doesn't allow work or running a business. [535][536]
-
-Plan on living in Greece. Long absences risk the renewal, and EU long-term resident status needs five years of continuous legal residence. [536] Citizenship takes 12 years on this permit unless you first switch to long-term residence. [536]
+The electronic fee is $1,083, plus about $17 for the residence card. Law firms and Foreigner say the first permit lasts three years and renews while you meet the income test. The Attica page, dated 2023, says two years. The permit does not allow employment in Greece.
 
 ## Insurance, Medicare, and Healthcare
 
-Greek authorities require health insurance valid in Greece for a long-stay visa and residence permit. Advisers report at least €30,000 of cover, about $32,481, including repatriation, and consulates check the policy wording. [535] Get written confirmation from the insurer that the policy meets the consulate's standard before you buy.
+The permit file needs a private insurance policy. Foreigner says advisers report at least $32,481 of medical cover including repatriation, and that this is not an official figure. Consulates check the policy wording, so get written confirmation from the insurer before you buy.
 
-Don't plan on Medicare for care in Greece. Medicare generally doesn't pay for health care outside the U.S., with narrow exceptions. [25] Keep your Medicare enrollment decisions separate from the insurance you buy for the permit.
+At home in 2026, Original Medicare charges a Part A deductible of $1,736 per benefit period and a Part B deductible of $283 a year. Medicare's own fact sheet says that in most situations it won't pay for health care you get outside the U.S. If you keep Medicare while living in Greece, you still pay its premiums while using Greek private care. Keep that decision separate from the permit policy.
 
 ## The 7% Tax Regime
 
-Article 5B of the Greek Income Tax Code lets qualifying foreign pensioners pay a flat 7% on foreign-source income for up to 15 tax years. [544][536] Guides describe the conditions as receiving a foreign pension from mandatory public insurance, an occupational fund, or a group pension policy, not having been Greek tax resident in five of the previous six years, and moving your tax residence from a state with a tax-cooperation agreement. [542] Greek tax residence generally means more than 183 days a year in Greece. [536]
+Article 5B of the Greek Income Tax Code lets qualifying foreign pensioners pay a flat 7% on foreign-source income for up to 15 tax years. Three conditions apply:
 
-Details are still shifting. One adviser says applications close October 31 of the relevant year, while a law firm says March 31. [537][544] Confirm the deadline and whether your pension type qualifies with a Greek tax adviser before you move.
+- You receive a pension from abroad, such as a mandatory scheme, an occupational fund, or a group pension contract.
+- You were not Greek tax resident in five of the six years before the move.
+- You move your tax residence from a country with a tax-cooperation agreement with Greece.
 
-As a U.S. citizen, you remain subject to U.S. tax on worldwide income wherever you live. [44] Whether the foreign tax credit or other rules offset the Greek tax is a question for a cross-border tax professional.
+The deadline changed this year. A Swiss-based advisory firm, citing Decision A.1192/2026 and Law 5313/2026, says applications are due by October 31. If you arrive after July 2, you can apply only in the following year. I could not open the AADE decision itself, so confirm the date with a Greek tax adviser.
+
+As a U.S. citizen, you stay subject to U.S. tax on worldwide income. The IRS says so directly. Whether the foreign tax credit offsets Greek tax is a question for a cross-border tax professional.
 
 ## Where the Golden Visa Fits
 
-The Golden Visa is an investment route, not a retirement route. Real estate must be a single property of at least 120 m², costing €800,000 (about $866,160) in Attica, Thessaloniki, Mykonos, Santorini, and islands with more than 3,100 residents, and €400,000 (about $433,080) elsewhere. A €250,000 threshold applies to conversions and listed-building restorations. [536]
+The Golden Visa is an investment route, not a retirement route. A single property must cost at least $866,160 in Attica, the Thessaloniki regional unit, Mykonos, Santorini, and islands with more than 3,100 residents, and at least $433,080 elsewhere. The main areas must measure at least 120 square meters.
 
-The permit lasts five years, has no minimum stay, and gives no right to work. [536] Choose it only if buying property is already your plan.
+A $270,675 tier covers certain conversions and listed-building restorations. The permit lasts five years with no minimum stay. Choose it only if buying property is already your plan.
 
 ## Practical Comparison
 
 ### The FIP income floor
 
 **What the evidence says:**  
-The floor is €3,500 a month, about $3,789, plus 20% for a spouse and 15% per child. An older €2,000 figure still appears on some official pages.
+Law firms put the floor at $3,789 a month, plus 20% for a spouse and 15% per child. The Attica page, dated 2023, still shows about $2,165.
 
 **What to check next:**  
 Ask your consulate which figure it applies and how it wants income documented.
@@ -90,7 +93,7 @@ Ask your consulate which figure it applies and how it wants income documented.
 ### Health insurance
 
 **What the evidence says:**  
-Insurance valid in Greece is required, and advisers cite about $32,481 of cover including repatriation.
+A private policy valid in Greece is required. Advisers cite about $32,481 of cover, which is not an official figure.
 
 **What to check next:**  
 Get written confirmation from the insurer that the policy meets your consulate's standard.
@@ -98,43 +101,43 @@ Get written confirmation from the insurer that the policy meets your consulate's
 ### The 7% tax regime
 
 **What the evidence says:**  
-The flat 7% rate applies to qualifying foreign pensions for up to 15 years, with strict conditions. Sources disagree on the application deadline. As a U.S. citizen you still owe U.S. tax.
+The flat rate runs up to 15 years and has strict conditions. The application deadline is reported as October 31, and you still owe U.S. tax.
 
 **What to check next:**  
-Ask a cross-border tax professional whether your pension qualifies and what the deadline is.
+Ask a cross-border tax professional whether your pension type qualifies and when to file.
 
 ### The Golden Visa
 
 **What the evidence says:**  
-It requires property of €250,000 to €800,000, about $270,675 to $866,160, and gives no work right.
+It needs a single property of $433,080 to $866,160 in most cases, and the main areas must measure 120 square meters.
 
 **What to check next:**  
 Consider it only if you already plan to buy property in Greece.
 
 ## The Trade-Off
 
-### What you may gain:
+**What you may gain:**
 
 - A three-year renewable residence permit based on foreign pension or passive income.
-- No investment requirement, unlike the Golden Visa.
+- No property purchase, unlike the Golden Visa.
 - A possible 7% flat tax on qualifying foreign pension income for up to 15 years.
 
-### What you may give up:
+**What you may give up:**
 
 - The right to work or run a business in Greece.
-- Flexibility, since the income floor rose from €2,000 to €3,500 and you must keep meeting it to renew.
-- Simplicity on tax, since moving tax residence adds Greek rules on top of U.S. filing.
+- Certainty, since sources disagree on the income floor and permit length.
+- Simple taxes, since a tax-residence move adds Greek rules on top of U.S. filing.
 
 ![Greece cityscape](https://images.unsplash.com/photo-1601581875039-e899893d520c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxHcmVlY2UlMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTYzNDk3NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Add up your reliable monthly foreign income and compare it with the floor for your household.
-2. Contact the Greek consulate covering your state and ask which income figure and proof it accepts.
-3. Collect your pension statements and Social Security award letter, and order an FBI background check.
+1. Add up your reliable monthly foreign income and compare it with the floor for your household, $4,547 for a couple.
+2. Contact the Greek consulate covering your state and ask which income figure, permit length, and proof it accepts.
+3. Collect your pension statements and Social Security award letter.
 4. Get written insurance quotes for Greece and ask each insurer to confirm the policy meets the consulate's requirements.
-5. Ask a cross-border tax professional whether your pension qualifies for the 7% regime and what the deadline is.
-6. Request a long-term rental quote in the neighborhood where you'd live, and check that Greek lease documents meet the permit file's needs.
+5. Ask a cross-border tax professional whether your pension qualifies for the 7% regime and what the filing date is.
+6. Request a long-term rental quote in Athens or the area you'd live, and compare it with Numbeo's $712 one-bedroom figure.
 
 ![Greece neighborhood](https://images.unsplash.com/photo-1568715684971-9ac138754ab9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHxlfHNlYXJjaHwxfHxHcmVlY2UlMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTYzNDk3NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
@@ -142,42 +145,42 @@ Consider it only if you already plan to buy property in Greece.
 
 ### What income do I need for Greece's retirement permit?
 
-The floor is €3,500 a month for one applicant, about $3,789, plus 20% for a spouse and 15% per child. Confirm the figure with your consulate. ([GreekProps](https://www.greekprops.com/golden-visa/residence-permits/), [Foreigner](https://foreigner.com/countries/greece/visas/financially-independent-person))
+The reported floor is $3,789 a month for one applicant, plus 20% for a spouse and 15% per child, and an official regional page still shows an older figure. Confirm the number with your consulate. ([stathaki-tsopela.gr](https://stathaki-tsopela.gr/en/immigration-law/financially-independent-persons-residence-permit-recent-changes-on-sufficient-resources/))
 
 ### Can I work in Greece on this permit?
 
-No. The permit doesn't allow work or running a business of any kind. ([GreekProps](https://www.greekprops.com/golden-visa/residence-permits/))
+No. The permit is for people with a stable income who do not work in Greece, and the fee is $1,083 plus about $17 for the card. ([apdattikis.gov.gr](https://apdattikis.gov.gr/en/process/2-2-1-financially-independent-individuals-article-20-paragraph-1-law-4251-14-issuance/))
 
 ### Do I need health insurance, and will Medicare cover me?
 
-You need private insurance valid in Greece, and advisers cite about $32,481 of cover. Medicare generally doesn't pay for care outside the U.S. ([Foreigner](https://foreigner.com/countries/greece/visas/financially-independent-person), [Medicare](https://www.medicare.gov/publications/11037-medicare-coverage-outside-the-united-states.pdf))
+You need a private policy valid in Greece. Medicare generally won't pay for care outside the U.S., and at home its 2026 deductibles are $1,736 for Part A and $283 for Part B. ([medicare.gov](https://www.medicare.gov/basics/costs/medicare-costs))
 
 ### Can I get the 7% tax rate on my pension?
 
-Possibly, if your pension and residence history meet the conditions, and you must apply on time. As a U.S. citizen you still owe U.S. tax on worldwide income. ([Amoiridis Greek Law Firm](https://www.greeklawfirm.us/legal-articles-media-us/greeces-7-tax-regime-for-foreign-pensioners/), [IRS](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad))
+Possibly, for up to 15 tax years, if you meet the pension and residence conditions and apply by October 31. As a U.S. citizen you still owe U.S. tax. ([sebsauerborn.com](https://www.sebsauerborn.com/the-brief/greece-7-percent-pension-tax-new-rules))
 
 ### Do I need the Golden Visa to retire in Greece?
 
-No. The Golden Visa requires a qualifying investment, starting near $270,675, and gives no work right. ([GreekProps](https://www.greekprops.com/golden-visa/residence-permits/))
+No. The Golden Visa needs a single property of at least $433,080, or $866,160 in high-demand areas, and gives a five-year permit. ([ibanet.org](https://www.ibanet.org/the-greek-golden-visa-after-2024-2026-overhaul))
 
 ## Check Today's Information Before You Decide
 
-- [Foreigner: Greece FIP visa](https://foreigner.com/countries/greece/visas/financially-independent-person)
-- [GreekProps: Greek residence permits compared](https://www.greekprops.com/golden-visa/residence-permits/)
 - [IRS: U.S. citizens and resident aliens abroad](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad)
 - [Medicare: Coverage outside the United States](https://www.medicare.gov/publications/11037-medicare-coverage-outside-the-united-states.pdf)
+- [Numbeo: Cost of living in Athens](https://www.numbeo.com/cost-of-living/in/Athens)
 
 ## Sources & Verification
 
-- [Foreigner: Greece FIP visa](https://foreigner.com/countries/greece/visas/financially-independent-person) — a reference site linking to Greek sources: income floor, family increments, documents, fees, and insurance.
-- [GreekProps: Greek residence permits compared](https://www.greekprops.com/golden-visa/residence-permits/) — a property agency's guide citing Law 5038/2023 and the 2024 ministerial decision; last verified October 20, 2026.
-- [Stathaki & Tsopela: FIP permit changes](https://stathaki-tsopela.gr/en/immigration-law/financially-independent-persons-residence-permit-recent-changes-on-sufficient-resources/) — a law firm note confirming the €3,500 floor and family increments (October 2024).
-- [Amoiridis Greek Law Firm: 7% regime](https://www.greeklawfirm.us/legal-articles-media-us/greeces-7-tax-regime-for-foreign-pensioners/) — Article 5B conditions and the 15-year term.
-- [IRS: U.S. citizens and resident aliens abroad](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad) — worldwide-income taxation.
-- [Medicare: Coverage outside the United States](https://www.medicare.gov/publications/11037-medicare-coverage-outside-the-united-states.pdf) — Medicare generally doesn't cover care abroad.
-- [European Central Bank: reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html) — the December 3, 2026 rate of 1.0827 used for dollar conversions.
+- [Attica Decentralised Administration: financially independent persons](https://apdattikis.gov.gr/en/process/2-2-1-financially-independent-individuals-article-20-paragraph-1-law-4251-14-issuance/) — official regional page dated November 1, 2023: 2,000 euros a month, 2 years, 1,000 euro fee, 16 euro card fee.
+- [Stathaki & Tsopela: FIP permit changes](https://stathaki-tsopela.gr/en/immigration-law/financially-independent-persons-residence-permit-recent-changes-on-sufficient-resources/) — law firm note of October 10, 2024: 3,500 euros a month, 20% and 15% increments, three-year permit.
+- [Foreigner: Greece FIP visa](https://foreigner.com/countries/greece/visas/financially-independent-person) — reference site: documents, work ban, adviser-cited 30,000 euro insurance cover.
+- [Sauerborn: Greece 7% pension tax rules](https://www.sebsauerborn.com/the-brief/greece-7-percent-pension-tax-new-rules) — Article 5B conditions, Decision A.1192/2026, October 31 deadline.
+- [IBA: Greek Golden Visa after 2024-2026 overhaul](https://www.ibanet.org/the-greek-golden-visa-after-2024-2026-overhaul) — 800,000 and 400,000 euro tiers, 120 square meters, five-year permit.
+- [Medicare.gov: costs](https://www.medicare.gov/basics/costs/medicare-costs) — 2026 Part A deductible $1,736, Part B deductible $283.
+- [State Department advisory feed](https://cadataapi.state.gov/api/TravelAdvisories) — Greece Level 1, published October 22, 2025.
+- [European Central Bank: reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html) — 1.0827 dollars per euro on December 3, 2026, used for all conversions.
 
-Information checked: December 3, 2026
+Information checked: December 4, 2026
 
 ## Related Golden Horizons Guides
 
@@ -194,4 +197,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY RESIDENCY**
 
-Greece suits an American retiree whose steady foreign income clears the monthly floor with room to spare and who is happy to live there without working. Confirm the exact figure and proof with your consulate, get an insurance policy it accepts, and treat the 7% tax rate as a separate decision with its own deadline. Settle those three before Greece becomes more than an appealing idea.
+Greece suits an American retiree whose steady foreign income clears the monthly floor with room to spare and who is happy to live there without working. Confirm the exact figure and permit length with your consulate, get an insurance policy it accepts, and treat the 7% tax rate as a separate decision with its own October 31 deadline. Settle those three before Greece becomes more than an appealing idea.
