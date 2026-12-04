@@ -2,13 +2,7 @@
 // Client-safe helper: reads UTM params from the current page URL so signup
 // forms can pass them to /api/subscribe. The server re-validates everything.
 
-const UTM_KEYS = [
-  "utm_source",
-  "utm_medium",
-  "utm_campaign",
-  "utm_content",
-  "utm_term",
-] as const;
+const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign"] as const;
 
 export function getPageUtm(): Record<string, string> {
   const out: Record<string, string> = {};
@@ -26,6 +20,6 @@ export function getPageUtm(): Record<string, string> {
 }
 
 export function getHoneypotValue(form: HTMLFormElement): string {
-  const v = new FormData(form).get("company_website");
+  const v = new FormData(form).get("gh_hp_ref");
   return typeof v === "string" ? v : "";
 }

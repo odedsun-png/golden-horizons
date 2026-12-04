@@ -27,7 +27,7 @@ export default function SubscribeClient() {
           email: heroEmail,
           location: "subscribe_page",
           utm: getPageUtm(),
-          company_website: getHoneypotValue(e.currentTarget as HTMLFormElement),
+          gh_hp_ref: getHoneypotValue(e.currentTarget as HTMLFormElement),
         }),
       });
       if (res.ok) {
@@ -125,7 +125,7 @@ export default function SubscribeClient() {
                     {heroLoading ? "Sending…" : "Get Tomorrow's Story Free →"}
                   </button>
                   <div aria-hidden="true" style={{ position: "absolute", left: "-10000px", top: "auto", width: "1px", height: "1px", overflow: "hidden" }}>
-                    <input type="text" name="company_website" tabIndex={-1} autoComplete="off" defaultValue="" />
+                    <input type="text" name="gh_hp_ref" tabIndex={-1} autoComplete="new-password" defaultValue="" />
                   </div>
                 </form>
                 {heroError && <p className={s.heroErrorMsg}>{heroError}</p>}

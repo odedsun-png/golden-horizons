@@ -18,17 +18,12 @@ export const SIGNUP_LOCATIONS = [
 ] as const;
 export type SignupLocation = (typeof SIGNUP_LOCATIONS)[number];
 
-export const UTM_KEYS = [
-  "utm_source",
-  "utm_medium",
-  "utm_campaign",
-  "utm_content",
-  "utm_term",
-] as const;
+// Only fields confirmed on beehiiv's create-subscription endpoint.
+export const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign"] as const;
 export type UtmKey = (typeof UTM_KEYS)[number];
 export type UtmParams = Partial<Record<UtmKey, string>>;
 
-export const HONEYPOT_FIELD = "company_website";
+export const HONEYPOT_FIELD = "gh_hp_ref";
 
 export const MSG_INVALID_EMAIL = "Valid email required";
 export const MSG_GENERIC_ERROR = "Something went wrong. Please try again.";
@@ -167,6 +162,29 @@ const INVALID: HandlerResult = { status: 400, body: { error: MSG_INVALID_EMAIL }
 const UPSTREAM_FAIL: HandlerResult = { status: 502, body: { error: MSG_GENERIC_ERROR } };
 const NOT_CONFIGURED: HandlerResult = { status: 503, body: { error: MSG_GENERIC_ERROR } };
 
+// Field names only (never values) from an upstream error body, for logs.
+export function errorKeys(text: string): string {
+  try {
+    const parsed: unknown = JSON.parse(text);
+    const keys = new Set<string>();
+    const visit = (v: unknown, depth: number) => {
+      if (depth > 3 || !v || typeof v !== "object") return;
+      if (Array.isArray(v)) {
+        v.forEach((x) => visit(x, depth + 1));
+        return;
+      }
+      for (const [k, val] of Object.entries(v as Record<string, unknown>)) {
+        if (/^[A-Za-z0-9_]{1,40}$/.test(k)) keys.add(k);
+        visit(val, depth + 1);
+      }
+    };
+    visit(parsed, 0);
+    return keys.size ? Array.from(keys).sort().join(",") : "none";
+  } catch {
+    return "unparseable";
+  }
+}
+
 function looksLikeExisting(text: string): boolean {
   return /already|exist|duplicate/i.test(text);
 }
@@ -186,7 +204,11 @@ export async function handleSubscribe(
   const parsed = parseSignupBody(body);
 
   // Honeypot filled: pretend success, do nothing.
-  if (parsed.honeypot) return SUCCESS;
+  if (parsed.honeypot) {
+    const b = body && typeof body === "object" ? (body as Record<string, unknown>) : {};
+    log(`honeypot_hit location=${normalizeLocation(b.location)}`);
+    return SUCCESS;
+  }
   if (!parsed.ok) return INVALID;
 
   const apiKey = (deps.env.BEEHIIV_API_KEY || "").trim();
@@ -234,8 +256,8 @@ export async function handleSubscribe(
       return SUCCESS;
     }
     if (res.status === 400 || res.status === 422) {
-      log(`beehiiv rejected subscription: status ${res.status}`);
-      return INVALID;
+      log(`beehiiv rejected subscription: status ${res.status} keys=${errorKeys(text)}`);
+      return /email/i.test(text) ? INVALID : UPSTREAM_FAIL;
     }
     log(`beehiiv subscribe failed: status ${res.status}`);
     return UPSTREAM_FAIL;

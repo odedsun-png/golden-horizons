@@ -116,10 +116,28 @@ test("invalid email -> 400, no upstream call", async () => {
   assert.equal(r2.status, 400);
 });
 
-test("beehiiv rejects email on create (400 non-duplicate) -> 400 invalid message, no body echo", async () => {
-  const r = await run({ email: "a@b.co" }, mockFetch(res(404, {}), res(400, { errors: [{ message: "Email is invalid SECRETDETAIL" }] })));
+test("beehiiv rejects email on create (400 mentioning email) -> 400 invalid message, no body echo", async () => {
+  logs.length = 0;
+  const r = await run({ email: "leak@b.co" }, mockFetch(res(404, {}), res(400, { errors: [{ message: "Email leak@b.co is invalid SECRETDETAIL" }] })));
   assert.deepEqual(r, { status: 400, body: { error: lib.MSG_INVALID_EMAIL } });
   assert.ok(!JSON.stringify(r).includes("SECRETDETAIL"));
+  assert.ok(!logs.join("\n").includes("leak@b.co"), "email must not be logged");
+  assert.ok(!logs.join("\n").includes("SECRETDETAIL"), "body text must not be logged");
+  assert.ok(logs.some((l) => l.includes("keys=errors,message")));
+});
+
+test("non-email 400/422 from beehiiv -> 502 generic, logs field names only", async () => {
+  for (const status of [400, 422]) {
+    logs.length = 0;
+    const r = await run(
+      { email: "a@b.co" },
+      mockFetch(res(404, {}), res(status, { errors: [{ code: "invalid_param", field: "custom_fields", message: "Unknown field SECRETDETAIL" }] }))
+    );
+    assert.deepEqual(r, { status: 502, body: { error: lib.MSG_GENERIC_ERROR } });
+    assert.ok(!logs.join("\n").includes("SECRETDETAIL"));
+    assert.ok(!logs.join("\n").includes(KEY));
+    assert.ok(logs.some((l) => l.includes("keys=code,errors,field,message")));
+  }
 });
 
 test("429 / 500 / 401 upstream -> 502 friendly error, no upstream body", async () => {
@@ -175,11 +193,18 @@ test("custom BEEHIIV_PUBLICATION_ID is used", async () => {
 
 test("honeypot filled -> silent success, no upstream call", async () => {
   const f = mockFetch();
-  const r = await run({ email: "bot@spam.com", company_website: "http://spam" }, f);
+  logs.length = 0;
+  const r = await run({ email: "bot@spam.com", location: "homepage_box", gh_hp_ref: "http://spam" }, f);
   assert.deepEqual(r, { status: 200, body: { success: true } });
   assert.equal(f.calls.length, 0);
+  assert.equal(lib.HONEYPOT_FIELD, "gh_hp_ref");
+  assert.deepEqual(logs, ["honeypot_hit location=homepage_box"]);
+  // old field name is no longer the trap (normal flow proceeds)
+  const f3 = mockFetch(res(200, {}));
+  await run({ email: "a@b.co", company_website: "x" }, f3);
+  assert.equal(f3.calls.length, 1);
   // honeypot even with invalid email still looks like success to the bot
-  const r2 = await run({ email: "junk", company_website: "x" }, mockFetch());
+  const r2 = await run({ email: "junk", gh_hp_ref: "x" }, mockFetch());
   assert.equal(r2.status, 200);
 });
 
@@ -204,7 +229,16 @@ test("UTM whitelist, truncation, control-char stripping", async () => {
   assert.equal(body.utm_medium, "x".repeat(100));
   assert.equal(body.utm_campaign, "winter");
   assert.ok(!JSON.stringify(body).includes("nope"));
-  assert.deepEqual(lib.normalizeUtm({ utm_content: "c", utm_term: "t", foo: "bar" }), { utm_content: "c", utm_term: "t" });
+  assert.deepEqual(lib.normalizeUtm({ utm_source: "s", utm_content: "c", utm_term: "t", foo: "bar" }), { utm_source: "s" });
+});
+
+test("utm_content / utm_term are not collected or sent", async () => {
+  const f = mockFetch(res(404, {}), res(201, {}));
+  await run({ email: "a@b.co", utm: { utm_content: "CONTENTX", utm_term: "TERMX" }, utm_content: "CONTENTX" }, f);
+  const sent = f.calls[1].init.body;
+  assert.ok(!sent.includes("CONTENTX") && !sent.includes("TERMX"));
+  assert.ok(!sent.includes("utm_content") && !sent.includes("utm_term"));
+  assert.deepEqual([...lib.UTM_KEYS], ["utm_source", "utm_medium", "utm_campaign"]);
 });
 
 test("location whitelist -> unknown falls back to global_footer", async () => {
@@ -251,6 +285,7 @@ test("save-answers: unknown subscriber (404) -> never creates", async () => {
   const f = mockFetch(res(404, {}));
   const r = await sa({ email: "new@b.co", region: "Europe", intent: 4 }, f);
   assert.equal(r.statusCode, 200);
+  assert.deepEqual(JSON.parse(r.body), { ok: true });
   assert.equal(f.calls.length, 1);
   assert.ok(!f.calls.some((c) => c.init.method === "POST"));
 });
@@ -285,6 +320,7 @@ test("save-answers: errors/timeouts/missing env/bad input all return 200 without
   for (const [body, f] of cases) {
     const r = await sa(body, f, { timeoutMs: 30 });
     assert.equal(r.statusCode, 200);
+    assert.deepEqual(JSON.parse(r.body), { ok: true });
     assert.ok(!r.body.includes("UPSTREAM"));
     assert.ok(!r.body.includes(KEY));
   }
@@ -298,4 +334,23 @@ test("save-answers: errors/timeouts/missing env/bad input all return 200 without
   assert.equal(bad.statusCode, 200);
   const get = await saveAnswers._handler({ httpMethod: "GET" }, { env: ENV, fetchImpl: mockFetch(), log });
   assert.equal(get.statusCode, 405);
+});
+
+test("save-answers: identical response for subscribed vs unknown vs error (no membership oracle)", async () => {
+  logs.length = 0;
+  const body = { email: "who@b.co", region: "Europe", intent: 1 };
+  const found = await sa(body, mockFetch(res(200, { data: { id: "s1" } }), res(200, {})));
+  const missing = await sa(body, mockFetch(res(404, {})));
+  const failed = await sa(body, mockFetch(res(500, "x")));
+  const patchFail = await sa(body, mockFetch(res(200, { data: { id: "s1" } }), res(400, "x")));
+  const noId = await sa(body, mockFetch(res(200, { data: {} })));
+  const invalid = await sa({ ...body, email: "bad" }, mockFetch());
+  const badJson = await saveAnswers._handler({ httpMethod: "POST", body: "{x" }, { env: ENV, fetchImpl: mockFetch(), log });
+  const noEnv = await saveAnswers._handler(evt(body), { env: {}, fetchImpl: mockFetch(), log });
+  for (const r of [missing, failed, patchFail, noId, invalid, badJson, noEnv]) {
+    assert.equal(r.statusCode, found.statusCode);
+    assert.equal(r.body, found.body);
+    assert.deepEqual(r.headers, found.headers);
+  }
+  assert.ok(!logs.join("\n").includes("who@b.co"), "email must not be logged");
 });

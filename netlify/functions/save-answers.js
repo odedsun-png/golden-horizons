@@ -2,8 +2,9 @@
 // to an EXISTING beehiiv subscriber. It never creates or reactivates anyone.
 //
 // Env: BEEHIIV_API_KEY (required), BEEHIIV_PUBLICATION_ID (optional).
-// Always answers 200 {ok} so the thank-you page still shows; upstream bodies
-// and errors are never echoed back, and the API key is never logged.
+// Always answers 200 {ok:true} on every POST path (found, not found, error) so
+// the response never reveals whether an email is subscribed; upstream bodies
+// are never echoed, and neither the email nor the API key is logged.
 
 var API_BASE = "https://api.beehiiv.com/v2";
 var DEFAULT_PUBLICATION_ID = "pub_e7ca4fb8-9208-45ba-b22a-b59bc28ae154";
@@ -74,12 +75,12 @@ async function handler(event, deps) {
   try {
     data = JSON.parse(event.body || "{}");
   } catch (e) {
-    return json(200, { ok: false });
+    return json(200, { ok: true });
   }
-  if (!data || typeof data !== "object") return json(200, { ok: false });
+  if (!data || typeof data !== "object") return json(200, { ok: true });
 
   var email = normalizeEmail(data.email);
-  if (!email) return json(200, { ok: false });
+  if (!email) return json(200, { ok: true });
 
   var customFields = buildCustomFields(data);
   if (customFields.length === 0) return json(200, { ok: true });
@@ -88,7 +89,7 @@ async function handler(event, deps) {
   var pubId = (env.BEEHIIV_PUBLICATION_ID || "").trim() || DEFAULT_PUBLICATION_ID;
   if (!apiKey) {
     log("beehiiv not configured");
-    return json(200, { ok: false });
+    return json(200, { ok: true });
   }
 
   var headers = {
@@ -107,14 +108,14 @@ async function handler(event, deps) {
       headers: headers,
       signal: controller.signal,
     });
-    if (lookup.status === 404) return json(200, { ok: false });
+    if (lookup.status === 404) return json(200, { ok: true });
     if (!lookup.ok) {
       log("beehiiv lookup failed: status " + lookup.status);
-      return json(200, { ok: false });
+      return json(200, { ok: true });
     }
     var found = await lookup.json().catch(function () { return null; });
     var id = found && found.data && found.data.id;
-    if (typeof id !== "string" || !id) return json(200, { ok: false });
+    if (typeof id !== "string" || !id) return json(200, { ok: true });
 
     // 2) Update only the whitelisted custom fields of that subscriber.
     var res = await fetchImpl(base + "/" + encodeURIComponent(id), {
@@ -125,12 +126,12 @@ async function handler(event, deps) {
     });
     if (!res.ok) {
       log("beehiiv update failed: status " + res.status);
-      return json(200, { ok: false });
+      return json(200, { ok: true });
     }
     return json(200, { ok: true });
   } catch (e) {
     log(e && e.name === "AbortError" ? "beehiiv request timed out" : "beehiiv network error");
-    return json(200, { ok: false });
+    return json(200, { ok: true });
   } finally {
     clearTimeout(timer);
   }
