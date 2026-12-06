@@ -1,190 +1,184 @@
 ---
-title: "Greece’s Financially Independent Person Visa for American Retirees: Eligibility, Thresholds, and Residency Realities"
+title: "Greece retiree residency for Americans: income threshold, docs, and liveability realities"
 category: Visa
 slug: greece-retiree-visa-pension-income-t71b
 date: 2026-12-06
 image: https://images.unsplash.com/photo-1629286521404-77161a73af35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxHcmVlY2UlMjBjb2FzdHxlbnwwfDB8fHwxNzk2NTYyNjE1fDA&ixlib=rb-4.1.0&q=80&w=1080
-description: "How Greece’s Financially Independent Person visa works for American retirees with foreign pension income."
+description: "Greece’s FIP residency route has a defined income test, but retirees must verify insurance, documents, and local living costs."
 featured: false
 ---
 
-# Greece’s Financially Independent Person Visa for American Retirees: Eligibility, Thresholds, and Residency Realities
+# Greece retiree residency for Americans: income threshold, docs, and liveability realities
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY COSTS
 
-> **THE SHORT ANSWER:** Greece’s Financially Independent Person, or FIP, route is designed for non-EU/EEA residents who can support themselves with stable foreign income and do not plan to work locally. A commonly cited planning benchmark is about €3,500 monthly for one applicant, though the current amount, dependent additions, insurance requirements, and consular procedures must be confirmed before applying. It is a residency path, not an automatic retirement approval.
+> **THE SHORT ANSWER:** Greece offers Americans a Financially Independent Person residency route, rather than a general “retirement visa.” Under [Joint Ministerial Decision 225679/2024](https://diavgeia.gov.gr/opendata/decisions/%CE%957%CE%94%CE%A0%CE%97-%CE%A632/document#page=191), Greece requires stable resources of $3,790 (€3,500) monthly for a single applicant, plus increases for dependents. Applicants need a national D visa, proof of lawful resources, and private health insurance. The residency route is clear; local living costs depend heavily on the city, neighborhood, housing, and insurance quote.
 
 ## Retirement Snapshot
 
-**Primary decision:** Whether your documented foreign pension or other steady income can meet Greece’s current FIP standard without relying on Greek employment.  
+**Primary decision:** Can your documented pension, investment income, or other lawful resources meet Greece’s single-applicant Financially Independent Person threshold?  
 
-**Best fit:** Americans with reliable foreign income, a plan for private insurance and housing, and patience for residency and tax paperwork.  
+**Best fit:** Americans with dependable non-work income who want a renewable Greek residence permit and do not need employment rights in Greece.  
 
-**Biggest warning:** The frequently cited income benchmark can vary by applicant circumstances and official interpretation. Confirm the current rule with the appropriate Greek authority before treating it as a qualification figure.  
+**Biggest warning:** The income threshold is only the entry test. Housing, insurance, taxes, and ordinary costs still need a location-specific plan.  
 
-**Planning-budget lens:** The FIP income test is separate from what daily life costs. Housing, insurance, taxes, residency fees, and travel still need their own current estimates.  
+**Planning-budget lens:** A national monthly living budget cannot be responsibly stated from the available figures. Gather dated quotes for rent, insurance, groceries, utilities, and transport in your chosen area.  
 
-**Residency:** FIP is an income-based, non-employment residency route for non-EU/EEA nationals.  
+**Residency:** The Financially Independent Person permit is issued under Article 163(8) of Law 5038/2023. It follows a national D-visa application and is renewable for three years.  
 
-**Safety:** Check the current U.S. State Department Greece advisory and any regional notices before travel or a scouting stay.  
+**Housing / daily life:** Long-term rent and everyday expenses vary substantially by neighborhood and season.  
 
-**Housing / daily life:** A long-term lease and a short exploratory stay are different products; price each separately before making plans.
+**Safety:** Before a scouting trip or move, check current Greece travel guidance from the U.S. State Department.  
 
-## Visa Eligibility and Residency Rules
+## Visa/Residency Rules and Thresholds
 
-The overlooked detail is that Greece’s retiree-style option is not officially a “pensioner visa” in the casual sense. The relevant route is commonly called the Financially Independent Person visa, and its central question is not whether you are retired—it is whether you can document sufficient foreign resources while agreeing not to take local employment.
+The overlooked detail is that Greece’s Golden Visa and its Financially Independent Person route are not the same thing. A retiree with pension income is generally looking at the Financially Independent Person, or FIP, residence permit—not an investment-based Golden Visa.
 
-For an American retiree, pension income can be part of that picture, as can other stable foreign income where accepted. The program is intended for non-EU/EEA nationals seeking residence without Greek employment. That makes it potentially useful for someone living on Social Security, a pension, investment income, or a combination of resources—but it does not mean any particular source or amount automatically meets the test.
+Article 163(8) of Law 5038/2023 provides the FIP route for third-country nationals who can support themselves without working in Greece. The route begins with a national D visa and continues with an application for the residence permit after arrival. The permit is renewable for three years, but it does not provide work authorization for the main permit holder or family members.
 
-A figure of about €3,500 per month for a single applicant is widely cited as a planning benchmark. Published guidance also commonly describes additions of roughly 20% for a spouse and 15% per child. Treat those figures as a starting point for planning, not a promise from every consulate or a substitute for current instructions. The exact calculation can depend on household makeup, documentation, and the authority handling the application.
+Under [Joint Ministerial Decision 225679/2024](https://diavgeia.gov.gr/opendata/decisions/%CE%957%CE%94%CE%A0%CE%97-%CE%A632/document#page=191), Greece requires stable resources of €3,500 monthly for the main applicant. The amount rises by 20% for a spouse and 15% for each child.
 
-The important distinction is simple: a manageable monthly lifestyle budget is not the same thing as qualifying income for residency. Someone may find Greece financially appealing yet still need to meet a substantially higher documented-income standard to use the FIP route.
+Here is the household math using the December 6, 2026 exchange rate of $1 = €0.923851:
 
-### A practical application checklist
+- **Single applicant:** $3,790 (€3,500) monthly  
+- **Couple:** $4,550 (€4,200) monthly  
+- **Couple with one child:** $5,110 (€4,725) monthly  
 
-Greek guidance describes FIP as a residence path tied to independent means and non-employment. Before building an application, confirm:
+A household living on typical Social Security income alone is unlikely to qualify unless its documented monthly benefit reaches the applicable household threshold.
 
-- The current income amount for a single applicant and any dependent additions.
-- Which income records the relevant Greek authority accepts as proof of stable foreign resources.
-- Whether the application is handled through the Greek consular jurisdiction serving your residence.
-- Current accommodation evidence requirements.
-- Current insurance requirements for the intended residency period.
-- Renewal timing and the income proof required after arrival.
+The financial proof can include foreign pension income, bank statements, or other lawful resources. The key question is not whether income carries the label “retirement pension,” but whether the applicant can document sufficient stable resources under the current rule.
 
-### FIP is not the Golden Visa
+### Documents and route
 
-Greece’s Golden Visa is a separate, investment-based residency route. It has its own legal framework and requirements; it is not simply an alternative name for the FIP program.
+The practical paperwork sequence is straightforward in concept, even if assembling it takes patience:
 
-That distinction matters because buying property, considering property, or having enough income are three separate questions. FIP focuses on independent means and no local work. The Golden Visa is tied to qualifying investment under its own rules. Neither route should be treated as a guaranteed approval.
+- Apply for a national D visa through the appropriate Greek mission before relocating.
+- Provide a valid passport and proof of sufficient financial resources.
+- Obtain private health insurance suitable for the residency application.
+- Apply for the FIP residence permit after entering Greece with the D visa.
+- Keep financial and residency documentation current for renewal.
 
-## Taxation and Financial Planning
+The [Greek Ministry of Migration and Asylum](https://migration.gov.gr/en/golden-visa/) and [Attica’s regional documentation pages](https://apdattikis.gov.gr/en/documents/) are sensible starting points for confirming the version of the list that applies to your case.
 
-The FIP decision is not finished when the visa paperwork is in order. A move to Greece can raise tax-residency questions, and those questions deserve as much attention as the income threshold.
+## Cost Anchors and Budget Modeling
 
-Greek tax guidance discusses a foreign-income regime under Article 5B of Law 4172/2013 that is often described as a 7% rate on qualifying foreign-source income for people who establish Greek tax residency under that framework. The potential duration is often described as lasting 15 to 20 years depending on individual circumstances and the applicable rules.
+The FIP threshold is a residency requirement, not a ready-made retirement budget. It tells Greece what financial capacity an applicant must show; it does not tell a retiree what a one-bedroom apartment, insurance policy, utility bill, or grocery basket will cost in a particular neighborhood.
 
-That can sound wonderfully tidy—the tax equivalent of finding a well-labeled drawer—but it is not a universal answer for every American retiree. Tax residence, treaty considerations, filing obligations, the character of pension income, and U.S. reporting remain important. A reader considering the FIP route should have both Greek and U.S. tax questions reviewed for their own circumstances.
+That distinction matters. Athens and Attica can have sharply different long-term housing quotes by area, while utilities can change with apartment size and season. A furnished exploratory stay is also not equivalent to a long-term lease. Use dated, neighborhood-specific quotes rather than treating a short stay or a nationwide average as a retirement budget.
 
-### The financial questions to settle before a move
+## A Residency Budget Test
 
-Start with the visa income question, then separate it from the household budget. Ask:
+**Headline budget:** No single monthly living budget is supported for all of Greece  
+**1-bedroom long-term rent:** Obtain dated long-term quotes for the chosen city and neighborhood  
+**Groceries / basic food:** Obtain a current local basket estimate  
+**Utilities + internet:** Obtain quotes reflecting the apartment size and season  
+**Local transportation:** Confirm current fares or passes in the intended city  
+**Dining / everyday extras:** Set a personal allowance after reviewing current local prices  
+**Estimated core monthly spend:** Cannot be calculated without dated local cost quotes  
+**Remaining buffer versus the single-applicant threshold:** Cannot be calculated because the threshold is a residency-resource test, not a living-cost allowance  
+**Income requirement:** Greece requires the applicable FIP monthly resource threshold for the household  
+**Evidence confidence:** MODERATE  
+**GH Budget Read:** VARIABLE — PRICE YOUR LOCATION  
 
-- Is your pension, Social Security, investment income, or other foreign income documented in the form required for FIP?
-- Does the current threshold apply to you alone or to a household?
-- Would becoming Greek tax resident affect how your income is taxed or reported?
-- What will insurance, residency administration, flights, deposits, and setup costs add to your first year?
-- Are you comparing a furnished short stay with a long-term rental, rather than accidentally comparing olives to orange groves?
-
-The better planning habit is to treat the FIP threshold as an eligibility screen and your own living budget as a separate exercise. Both need to work.
-
-### Living-cost context
-
-For a single long-term resident, dated local estimates place a one-bedroom rental at roughly €550 to €800 in outer Athens or Thessaloniki areas, while central Athens neighborhoods can run about €1,200 to €1,800 or more. Basic groceries are estimated around €260 to €320 monthly, utilities and internet around €115 to €185, and local transit around €30 to €40.
-
-Those figures are planning context rather than a complete retirement budget. They do not include insurance, residency fees, taxes, deposits, flights, or one-time setup costs.
+The major unpriced items are long-term rent, private health insurance, groceries, utilities, local transportation, travel to the United States, taxes, and residency-related costs. Any money left after a housing estimate would remain unallocated until those expenses are priced.
 
 ## Practical Comparison
 
-### FIP versus Golden Visa
-
+### FIP route versus Golden Visa
 **What the evidence says:**  
-FIP is an income-based residency route for non-EU/EEA nationals who will not work locally. The Golden Visa is a distinct investment-based program with separate rules.
+The FIP permit is the relevant route for financially independent Americans with pension or other non-work resources. Greece’s Golden Visa is a separate residency pathway.
 
 **What to check next:**  
-Read the current Greek government Golden Visa information and confirm which route matches your source of funds.
+Confirm that your intended route is Financially Independent Person residency under Article 163(8), not an investment-residency program.
 
-### Income threshold and dependents
-
+### Income requirement
 **What the evidence says:**  
-A monthly amount around €3,500 for a single FIP applicant is commonly cited, with commonly cited increases for a spouse and children. The precise current calculation should be confirmed with the authority handling your application.
+Greece requires the base FIP resource amount under Joint Ministerial Decision 225679/2024, with a 20% increase for a spouse and a 15% increase for each child.
 
 **What to check next:**  
-Request the current FIP income standard in writing from the Greek consular channel serving your jurisdiction.
+Ask the Greek mission handling your D-visa application which income records, bank statements, and translations it requires.
 
-### Foreign-income tax treatment
-
+### Private health insurance
 **What the evidence says:**  
-Greek guidance discusses a potential 7% foreign-income regime under Article 5B for qualifying tax residents. Its application depends on tax-residency status and individual facts.
+Private health insurance is part of the FIP documentation route, while the cost and scope of coverage vary by insurer and applicant.
 
 **What to check next:**  
-Review Article 5B guidance and ask a qualified cross-border tax professional how it could apply to your income sources.
+Request a residency-suitable private insurance quote and ask what exclusions, deductibles, and treatment locations apply.
 
-### Work restrictions
-
+### Local living costs
 **What the evidence says:**  
-FIP is built around financial independence and non-employment in Greece. It should not be treated as permission to take local work.
+Rent, utilities, groceries, and dining costs vary by location and are not set by the FIP threshold.
 
 **What to check next:**  
-Confirm the current permitted and prohibited activities under FIP before relying on any work-related income plan.
+Collect three dated long-term rental quotes and identify what each includes before deciding whether an area fits your income.
 
-### Travel-planning safety
-
+### Travel planning
 **What the evidence says:**  
-The U.S. State Department maintains travel guidance for Greece, including advisory information that can change.
+Safety and travel guidance are separate from FIP eligibility.
 
 **What to check next:**  
-Review the current Greece travel advisory and any regional notes before an exploratory trip.
+Review current U.S. State Department guidance before booking a scouting visit or beginning the D-visa process.
 
 ## The Trade-Off
 
 **What you may gain:**
-- A residency route designed for people supported by foreign income rather than Greek employment.
-- A possible foreign-income tax regime for qualifying Greek tax residents.
+- A lawful Greek residency route built around demonstrated independent resources.
+- A defined base income threshold rather than an open-ended financial test.
+- A renewable three-year residence permit if the requirements continue to be met.
 
 **What you may give up:**
-- The simplicity of treating a retirement pension as automatic permission to reside abroad.
-- Time and attention for ongoing income documentation, tax planning, insurance, and renewal requirements.
+- A substantial documented-income requirement, especially for couples and families.
+- The ability to work in Greece under the FIP permit.
+- Flexibility if local rent, insurance, and tax costs exceed your initial plan.
+- Time spent maintaining documents and handling renewals.
 
 ![Greece cityscape](https://images.unsplash.com/photo-1601581875039-e899893d520c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxHcmVlY2UlMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTY1NjI2MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Check the current FIP income threshold directly through Greek migration guidance and record the figure for your household size.
-2. Confirm with the Greek consular channel serving your residence which income documents it accepts for an FIP application.
-3. Review current Greek tax guidance on Article 5B and identify the questions that require individual tax advice.
-4. Check the latest U.S. State Department travel advisory for Greece, including any regional cautions relevant to a scouting trip.
-5. Collect current dated long-term rental listings in Athens outer neighborhoods and city-center areas; keep those separate from short-stay furnished listings.
-6. Ask the appropriate Greek authority whether private insurance is required for FIP residents and what proof is needed for an application or renewal.
+1. Confirm the current FIP monthly threshold and dependent increases with the [Greek Ministry of Migration and Asylum](https://migration.gov.gr/en/golden-visa/) and the [Decentralised Administration of Attica](https://apdattikis.gov.gr/en/documents/).  
+2. Obtain the current national D-visa document list from the Greek mission responsible for U.S. applicants in your jurisdiction.  
+3. Assemble a sample financial file using pension statements, bank records, and other proof of lawful resources.  
+4. Request a private health-insurance quote designed for a single FIP applicant, then review coverage limits and exclusions.  
+5. Gather three dated long-term rental estimates in the Greek city and neighborhoods you are seriously considering, noting lease length and included utilities.  
+6. Price a month of groceries, utilities, internet, transport, and modest dining using current local sources for that same area.  
+7. Review current U.S. State Department guidance for Greece before planning a scouting trip.  
 
 ![Greece neighborhood](https://images.unsplash.com/photo-1568715684971-9ac138754ab9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxHcmVlY2UlMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTY1NjI2MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### What is Greece’s income-based residency route for retirees?
+### Is there a Greece retirement visa for Americans?
 
-Greece’s retirement-oriented income route is commonly called the Financially Independent Person, or FIP, visa. It is intended for non-EU/EEA nationals who can support themselves through foreign resources and do not plan to work locally. Review the current application materials through the [Greek national visa information service](https://uk-gr.gvcworld.eu/en/visa-info-long-term-national-d-visa).
+Greece’s retiree-oriented route is the Financially Independent Person residence permit, rather than a broadly named retirement visa. It is tied to Article 163(8) of Law 5038/2023 and involves a national D visa followed by a residence-permit application. [TaxLaw: Financially Independent Person residence permit](https://www.taxlaw.gr/en/special-topics/issuance-of-residence-permit-to-financially-independent-persons-3/) explains the FIP framework.
 
-### What monthly income is typically cited for a single FIP applicant?
+### What monthly income is required for Greece’s FIP permit?
 
-A planning benchmark of about €3,500 per month is commonly cited for one applicant, with additional amounts often described for spouses and children. The amount and calculation method can vary with the current rules and the applicant’s circumstances, so confirm it before filing. For a current planning overview, see [Movingto’s Greece retirement-visa guide](https://movingto.com/gr/greece-retirement-visa).
+Under Joint Ministerial Decision 225679/2024, Greece requires $3,790 (€3,500) monthly in stable resources for the main applicant, with a 20% increase for a spouse and 15% for each child. Confirm the current figure and acceptable form of proof with the authority handling your application. [Joint Ministerial Decision documentation](https://diavgeia.gov.gr/opendata/decisions/%CE%957%CE%94%CE%A0%CE%97-%CE%A632/document#page=191) provides the current resource-threshold context.
 
-### Can an FIP resident work in Greece?
+### Can pension income count toward the FIP requirement?
 
-FIP is structured as a financially independent, non-employment residency route. Do not assume it authorizes local employment; verify permitted activities with the authority handling your visa application. The [Greek national visa information service](https://uk-gr.gvcworld.eu/en/visa-info-long-term-national-d-visa) is a useful starting point for long-stay visa procedures.
+Foreign pension income can be used as part of the proof of sufficient lawful resources, alongside bank statements or other qualifying resources. The applicant still needs to meet the applicable household threshold and submit the documents requested for the D-visa and permit process. [Attica regional documents](https://apdattikis.gov.gr/en/documents/) provides regional residency guidance.
 
-### Could Greece tax my foreign income if I become a resident?
+### Can an FIP permit holder work in Greece?
 
-Greek tax guidance discusses a possible 7% regime for qualifying foreign-source income under Article 5B, subject to tax-residency status and other conditions. Your pension type, other income, treaty position, and U.S. filing obligations all matter, so this calls for individual advice. Start with the [AADE foreign-income guidance](https://www.aade.gr/sites/default/files/2025-11/FAQs_omogeneis_en_0.pdf#page=11).
-
-### Is the Golden Visa the same as Greece’s FIP route?
-
-No. The Golden Visa is investment-based, while FIP is based on financial independence and non-employment. They lead to different planning questions, so compare the rules before assuming property investment is relevant to an income-based retirement plan. Greece’s [official Golden Visa information](https://migration.gov.gr/en/golden-visa/?trk=article-ssr-frontend-pulse_little-text-block) describes the investment route.
+No. The FIP route is intended for people supported by independent resources, and it does not provide employment rights in Greece for the main permit holder or accompanying family members. This is a central trade-off for retirees who may want occasional local employment after moving. [TaxLaw: Financially Independent Person residence permit](https://www.taxlaw.gr/en/special-topics/issuance-of-residence-permit-to-financially-independent-persons-3/) discusses the permit’s non-employment condition.
 
 ## Check Today’s Information Before You Decide
 
-- [Greek national visa information service](https://uk-gr.gvcworld.eu/en/visa-info-long-term-national-d-visa)
-- [AADE foreign-income guidance](https://www.aade.gr/sites/default/files/2025-11/FAQs_omogeneis_en_0.pdf#page=11)
-- [Greek Golden Visa information](https://migration.gov.gr/en/golden-visa/?trk=article-ssr-frontend-pulse_little-text-block)
-- [Greece retirement-visa guide](https://movingto.com/gr/greece-retirement-visa)
+- [Greek Ministry of Migration and Asylum: Golden Visa and residency information](https://migration.gov.gr/en/golden-visa/)
+- [TaxLaw: Financially Independent Person residence permit](https://www.taxlaw.gr/en/special-topics/issuance-of-residence-permit-to-financially-independent-persons-3/)
+- [Attica regional residency documents](https://apdattikis.gov.gr/en/documents/)
+- [Joint Ministerial Decision documentation](https://diavgeia.gov.gr/opendata/decisions/%CE%957%CE%94%CE%A0%CE%97-%CE%A632/document#page=191)
 
 ## Sources & Verification
 
-- [Greek national visa information service](https://uk-gr.gvcworld.eu/en/visa-info-long-term-national-d-visa) — long-stay national visa information and procedures.
-- [Supporting documents for Greek national visas](https://iq-gr.gvcworld.eu/sites/default/files/paragraph/files/supporting_documents_for_national_visa_jan_2022.pdf#page=93) — supporting-document guidance for national-visa applications.
-- [AADE foreign-income guidance](https://www.aade.gr/sites/default/files/2025-11/FAQs_omogeneis_en_0.pdf#page=11) — Greek tax guidance relevant to foreign income and residency questions.
-- [Greek Golden Visa information](https://migration.gov.gr/en/golden-visa/?trk=article-ssr-frontend-pulse_little-text-block) — official distinction and information for the investment-based Golden Visa route.
-- [Greece retirement-visa guide](https://movingto.com/gr/greece-retirement-visa) — context on commonly cited FIP income planning benchmarks.
-- [Kiplinger’s Greece retirement tax overview](https://www.kiplinger.com/taxes/can-you-afford-retirement-in-greece) — retirement-planning context for Americans considering Greece.
+- [Greek Ministry of Migration and Asylum: Golden Visa and residency information](https://migration.gov.gr/en/golden-visa/) — Greek residency pathways and related entry-and-permit information.
+- [TaxLaw: Financially Independent Person residence permit](https://www.taxlaw.gr/en/special-topics/issuance-of-residence-permit-to-financially-independent-persons-3/) — Article 163(8), the FIP permit, financial-resources requirement, renewals, and employment restrictions.
+- [Attica regional residency documents](https://apdattikis.gov.gr/en/documents/) — regional guidance on financially independent persons and residency documentation.
+- [Joint Ministerial Decision documentation](https://diavgeia.gov.gr/opendata/decisions/%CE%957%CE%94%CE%A0%CE%97-%CE%A632/document#page=191) — current FIP resource-threshold context and dependent increases.
+
+Currency conversion uses the exchange rate supplied for December 6, 2026: $1 = €0.923851.
 
 Information checked: December 6, 2026
 
@@ -203,4 +197,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY COSTS**
 
-Greece’s FIP route can be a sensible option for Americans with stable foreign income who do not need local employment. The central task is less romantic than choosing an island and more useful: confirm the current income standard, insurance expectations, tax implications, and renewal rules before turning a retirement dream into a residency plan.
+Greece’s FIP route gives pension-backed Americans a genuine residency path with a defined financial bar: $3,790 (€3,500) monthly for one applicant, before dependent increases. The larger question is whether your chosen Greek location works after rent, insurance, taxes, and daily expenses are priced. Confirm the documents first, then test the numbers in the neighborhood where you would actually live.
