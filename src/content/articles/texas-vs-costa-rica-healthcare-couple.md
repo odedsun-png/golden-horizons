@@ -3,152 +3,164 @@ title: "Texas vs. Costa Rica: Retiree Cost Comparison"
 category: Comparison
 slug: texas-vs-costa-rica-healthcare-couple
 date: 2026-12-10
-image: https://images.unsplash.com/photo-1674170110772-2fc6b278658e
-description: "Before taxes, Texas totals $2,163 a month and Costa Rica totals $1,257 for listed retiree costs."
+image: "https://images.unsplash.com/photo-1674170110772-2fc6b278658e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+description: "Houston vs. San José for a retiree: rent, groceries, utilities, Medicare Part B, the mandatory Caja contribution, taxes, and Costa Rica's pensionado residency."
 featured: false
 ---
 
 # Texas vs. Costa Rica: Retiree Cost Comparison
 
-**Golden Horizons Status:** 🟢 STRONG FIT TO TEST
+**Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
 
-> **THE SHORT ANSWER:** Before taxes, Texas totals $2,163 a month and Costa Rica totals $1,257 a month for the listed costs. Costa Rica is cheaper by $906 a month, or 42%. Lower rent accounts for most of the difference. The healthcare figures cover different programs, and Costa Rica’s contribution depends on pension income and resident enrollment.
+> **THE SHORT ANSWER:** On the same costs outside the center, a single retiree spends about $2,481 a month in Houston and $1,405 in San José, a gap of $1,076, or 43%. Rent and utilities drive it. San José's total includes Costa Rica's mandatory Caja health contribution, about $248 on an $1,800 benefit, but not private care. A higher rent source narrows the gap to $826.
 
 ## Retirement Snapshot
 
-**Primary decision:** Decide whether lower San José housing and basic healthcare costs fit your residency, tax, and care needs.  
-**Cheaper side:** Costa Rica by $906 a month.  
-**Biggest cost driver:** Rent.  
-**Biggest warning:** Costa Rica’s healthcare contribution depends on pension income. Medicare generally does not cover routine care there.  
-**Healthcare:** Texas uses the standard monthly Medicare Part B premium for enrollees. Costa Rica uses a Caja health contribution for a retiree resident with a $3,000 monthly pension.
+**Primary decision:** Whether San José's lower rent and utilities outweigh a mandatory public-health contribution with long waits.
+**Cheaper side:** Costa Rica by about $1,076 a month on the same costs.
+**Biggest cost driver:** Rent, followed by utilities.
+**Biggest warning:** Medicare doesn't cover care in Costa Rica, and Caja surgery waits average about 15 months.
+**Healthcare:** Both sides keep Medicare Part B. Costa Rica adds the Caja contribution, which depends on declared income.
 
 ## Monthly Costs: Texas And Costa Rica
 
-Texas figures are for Houston; Costa Rica figures are for San José.
+Texas figures are for Houston and Costa Rica figures are for San José. Both columns cover one person in a one-bedroom outside the center, using LivingCost.net for every line (Houston updated November 13, 2026 and San José November 17, 2026). Colón prices convert at the Central Bank of Costa Rica's reference buy rate of ₡440.96 per dollar on December 10, 2026. The figures are Houston first, San José second.
 
-- **Rent (1-bedroom):** Texas $1,564 · Costa Rica $794 — [LivingCost.net](https://www.livingcost.net/united-states-of-america/houston-tx) · [Prosperous Intelligence](https://prosperousintelligence.com/cost-of-living/cr/san-jose)
-- **Groceries:** Texas $161 · Costa Rica $133 — [U.S. Bureau of Labor Statistics](https://www.bls.gov/regions/mid-atlantic/data/averageretailfoodandenergyprices_usandSouth_table.htm) · [CostCompass](https://costcompass.net/price/milk/san-jose-costa-rica)
-- **Utilities (mixed-method bundle):** Texas $181 · Costa Rica $91 — [Public Utility Commission of Texas](https://ftp.puc.texas.gov/public/puct-info/industry/electric/rates/RESrate/rate24/Sept24Rates.pdf) · [Compañía Nacional de Fuerza y Luz](https://www.cnfl.go.cr/contenido/documentos/direccion_comercializacion/tarifas_vigentes_cnfl_09-09-2026.pdf)  
-  Texas includes electricity, heating, water, garbage, and internet. Costa Rica includes electricity, water, garbage, and internet. These utility figures are not on the same basis or level.
-- **Healthcare (per person, age 65):** Texas $203 · Costa Rica $187 — [Centers for Medicare & Medicaid Services](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles)  
-  Texas is the standard monthly Medicare Part B premium for enrollees. Costa Rica is a Caja, or Costa Rican Social Security Fund, health contribution for a retiree resident with a $3,000 monthly pension.
-- **Transport:** Texas $54 · Costa Rica $52 — [LivingCost.net](https://www.livingcost.net/united-states-of-america/houston-tx) · [Prosperous Intelligence](https://prosperousintelligence.com/cost-of-living/cr/san-jose)
-- **Taxes (on Social Security):** Texas $0 · Costa Rica check locally (see the 30-Day Test) — [AARP](https://www.aarp.org/retirement/social-security/questions-answers/which-states-do-not-tax-social-security-benefits/)
+- **Rent:** $1,564 · $547
+- **Utilities and internet:** $287 · $143
+- **Monthly transit pass:** $54 · $39
+- **Groceries (same monthly basket):** $189 · $134
+- **Dining (eight casual meals):** $184 · $91
+- **Medicare Part B (2026 premium):** $203 · $203
+- **Caja contribution (on an $1,800 benefit):** not applicable · $248
+- **Total:** $2,481 · $1,405
 
-**Monthly total (before taxes):** Texas $2,163 · Costa Rica $1,257  
-**Difference:** $906 a month (42%) in favor of Costa Rica
+In the center, the same costs total $3,041 in Houston and $1,758 in San José. With an $1,800 benefit, Houston leaves you $681 short and San José leaves $395. Dropping Part B, which carries a late-enrollment penalty if you return to Medicare, would leave $598 in San José.
 
-Basis: one retiree, monthly costs in U.S. dollars. Rent uses market one-bedroom figures. Groceries use a 12-item staple basket at the same monthly quantities. Utilities include electricity, heating where needed, water, garbage, and internet. Transport uses a monthly transit pass. Healthcare is the basic monthly cost for one person aged 65.
+The grocery basket is hypothetical but identical on both sides: 8 liters of milk, 4 kg of bread, 2 kg of rice, 24 eggs, 0.5 kg of cheese, 4 kg of chicken, 1 kg of beef, 3 kg each of apples, bananas, tomatoes, and potatoes, 2 kg of onions, and 4 heads of lettuce. It leaves out oil, coffee, fish, drinks, and snacks, so treat it as a floor.
 
-Evidence confidence: LOW. The utilities line is not on the same basis or level.
+Basis: Utilities cover electricity, heating, cooling, water, and garbage for a 915-square-foot apartment, plus internet. Car costs are excluded on both sides, and Houston is car-dependent.
 
-The Costa Rica tax line is left out of both totals. Texas does not tax Social Security benefits. U.S. citizens and residents can owe federal income tax on part of their Social Security benefits when combined income exceeds Internal Revenue Service thresholds, wherever they live. [Internal Revenue Service](https://www.irs.gov/faqs/social-security-income)
+Evidence confidence: MODERATE. LivingCost is crowdsourced, and another source disagrees on San José rent. San José listings read directly by Prosperous Intelligence average ₡351,526 (14 samples), or about $797, against LivingCost's $547. With the higher rent, San José totals $1,655, the gap narrows to $826, and an $1,800 benefit leaves $145.
 
 ## What These Numbers Leave Out
 
-Medicare generally does not pay for routine health care or supplies outside the United States. Limited exceptions apply. [Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
+**The Caja.** Residents must join Costa Rica's public health and pension insurer, and gaps in coverage can affect residency renewal. In 2026 the contribution is 7.05% on reference income up to ₡346,789, 9.98% up to ₡746,185, 13.77% up to ₡1,492,369, 16% up to ₡2,238,554, and 19.11% above that, and the rate applies to the whole reference income. At today's rate that works out to about $100 a month on a $1,000 pension, $248 on $1,800, and $413 on $3,000. The Caja sets your reference income after reviewing your documents. As of July 31, 2026, pending surgeries averaged a 452-day wait and orthopedic appointments 769 days, so many residents also pay for private care, which isn't priced here.
 
-The Costa Rica healthcare figure depends on pension income and resident enrollment. Request a written Caja enrollment and contribution estimate based on your pension income.
+**Medicare.** Medicare generally doesn't pay for care outside the United States, except in limited situations. Part B rises to $209.40 in January 2027.
 
-If eligible, U.S. Social Security payments can be sent electronically to a bank account in Costa Rica. [Social Security Administration](https://www.ssa.gov/forms/ssa-1199-op51.pdf)
+**Residency.** The pensionado permit is a temporary residence permit granted for renewable two-year periods. It needs a lifetime pension of at least $1,000 a month, or the equivalent in colones, and Social Security qualifies according to one guide.
+
+**Taxes.** Texas has no state income tax and doesn't tax Social Security, though federal tax can apply when your combined income exceeds IRS thresholds. Costa Rica taxes mainly income earned inside the country. A bill filed on September 22, 2026 would add a 15% tax on residents' foreign interest, dividends, royalties, rent, and capital gains. It hasn't passed, and as filed it doesn't list pensions or Social Security. You still file a U.S. return.
+
+**Getting paid.** Social Security can go to a Costa Rican account, which must be in colones (form SSA-1199-OP51) and converts at the daily exchange rate.
 
 ## Practical Comparison
 
-### Healthcare coverage
+### Rent
+**What the evidence says:**
+Outside the center, a one-bedroom averages $1,564 in Houston and $547 in San José, or $797 by a listings source. In the center it is $2,124 against $900.
+**What to check next:**
+Price a 30-day furnished stay and collect three dated listings in neighborhoods you'd consider.
 
-**What the numbers say:** The Costa Rica healthcare figure is lower. It is a Caja contribution for a retiree resident with a $3,000 monthly pension. The Texas figure is the standard Medicare Part B premium for one enrollee.
+### Everyday costs
+**What the evidence says:**
+The same grocery basket costs $189 in Houston and $134 in San José. Utilities and internet are $287 and $143.
+**What to check next:**
+Request utility bills from comparable homes in both cities.
 
-**What to check next:** Request a written Caja enrollment and contribution estimate based on your pension income.
+### Healthcare
+**What the evidence says:**
+The Caja costs about $100 to $413 a month, depending on declared income, with waits over a year for surgery.
+**What to check next:**
+Request a written Caja contribution estimate based on your pension, and price a private plan.
 
-### Housing
-
-**What the numbers say:** The listed one-bedroom rent is lower in Costa Rica.
-
-**What to check next:** Price a 30-day furnished San José stay in neighborhoods where you would live.
-
-### Utilities and getting around
-
-**What the numbers say:** Costa Rica has the lower listed utilities figure, while transit costs are close. The utility bundles are not on the same basis or level.
-
-**What to check next:** Obtain Houston and San José utility bills for comparable homes. Test transit routes to clinics and groceries.
+### Residency and taxes
+**What the evidence says:**
+The pensionado permit needs $1,000 a month, and the 15% foreign-income bill hasn't passed.
+**What to check next:**
+Ask a Costa Rica immigration lawyer how your benefit would be documented, and a tax professional about the bill.
 
 ## The Trade-Off
 
 **What you may gain:**
-- Lower listed rent and utilities in San José.
-- A lower listed healthcare contribution for a retiree resident with the stated pension income.
+- Rent about a third of Houston's and utilities about half.
+- A residency route with a $1,000 monthly income bar.
+- Social Security deposited directly into a Costa Rican account.
 
 **What you may give up:**
-- Medicare generally does not cover routine care abroad.
-- The Caja contribution depends on pension income.
+- Routine Medicare coverage, and a lifetime penalty if you drop Part B.
+- Public-system access without long waits, since the Caja averages over a year for surgery.
+- Dollar certainty, since the colón has strengthened and your purchasing power has fallen.
 
-![Costa Rica street scene](https://images.unsplash.com/photo-1717697453509-039c2dd77663)
+![Costa Rica street scene](https://images.unsplash.com/photo-1717697453509-039c2dd77663?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Request a written Caja enrollment and contribution estimate.
-2. Confirm residency eligibility and timeline.
-3. Price a 30-day furnished San José stay.
-4. Obtain Houston and San José utility bills for comparable homes.
-5. Test transit routes to clinics and groceries.
-6. Ask a tax professional about U.S. federal and Costa Rican tax treatment.
+1. Request a written Caja contribution estimate based on your actual pension.
+2. Confirm pensionado eligibility and timeline with a Costa Rica immigration lawyer.
+3. Price a 30-day furnished stay and collect three dated rental listings.
+4. Request utility bills from comparable homes in Houston and San José.
+5. Get a written private health-insurance quote for your age and history.
+6. Ask a tax professional about U.S. tax and Costa Rica's foreign-income bill.
 
-![Costa Rica daily life](https://images.unsplash.com/photo-1517760444937-f6397edcbbcd)
+![Costa Rica daily life](https://images.unsplash.com/photo-1517760444937-f6397edcbbcd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### Is healthcare cheaper in Costa Rica on these figures?
+### Is Costa Rica cheaper than Texas?
 
-Yes. The listed Costa Rica healthcare cost is $187, compared with $203 in Texas. Costa Rica’s figure is a Caja contribution for a retiree resident with a $3,000 monthly pension. Texas’s figure is the standard Medicare Part B premium. These are one-person figures, not couple out-of-pocket healthcare spending.
+On the same costs outside the center, San José totals about $1,405 against Houston's $2,481, a gap of $1,076. [LivingCost San José](https://www.livingcost.net/costa-rica/san-jose)
 
-### Does Medicare cover routine medical care in Costa Rica?
+### How much is the Caja contribution?
 
-No. Medicare generally does not pay for routine health care or supplies outside the United States. Limited exceptions apply. [Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
+It depends on declared income: about $100 a month at $1,000, $248 at $1,800, and $413 at $3,000, under the 2026 scale. [Costa Rican Insurance](https://www.costaricaninsurance.com/guides/caja-or-private-care-us-retirees-costa-rica)
 
-### Why is rent so different?
+### Does Medicare cover routine care in Costa Rica?
 
-The listed one-bedroom rent is lower in Costa Rica. Price local listings during a stay before choosing a neighborhood. [Prosperous Intelligence](https://prosperousintelligence.com/cost-of-living/cr/san-jose)
+No. Medicare generally does not pay for care outside the United States, except in limited situations. [Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
 
-### Does Texas tax Social Security benefits?
+### Does Texas tax Social Security?
 
-No. Texas does not tax Social Security benefits at the state level. Federal income tax can apply when combined income exceeds Internal Revenue Service thresholds, wherever you live. [AARP](https://www.aarp.org/retirement/social-security/questions-answers/which-states-do-not-tax-social-security-benefits/) [Internal Revenue Service](https://www.irs.gov/faqs/social-security-income)
+No. Texas has no income tax, though federal tax can apply. [AARP Texas](https://www.aarp.org/states/texas/state-tax-guide/)
 
 ### Can Social Security be sent to Costa Rica?
 
-Yes, if you are eligible. U.S. Social Security payments can be sent electronically to a bank account in Costa Rica. [Social Security Administration](https://www.ssa.gov/forms/ssa-1199-op51.pdf)
+Yes. You sign up with form SSA-1199-OP51, and the account must be in colones. [Social Security Administration](https://www.ssa.gov/forms/ssa-1199-op51.pdf)
 
-## Check Today’s Information Before You Decide
+## Check Today's Information Before You Decide
 
-- [Centers for Medicare & Medicaid Services](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles)
-- [Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
-- [Internal Revenue Service](https://www.irs.gov/publications/p915)
-- [Social Security Administration](https://www.ssa.gov/forms/ssa-1199-op51.pdf)
+- [Centers for Medicare & Medicaid Services: 2026 Part B premium](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles)
+- [Medicare.gov: travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
+- [Internal Revenue Service: Social Security income](https://www.irs.gov/faqs/social-security-income)
+- [Banco Central de Costa Rica](https://www.bccr.fi.cr/)
 
 ## Sources & Verification
 
-- [Centers for Medicare & Medicaid Services](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles) — 2026 standard Medicare Part B premium.
-- [Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — Medicare coverage outside the United States.
-- [Internal Revenue Service](https://www.irs.gov/publications/p915) — federal Social Security tax thresholds.
-- [Internal Revenue Service](https://www.irs.gov/faqs/social-security-income) — federal tax treatment of Social Security benefits.
-- [Social Security Administration](https://www.ssa.gov/forms/ssa-1199-op51.pdf) — electronic Social Security deposits to Costa Rica.
-- [Public Utility Commission of Texas](https://ftp.puc.texas.gov/public/puct-info/industry/electric/rates/RESrate/rate24/Sept24Rates.pdf) — Houston-area electricity-rate input.
-- [Compañía Nacional de Fuerza y Luz](https://www.cnfl.go.cr/contenido/documentos/direccion_comercializacion/tarifas_vigentes_cnfl_09-09-2026.pdf) — San José electricity tariff.
-- [U.S. Bureau of Labor Statistics](https://www.bls.gov/regions/mid-atlantic/data/averageretailfoodandenergyprices_usandSouth_table.htm) — Houston-side staple-basket pricing input.
-- [CostCompass](https://costcompass.net/price/milk/san-jose-costa-rica) — San José-side staple-basket pricing input.
-- [LivingCost.net](https://www.livingcost.net/united-states-of-america/houston-tx) — Houston rent and transit-pass figures.
-- [Prosperous Intelligence](https://prosperousintelligence.com/cost-of-living/cr/san-jose) — San José rent and transit-pass figures.
-- [AARP](https://www.aarp.org/retirement/social-security/questions-answers/which-states-do-not-tax-social-security-benefits/) — Texas Social Security state-tax treatment.
+- [LivingCost Houston](https://www.livingcost.net/united-states-of-america/houston-tx) — rent, utilities, internet, transit, and grocery prices, updated November 13, 2026.
+- [LivingCost San José](https://www.livingcost.net/costa-rica/san-jose) — the same lines in colones, updated November 17, 2026.
+- [Prosperous Intelligence: San José](https://prosperousintelligence.com/cost-of-living/cr/san-jose) — rent cross-check from 14 listings, October 2026.
+- [Banco Central de Costa Rica](https://www.bccr.fi.cr/) — reference buy rate of ₡440.96 per dollar on December 10, 2026.
+- [Centers for Medicare & Medicaid Services](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles) — 2026 Part B premium of $202.90.
+- [Medicare.gov: travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — Medicare's limits abroad.
+- [Costa Rican Insurance guide](https://www.costaricaninsurance.com/guides/caja-or-private-care-us-retirees-costa-rica) — 2026 Caja scale and waits to July 31, 2026 (secondary).
+- [Rio Times: Costa Rica public healthcare](https://www.riotimesonline.com/costa-rica-healthcare-caja-ebais-2026/) — Caja requirement for residency (secondary).
+- [Fragomen: pensionado residency](https://www.fragomen.com/insights/costa-rica-retirement-visa-pensionado.html) — two-year renewable permit and the $1,000 pension requirement.
+- [VidaLibrePlan: bill 25,796](https://www.vidalibreplan.com/en/insights/costa-rica-foreign-investment-income-tax-bill) — the proposed 15% tax (secondary).
+- [AARP Texas](https://www.aarp.org/states/texas/state-tax-guide/) — Texas has no income tax and doesn't tax Social Security.
+- [Social Security Administration: form SSA-1199-OP51](https://www.ssa.gov/forms/ssa-1199-op51.pdf) — direct deposit to Costa Rica in colones.
+- [Internal Revenue Service](https://www.irs.gov/faqs/social-security-income) — federal tax on Social Security.
 
-Exchange rate: USD 1 (base currency); CRC 442.532487 (ECB reference rate, 2026-12-10).
+Exchange rate: Central Bank of Costa Rica reference buy rate of ₡440.96 per dollar, December 10, 2026.
 
 Information checked: December 10, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
@@ -156,6 +168,6 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 ## Final Verdict
 
-**Golden Horizons Verdict: 🟢 STRONG FIT TO TEST**
+**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY HEALTHCARE**
 
-Costa Rica has lower listed rent, utilities, and healthcare costs than Texas. It requires careful checking of residency, healthcare enrollment, and tax treatment. Before taxes, Texas totals $2,163 a month and Costa Rica totals $1,257 a month. Request a written Caja contribution estimate based on your pension income.
+San José costs far less than Houston on rent and utilities, and the savings hold even with a higher rent source. The mandatory Caja contribution and its long waits are the main unknown, since private care isn't priced here. Get a written Caja estimate and a private-plan quote before you plan around the lower rent.
