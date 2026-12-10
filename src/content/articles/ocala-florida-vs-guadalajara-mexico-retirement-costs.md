@@ -3,173 +3,168 @@ title: "Ocala, Florida vs. Guadalajara, Mexico: Two Retirement Hubs, Two Price T
 category: Comparison
 slug: ocala-florida-vs-guadalajara-mexico-retirement-costs
 date: 2026-12-09
-image: https://images.unsplash.com/photo-1709065130843-7d68eff4c0b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080
-description: "Ocala, Florida totals $1,962 and Guadalajara, Mexico totals $2,587 monthly before taxes on four listed costs."
+image: "https://images.unsplash.com/photo-1709065130843-7d68eff4c0b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
+description: "Ocala vs. Guadalajara for a retiree: rent, groceries, utilities, transit, Medicare Part B, IMSS or private coverage, taxes, and Mexico's residency income test."
 featured: false
 ---
 
 # Ocala, Florida vs. Guadalajara, Mexico: Two Retirement Hubs, Two Price Tags
 
-**Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY COSTS
+**Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
 
-> **THE SHORT ANSWER:** On four included costs before taxes, Ocala totals $1,962 a month and Guadalajara totals $2,587. Ocala is cheaper by $625 a month, or 24%. Guadalajara’s lower listed rent does not offset its higher listed healthcare cost. Transport is not included because Guadalajara has no listed figure. Test healthcare eligibility, utilities, and transport before deciding.
+> **THE SHORT ANSWER:** On the same costs outside the center, a single retiree spends about $1,867 a month in Ocala and $1,132 in Guadalajara with low-cost IMSS coverage. If IMSS declines you and you buy a private plan, Guadalajara rises to $1,593 to $2,099. Mexico's residency income test, about $4,037 a month, is the larger hurdle.
 
 ## Retirement Snapshot
 
-**Primary decision:** Decide whether Guadalajara’s healthcare and residency requirements fit your plans before weighing its lower listed rent.  
-**Cheaper side:** Ocala by $625 a month.  
-**Biggest cost driver:** Healthcare, with Guadalajara carrying the larger listed figure.  
-**Biggest warning:** Guadalajara transport is left out, and its utilities figure omits water and garbage.  
-**Healthcare:** Ocala uses the standard Medicare Part B premium for enrollees. Guadalajara uses an annual Instituto Mexicano del Seguro Social (IMSS) family health-insurance contribution for a person aged 65.  
+**Primary decision:** Whether Guadalajara's lower rent survives the cost of health coverage and Mexico's residency income test.
+**Cheaper side:** Guadalajara by $735 with IMSS, and by $274 with the lowest-priced private plan. Ocala is cheaper by $232 at the top of the private range.
+**Biggest cost driver:** Rent, followed by health coverage.
+**Biggest warning:** The residency income test is about $4,037 a month, more than twice a typical $1,800 benefit.
+**Healthcare:** Both sides keep Medicare Part B. Guadalajara adds IMSS voluntary insurance or a private plan.
 
 ## Monthly Costs Side by Side
 
-Ocala figures are for Ocala. Guadalajara figures are for Guadalajara.
+Both columns cover one person in a one-bedroom outside the center. Prices come from Numbeo ([numbeo.com](https://www.numbeo.com)), shown through Fluxy: Ocala for December 2026 (14 contributors) and Guadalajara for October 2026 (47 contributors). Fluxy converts Numbeo's local prices to dollars at its own rate. The IMSS and private-plan lines use Banxico's official FIX rate of 19.7590 pesos per dollar on December 9, 2026. The figures are Ocala first, Guadalajara second.
 
-- **Rent (1-bedroom):** Ocala $1,382 · Guadalajara $725 — [Fluxy / Numbeo cost-of-living listing](https://fluxy.io/costofliving/city/us/ocala) · [Prosperous Intelligence](https://prosperousintelligence.com/cost-of-living/mx/guadalajara)
-- **Groceries:** Ocala $172 · Guadalajara $114 — [Sunday Saver](https://www.sundaysaver.com/state/florida/ocala) · [Prosperous Intelligence](https://prosperousintelligence.com/cost-of-living/mx/guadalajara)
-- **Utilities:** Ocala $205 · Guadalajara $31 — [UtilityFinder](https://utilityfinder.com/utilities/34474/) · [Paneles Solares GDL](https://panelessolaresgdl.mx/cuanto-cuesta-realmente-seguir-pagando-electricidad-durante-los-proximos-10-anos/)
-- **Healthcare (per person, age 65):** Ocala $203 · Guadalajara $1,717 — [Centers for Medicare & Medicaid Services](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles) · [Instituto Mexicano del Seguro Social](https://www.imss.gob.mx/node/1433)
-- **Transport:** Ocala $45 · Guadalajara check locally (see the 30-Day Test) — [MyLifeElsewhere](https://www.mylifeelsewhere.com/cost-of-living/ocala-c9280)
-- **Taxes (on Social Security):** Ocala $0 · Guadalajara check locally (see the 30-Day Test) — [AARP](https://www.aarp.org/retirement/social-security/questions-answers/which-states-do-not-tax-social-security-benefits/)
+- **Rent:** $1,036 · $490
+- **Utilities and internet:** $270 · $80
+- **Monthly transit pass:** $45 · $31
+- **Groceries (same monthly basket):** $153 · $132
+- **Dining (eight inexpensive restaurant meals):** $160 · $109
+- **Medicare Part B (2026 premium):** $203 · $203
+- **IMSS voluntary insurance (age 60 to 69):** not applicable · $87
+- **Total with IMSS:** $1,867 · $1,132
 
-U.S. citizens and residents owe federal income tax on part of their Social Security benefits when combined income exceeds Internal Revenue Service thresholds, wherever they live. [Internal Revenue Service](https://www.irs.gov/faqs/social-security-income)
+In the center, the same costs total $2,213 in Ocala and $1,502 in Guadalajara. With an $1,800 benefit, Ocala leaves you $67 short and Guadalajara leaves $668.
 
-**Monthly total (before taxes):** Ocala $1,962 · Guadalajara $2,587
+If IMSS declines you, Guadalajara replaces the $87 line with a private plan. One guide reports MXN 130,000 to 250,000 or more a year for ages 65 to 74, which is $548 to $1,054 a month. That puts Guadalajara's total at $1,593 to $2,099, leaving $207 at the low end and $299 short at the high end of an $1,800 benefit.
 
-Transport is left out of both totals. The 30-Day Test shows how to price it in Guadalajara.
+Basis: Utilities cover electricity, heating, cooling, water, and garbage for an 85-square-meter apartment, plus internet. The grocery basket is hypothetical but identical on both sides: 8 liters of milk, 8 loaves of bread, 2 kg of rice, 24 eggs, 0.5 kg of cheese, 4 kg of chicken, 1 kg of beef, 3 kg each of apples, bananas, tomatoes, and potatoes, 2 kg of onions, and 4 heads of lettuce. It leaves out oil, coffee, fish, drinks, and snacks, so treat it as a floor.
 
-**Difference:** $625 a month (24%) in favor of Ocala, Florida
-
-Basis: one retiree, monthly costs in U.S. dollars. Rent: market 1-bedroom figures. Groceries: a 13-item staple basket at the same monthly quantities on both sides (not total food spending). Utilities: electricity at 300 kWh a month, heating where winters need it, water and garbage, and internet. Transport: a monthly transit pass. Healthcare: the basic monthly cost for one person aged 65.
-
-Evidence confidence: MODERATE — the utilities line leaves out water and garbage on one side; the transport line is missing on one side.
-
-Ocala’s rent is for a median one-bedroom apartment in the city center. Guadalajara’s rent is for an average one-bedroom apartment outside the center.
-
-Ocala’s utilities figure includes electricity, heating, water and garbage, and internet. Guadalajara’s $31 figure omits water and garbage.
-
-Ocala’s healthcare figure is the standard Medicare Part B premium for enrollees. Guadalajara’s figure is an IMSS family health-insurance contribution for a person aged 65.
+Evidence confidence: MODERATE. Ocala's prices rest on two readings in December, and its safety index on about 10 respondents.
 
 ## What These Numbers Leave Out
 
-IMSS voluntary coverage has eligibility limits, including no pre-existing diseases. Ask whether your age, legal status, and medical history qualify. [Instituto Mexicano del Seguro Social](https://www.imss.gob.mx/node/1433)
+**Healthcare.** IMSS voluntary family insurance costs MXN 20,600 a year for ages 60 to 69, effective March 1, 2026, paid in advance. It excludes people with listed pre-existing conditions, including malignant tumors, chronic liver disease, kidney failure, and HIV, and some conditions carry waiting periods. There are no refunds. You also need a CURP and a social security number, so ask whether your residency card qualifies you. Private Mexican insurers underwrite medically and aren't required to cover pre-existing conditions.
 
-Medicare generally does not pay for health care or supplies received outside the United States, except in limited situations. It does not cover routine care in Mexico. [Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
+Medicare generally doesn't pay for care outside the United States. Neither column includes Medigap, Part D, or copays. Part B rises to $209.40 in January 2027, adding about $6.50 a month. Dropping it carries an extra 10% for each full 12 months you could have had it, for as long as you have Part B.
 
-Mexico’s treatment of Social Security income needs individual review.
+**Taxes.** Florida has no income tax and doesn't tax Social Security. Under the U.S.–Mexico treaty, Social Security is taxable only by the country that pays it, so Mexico doesn't tax your benefit. Federal tax still depends on your total income.
 
-Mexico’s temporary residence visa requires economic solvency or another listed qualifying condition. It allows foreigners to stay more than 180 days and up to four years. [Secretaría de Relaciones Exteriores](https://www.gob.mx/sre/acciones-y-programas/visa-de-residencia-temporal) · [Consulate of Mexico in Omaha](https://consulmex.sre.gob.mx/omaha/images/2025/residentemp.pdf)
+**Residency.** Mexico's temporary-residence visa lets you stay more than 180 days and up to four years, and you must collect your resident card within 30 days of entry. The official page requires "economic solvency" without listing amounts. Consulates set the dollar figures from a peso test pegged to the daily UMA unit, which is 117.31 pesos for 2026:
+
+- **Income:** 680 times the UMA, or 79,771 pesos a month, over the last six months, about $4,037 at Banxico's rate.
+- **Savings:** An average balance of 11,460 times the UMA, or 1,344,373 pesos, over 12 months, about $68,040.
+
+Consulates convert at their own rates, so the dollar amount varies. The Las Vegas consulate lists $4,630 and $78,025. An $1,800 benefit alone doesn't meet either test.
 
 ## Practical Comparison
 
-### Housing location
+### Rent
+**What the evidence says:**
+Outside the center, a one-bedroom averages $1,036 in Ocala and $490 in Guadalajara. In the center the figures are $1,382 against $860.
+**What to check next:**
+Collect three dated rental quotes in neighborhoods you'd consider in each city.
 
-**What the numbers say:** Ocala lists $1,382 for a city-center one-bedroom. Guadalajara lists $725 for an outside-center one-bedroom.
+### Everyday costs
+**What the evidence says:**
+The same grocery basket costs $153 in Ocala and $132 in Guadalajara. Utilities and internet are $270 and $80.
+**What to check next:**
+Price a week of your own groceries and request actual utility bills.
 
-**What to check next:** Request current one-bedroom rental quotes in the neighborhoods where you would live.
+### Healthcare
+**What the evidence says:**
+IMSS costs about $87 a month but excludes many pre-existing conditions, while one guide prices private plans at $548 to $1,054 a month.
+**What to check next:**
+Ask IMSS about eligibility and get two written private-plan quotes for your age and history.
 
-### Healthcare coverage
-
-**What the numbers say:** Ocala lists $203 for the standard Medicare Part B premium. Guadalajara lists $1,717 for an IMSS family health-insurance contribution at age 65.
-
-**What to check next:** Ask IMSS whether your age, legal status, and medical history qualify for voluntary coverage.
-
-### Utilities and getting around
-
-**What the numbers say:** Ocala lists $205 for utilities and $45 for a transit pass. Guadalajara lists $31 for an incomplete utility bundle and needs a local transport price.
-
-**What to check next:** Obtain Guadalajara water, internet, and electricity quotes. Then use local transit for a month and record actual trips and costs.
+### Residency and safety
+**What the evidence says:**
+The income test is about $4,037 a month, and Numbeo's safety index is 37.6 for Guadalajara and 54.7 for Ocala.
+**What to check next:**
+Ask your Mexican consulate for its current figure, and check the State Department advisory for Jalisco.
 
 ## The Trade-Off
 
-**What you gain:**
-- Lower listed rent in Guadalajara.
-- Lower listed grocery and utility figures in Guadalajara.
+**What you may gain:**
+- Rent about half of Ocala's, and utilities about a third.
+- A mild climate, with an annual mean of 19.9°C, so little heating or cooling.
+- Low-cost IMSS coverage if you qualify.
 
-**What you give up:**
-- IMSS voluntary coverage has eligibility limits, including no pre-existing diseases.
-- Temporary residency requires qualifying conditions.
+**What you may give up:**
+- Routine Medicare coverage, and a lifetime penalty if you drop Part B.
+- IMSS eligibility if you have a pre-existing condition, which can raise your cost to $548 or more a month.
+- A lower safety index and very low English proficiency.
 
 ![Guadalajara, Mexico street scene](https://images.unsplash.com/photo-1746419557682-21115eced897?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Use Guadalajara local transit for a month and record actual trips and costs.
-2. Request current one-bedroom rental quotes in Ocala and Guadalajara.
-3. Price the identical 13-item grocery basket in both cities.
-4. Obtain Ocala utility bills and Guadalajara water, internet, and electricity quotes.
-5. Ask IMSS whether your age, legal status, and medical history qualify.
-6. Ask your serving Mexican consulate about temporary-residence financial requirements.
+1. Collect three dated one-bedroom rental quotes in Ocala and Guadalajara and compare them with $1,036 and $490.
+2. Price the same 13-item grocery basket in both cities.
+3. Request Guadalajara utility bills and internet quotes from rental units.
+4. Ask IMSS whether your age, status, and medical history qualify, and get two private-plan quotes.
+5. Ask your Mexican consulate for its current income and savings figures for a temporary-residence visa.
+6. Check the current State Department advisory for Jalisco, and ride local transit for a week.
 
 ![Guadalajara, Mexico neighborhood daily life](https://images.unsplash.com/photo-1709426765602-b6be39cbe472?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### Is rent lower in Guadalajara, Mexico?
+### Is rent lower in Guadalajara?
 
-Yes. Guadalajara’s listed figure is $725 for an average one-bedroom apartment outside the center. Ocala’s listed figure is $1,382 for a median city-center one-bedroom. The locations differ, so compare current quotes for similar neighborhoods and apartment standards.
+Yes. Outside the center a one-bedroom averages $490 in Guadalajara against $1,036 in Ocala. [Fluxy Guadalajara](https://fluxy.io/costofliving/city/mx/guadalajara)
 
-[Prosperous Intelligence](https://prosperousintelligence.com/cost-of-living/mx/guadalajara)
+### How much does health coverage cost in Guadalajara?
 
-### Why is Guadalajara healthcare listed so much higher?
-
-Guadalajara’s $1,717 figure is an IMSS family health-insurance contribution for a person aged 65. Ocala’s $203 figure is the standard Medicare Part B premium for enrollees. These are different coverage costs, and IMSS voluntary coverage has eligibility requirements.
-
-[Instituto Mexicano del Seguro Social](https://www.imss.gob.mx/node/1433)
+IMSS voluntary insurance is MXN 20,600 a year for ages 60 to 69, about $87 a month, if you have no excluded pre-existing condition. One guide prices private plans at $548 to $1,054 a month. [IMSS](https://www.imss.gob.mx/node/1433)
 
 ### Does Medicare cover routine care in Mexico?
 
-No. Medicare generally does not pay for health care or supplies received outside the United States, except in limited situations. Medicare does not cover routine care in Mexico.
+No. Medicare generally does not pay for care outside the United States, except in limited situations. [Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
 
-[Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
+### Do Mexico or Florida tax Social Security?
 
-### What should I expect for utilities?
+Neither does. Florida has no income tax, and the U.S.–Mexico treaty makes Social Security taxable only in the paying country. [AARP Florida](https://www.aarp.org/states/florida/state-tax-guide/)
 
-Guadalajara’s $31 listed utility figure leaves out water and garbage. Ocala’s $205 bundle includes electricity, heating, water and garbage, and internet. Get current provider quotes before signing a lease.
+### What income does temporary residency need?
 
-[Paneles Solares GDL](https://panelessolaresgdl.mx/cuanto-cuesta-realmente-seguir-pagando-electricidad-durante-los-proximos-10-anos/)
+About 79,771 pesos a month, roughly $4,037, or an average balance near $68,040, though consulates set their own dollar amounts. [Secretaría de Relaciones Exteriores](https://www.gob.mx/sre/acciones-y-programas/visa-de-residencia-temporal)
 
-### How long can a temporary resident stay in Mexico?
+## Check Today's Information Before You Decide
 
-A Mexican temporary resident visa allows a stay of more than 180 days and up to four years. Applicants must demonstrate economic solvency or another listed qualifying condition.
-
-[Consulate of Mexico in Omaha](https://consulmex.sre.gob.mx/omaha/images/2025/residentemp.pdf)
-
-## Check Today’s Information Before You Decide
-
-- [Centers for Medicare & Medicaid Services](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles)
-- [Instituto Mexicano del Seguro Social](https://www.imss.gob.mx/node/1433)
-- [Internal Revenue Service](https://www.irs.gov/faqs/social-security-income)
-- [Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
-- [Secretaría de Relaciones Exteriores](https://www.gob.mx/sre/acciones-y-programas/visa-de-residencia-temporal)
+- [Centers for Medicare & Medicaid Services: 2026 Part B premium](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles)
+- [IMSS: voluntary family health insurance](https://www.imss.gob.mx/node/1433)
+- [Medicare.gov: late enrollment penalties](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties)
+- [Banco de México: exchange rates](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do)
+- [Secretaría de Relaciones Exteriores: temporary residence visa](https://www.gob.mx/sre/acciones-y-programas/visa-de-residencia-temporal)
 
 ## Sources & Verification
 
-- [Fluxy / Numbeo cost-of-living listing](https://fluxy.io/costofliving/city/us/ocala) — Ocala one-bedroom city-center rent.
-- [Prosperous Intelligence](https://prosperousintelligence.com/cost-of-living/mx/guadalajara) — Guadalajara rent and staple-basket groceries.
-- [Sunday Saver](https://www.sundaysaver.com/state/florida/ocala) — Ocala staple-basket groceries.
-- [UtilityFinder](https://utilityfinder.com/utilities/34474/) — Ocala utilities bundle.
-- [Paneles Solares GDL](https://panelessolaresgdl.mx/cuanto-cuesta-realmente-seguir-pagando-electricidad-durante-los-proximos-10-anos/) — Guadalajara utilities bundle and electricity tariff.
-- [Centers for Medicare & Medicaid Services](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles) — 2026 Medicare Part B premium.
-- [Instituto Mexicano del Seguro Social](https://www.imss.gob.mx/node/1433) — IMSS family health-insurance contribution.
-- [MyLifeElsewhere](https://www.mylifeelsewhere.com/cost-of-living/ocala-c9280) — Ocala monthly transit pass.
-- [AARP](https://www.aarp.org/retirement/social-security/questions-answers/which-states-do-not-tax-social-security-benefits/) — Florida Social Security state-tax treatment.
-- [Internal Revenue Service](https://www.irs.gov/faqs/social-security-income) — federal tax treatment of Social Security.
-- [Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — Medicare coverage outside the United States.
-- [Secretaría de Relaciones Exteriores](https://www.gob.mx/sre/acciones-y-programas/visa-de-residencia-temporal) — Mexico temporary-residence qualification.
-- [Consulate of Mexico in Omaha](https://consulmex.sre.gob.mx/omaha/images/2025/residentemp.pdf) — temporary-residence stay length.
+- [Fluxy: Ocala](https://fluxy.io/costofliving/city/us/ocala) — Numbeo-based prices, December 2026.
+- [Fluxy: Guadalajara](https://fluxy.io/costofliving/city/mx/guadalajara) — Numbeo-based prices, October 2026.
+- [IMSS](https://www.imss.gob.mx/node/1433) — voluntary family insurance rates effective March 1, 2026, and exclusions.
+- [Banco de México](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do) — FIX of 19.7590 pesos per dollar on December 9, 2026.
+- [Centers for Medicare & Medicaid Services](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles) — 2026 Part B premium of $202.90.
+- [Medicare.gov: late enrollment penalties](https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties) — 10% per full 12 months and the 2027 premium of $209.40.
+- [Medicare.gov: travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — Medicare's limits abroad.
+- [IRS: U.S.–Mexico income tax convention](https://www.irs.gov/pub/irs-trty/mexico.pdf) — Article 19 on Social Security.
+- [AARP: Florida state taxes](https://www.aarp.org/states/florida/state-tax-guide/) — no income tax and no tax on Social Security.
+- [Secretaría de Relaciones Exteriores](https://www.gob.mx/sre/acciones-y-programas/visa-de-residencia-temporal) — visa duration and the solvency requirement.
+- [Mexlaw: 2026 solvency requirements](https://mexlaw.com/residency-in-mexico-2026-economic-solvency-requirements-government-fees/) — UMA multiples (secondary).
+- [The Mexico Handbook: temporary residency](https://themexicohandbook.com/mexico-temporary-residency-financial-requirements-2026/) — Las Vegas consulate figures (secondary).
+- [MXMove: private health insurance](https://mxmove.com/articles/mexico-private-health-insurance-expats-2/) — private plan price range (secondary).
 
-Exchange rate: USD 1 (base currency); MXN 19.796 (ECB reference rate, 2026-12-09).
+Exchange rate: Banxico FIX of 19.7590 pesos per dollar, December 9, 2026.
 
 Information checked: December 9, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
@@ -177,6 +172,6 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 ## Final Verdict
 
-**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY COSTS**
+**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY HEALTHCARE**
 
-Ocala suits retirees who want Medicare access in the United States and a lower listed monthly total. Guadalajara has lower listed rent, groceries, and utilities. Its healthcare eligibility and incomplete utility figure need close attention. Ocala totals $1,962 a month before taxes on included lines. Guadalajara totals $2,587. Test Guadalajara transport, utilities, housing, and IMSS eligibility before moving.
+Guadalajara costs far less than Ocala on rent and utilities, but health coverage can erase much of the savings. Mexico's residency income test also asks for more than most Social Security checks. Get your consulate's figure and a written IMSS or private-plan answer before you plan around the lower rent.
