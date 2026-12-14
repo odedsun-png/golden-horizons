@@ -3,8 +3,8 @@ title: "Uruguay Residency for American Retirees: A Step-by-Step Starting Point"
 category: Visa
 slug: uruguay-residency-american-retirees
 date: 2026-12-13
-image: https://images.unsplash.com/photo-1582655946213-91e18600fc7c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxVcnVndWF5JTIwbGFuZHNjYXBlfGVufDB8MHx8fDE3OTcyMDYxOTd8MA&ixlib=rb-4.1.0&q=80&w=1080
-description: "A practical guide to Uruguay’s permanent-residency starting point, required documents, income evidence, fees, and questions to confirm."
+image: "https://images.unsplash.com/photo-1582655946213-91e18600fc7c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxVcnVndWF5JTIwbGFuZHNjYXBlfGVufDB8MHx8fDE3OTcyMDYxOTd8MA&ixlib=rb-4.1.0&q=80&w=1080"
+description: "How an American retiree applies for Uruguay's permanent residency: the steps, documents, income evidence, fees in dollars, and what to confirm first."
 featured: false
 ---
 
@@ -12,160 +12,161 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY RESIDENCY
 
-> **THE SHORT ANSWER:** Uruguay has a permanent-residency process for foreign nationals intending to settle there, and applications are handled in Uruguay through the Dirección Nacional de Migración. Retirees should expect document preparation and a review of their means of livelihood. Get written guidance for your income type before making a move.
-
-A move to Uruguay may begin less with choosing an apartment than with opening a document folder. The country has a formal permanent-residency path for people intending to settle there, but it asks you to show how you support yourself, prepare foreign records correctly, and handle the application in Uruguay.
-
-For an American retiree, the appeal is the clear starting framework. The complication is that your own income—Social Security, pension, investments, or a combination—needs individual confirmation before you make plans around it.
+> **THE SHORT ANSWER:** Uruguay's official residency list has no retirement visa. Retirees apply for permanent residency in Uruguay through the Dirección Nacional de Migración, proving income with a notarized certificate. The official page sets no minimum figure, and the government fees total up to about $136. U.S. citizens can enter without a visa for up to 90 days to start the process.
 
 ## Retirement Snapshot
 
-**Primary decision:** Can you document a sustainable livelihood and prepare the required foreign records for Uruguay’s permanent-residency process?  
-**Best fit:** Retirees comfortable handling a document-based application in Uruguay and confirming how U.S. income will be reviewed.  
-**Biggest warning:** A residency application is not permission to enter Uruguay, and no particular Social Security, pension, or investment amount should be assumed to qualify.  
-**Planning-budget lens:** Montevideo one-bedroom listings are asking prices, not a complete retirement budget or a residency income test.  
-**Residency:** Permanent residency is intended for foreign nationals planning to reside permanently in Uruguay.  
-**Housing / daily life:** Listings include examples in Centro, Tres Cruces, Cordón, Parque Batlle, and La Comercial, though advertised rents are not signed-lease evidence.  
-**Safety:** The U.S. State Department advises travelers to exercise increased caution in Uruguay because of crime.
+**Primary decision:** Whether you can document your income and assemble the foreign records Uruguay requires.  
+**Best fit:** Retirees comfortable handling a document-heavy application in Spanish, with an interpreter if needed.  
+**Biggest warning:** The official page names no income amount, so don't assume a particular Social Security or pension figure qualifies.  
+**Planning-budget lens:** The three fees total 838.60 UI, or up to roughly $136.  
+**Residency:** Permanent residency is open to any foreign national who intends to live in Uruguay permanently.  
+**Housing / daily life:** The median asking rent for a Montevideo one-bedroom is about UYU 27,500, or roughly $660.  
+**Safety:** The U.S. State Department rates Uruguay Level 2 for crime.
 
-## Uruguay’s Permanent Residency Route: What the Official Requirements Say
+## The Step-by-Step Process
 
-Uruguay does not present this as a retirement visa with a single income figure and a simple finish line. The official route is permanent residency for foreign nationals who intend to live in the country permanently, with the Dirección Nacional de Migración reviewing both your paperwork and your means of livelihood.
+1. **Enter Uruguay.** U.S. citizens need no visa for visits of 90 days or less. Residency applications are made in Uruguay, and no prior consular step is needed unless your nationality requires an entry visa.
+2. **Gather your documents.** The checklist is below. Everything must be original and current.
+3. **Start the application.** The online route uses a gub.uy login or another electronic ID, a form, and PDF uploads. You can instead start in person with a prior appointment.
+4. **Pay the fee.** Pay by bank transfer or the local payment network, and you'll get an email confirmation.
+5. **Wait for review.** Migración either accepts the file or sends observations to correct through your online inbox.
+6. **Attend your appointment.** Bring the original documents and a photo. Arriving more than 10 minutes late or without the mandatory documents forfeits the fee.
+7. **Add missing papers.** Pending documents are accepted in a single instance, not in parts.
 
-The core documents are familiar, though the sequencing matters: a valid identity document, criminal-record certificates, a vaccination certificate from an authorized Uruguayan health provider, and proof of how you support yourself. Foreign documents generally need apostille or legalization, and may need Spanish translation by a Uruguayan public translator.
+## Documents to Prepare
 
-For U.S.-born applicants, the official process describes fingerprinting at Interpol in Montevideo, which may allow Interpol to request an FBI background certificate. It is the sort of practical detail that is easier to sort out before appointments begin than after your paperwork has started piling up at home.
+- **Identity.** A valid original identity document.
+- **Criminal records.** National-level certificates from your home country and from every country where you lived at least six months in the last five years. State, departmental, and provincial certificates aren't accepted. U.S.-born applicants can have fingerprints taken at Interpol in Montevideo, which can then request the FBI certificate.
+- **Health.** A current health card and a vaccination certificate, both from a provider authorized by Uruguay's Ministry of Public Health.
+- **Photo.** A passport-style photo brought to the appointment.
+- **Proof of livelihood.** For a retiree, pensioner, or rentier abroad, a notarized certificate stating that status, the type of income, the nominal monthly amount, and how it is received in Uruguay.
+- **Marriage.** A marriage certificate issued within the last year, if you need to prove a relationship.
 
-Residency applications are made in Uruguay before the Dirección Nacional de Migración. Entry permission is a separate matter, so confirm current requirements for U.S. travelers before booking a flight.
+Foreign documents need an apostille or legalization and a translation by a Uruguayan public translator. Electronically issued documents that can be verified don't need an apostille. If you leave Uruguay for more than six months during the process, you must provide a new criminal-record certificate from where you stayed.
 
-The official service lists a procedure fee of 557.30 UI per person. It also lists a 55.70 UI migration certificate for obtaining an identity card and a separate 225.60 UI re-entry permit. Ask which fees apply to your case and confirm current payment details before filing.
+## Income, Fees, and Timing
 
-## What Retirees Must Confirm About Income, Timing, and Documents
+The official page requires proof that your income can support you, but states no minimum. Some guides plan around $1,500 a month for a single applicant. One traces that figure to a separate customs regime for retirees rather than to an immigration requirement, so treat it as a planning number only. Get written guidance for your income type, whether Social Security, a pension, investments, or a mix.
 
-The important question is not simply whether you have retirement income. It is whether the immigration authority will accept your particular records as proof that you can support yourself in Uruguay.
+**Fees.** The procedure fee is 557.30 UI, about UYU 3,753 or $90 at the December 13 UI value of UYU 6.7343 and about UYU 41.5 per dollar. The identity-card migration certificate is 55.70 UI, about $9, and the re-entry permit is 225.60 UI, about $37.
 
-The permanent-residency information calls for evidence of means of livelihood. For retirees or pensioners abroad, it requests a notarized certificate showing your status, income source, monthly nominal amount, and how the income is received in Uruguay. Before you rely on a plan, ask directly how the authority handles U.S. Social Security, private pensions, investment income, and income shared by a couple.
+**Timing.** The Interior Ministry says no time frame is stipulated, so it depends on your case and documents.
 
-A government-hosted decree also refers to retirees, pensioners, and rentiers showing both their status and income sufficient to cover expenses in Uruguay. Ask the Dirección Nacional de Migración how that standard applies to your application today.
+## Taxes, Everyday Costs, and Safety
 
-Then there is the question everyone wants answered: how long will it take? The Ministry of Interior says permanent residency has no stipulated processing timeframe; timing depends on the individual case and the documents submitted. That makes document validity dates, apostilles, translations, and appointment timing more important than trying to predict a finish line from abroad.
+**Taxes.** Legal residency is separate from tax residency. People who become Uruguayan tax residents from 2026, and weren't residents in the prior two years, can opt into a "tax holiday" on certain foreign capital income (interest, dividends, rents, and capital gains) for up to 11 years. Each year they must be present more than 183 days or meet a large investment condition. It isn't described as covering pensions, so confirm how it applies to you. U.S. filing continues under [our guide to U.S. taxes abroad](https://golden-horizons.org/us-taxes-after-retiring-abroad).
 
-## Everyday Costs and Safety Context
+**Everyday costs.** Rental.uy's December 8 data shows 5,879 Montevideo one-bedrooms, with a median asking rent of UYU 27,500 (about $660). The middle half asks UYU 24,000 to 31,500 (about $580 to $760). These are asking prices, not leases.
 
-Montevideo housing listings can be useful for a scouting trip, but they cannot tell you whether you qualify for residency or what a full retirement budget will be. One-bedroom listings include advertised examples beginning at UYU 8,000 and others between UYU 21,000 and UYU 26,000. Those are asking prices, not completed leases, furnished short-stay rates, or a verified market average.
-
-The useful comparison is simple: look at long-term listings and furnished short stays as two different markets. A long-term listing may show what you could pursue after settling in, but it does not tell you what you will pay while attending appointments and assembling documents.
-
-For personal security planning, the U.S. State Department places Uruguay at Level 2 and advises increased caution because of crime. It names Montevideo, Canelones, Maldonado, and Rivera among the departments where crime is most common. Treat that as a reason to inspect your intended area carefully during a scouting stay, not as a verdict on every neighborhood.
+**Safety.** The State Department's Level 2 advisory, issued July 28, 2026, says to exercise increased caution because of crime. Crime is most common in Montevideo, Canelones, Maldonado, and Rivera, and violent crime occurs across the country.
 
 ## Practical Comparison
 
 ### Application location
-
 **What the evidence says:**  
-Residency applications are made in Uruguay before the Dirección Nacional de Migración. Entry permission is a separate question.
-
+Applications are made in Uruguay before Migración, and U.S. citizens need no visa for visits of 90 days or less.  
 **What to check next:**  
-Confirm current entry requirements for U.S. nationals through official Uruguay government or consular guidance before arranging travel.
+Confirm current entry rules with Uruguay's consular guidance before booking.
 
 ### Income evidence
-
 **What the evidence says:**  
-The permanent-residency process requires means-of-livelihood documentation, without a universal retiree income figure in the current materials.
-
+A notarized certificate must state your status, income type, nominal monthly amount, and how you receive it in Uruguay. No minimum is stated.  
 **What to check next:**  
-Ask the Dirección Nacional de Migración how it evaluates U.S. Social Security, private pensions, investment income, and household income.
+Ask Migración in writing how it treats Social Security, pensions, investments, and household income.
 
 ### Document preparation
-
 **What the evidence says:**  
-Identity, criminal-record, vaccination, apostille or legalization, and translation requirements are part of the official framework.
-
+You need national criminal records for the last five years' countries, a health card, a vaccination certificate, and apostilled, translated foreign papers.  
 **What to check next:**  
-Request current certificate-validity windows and confirm the sequence for apostilles, translations, and any Interpol fingerprinting.
+Confirm certificate-validity windows and the order for apostilles, translations, and Interpol fingerprinting.
 
 ### Processing pace
-
 **What the evidence says:**  
-There is no stipulated permanent-residency processing timeframe; timing depends on the case and documents submitted.
-
+No time frame is stipulated, and a stay abroad of more than six months during the process requires a new record.  
 **What to check next:**  
-Ask for current timing expectations, appointment availability, re-entry arrangements, and any continued-presence requirements in writing.
+Ask about appointment availability and re-entry arrangements, and plan to be in Uruguay.
 
 ### Safety
-
 **What the evidence says:**  
-The U.S. State Department advises increased caution in Uruguay because of crime and names several departments where crime is most common.
-
+The advisory is Level 2 for crime, with four named departments.  
 **What to check next:**  
-Review the current advisory and assess the intended neighborhood in person during a scouting visit.
+Review the current advisory and inspect your intended neighborhood in person.
 
 ## The Trade-Off
 
-The attraction is straightforward: Uruguay has a formal route for foreign nationals who intend to settle permanently, and the published framework tells you which core records to begin gathering.
+**What you may gain:**  
+- A formal permanent-residency route with a published checklist.  
+- Modest government fees, up to about $136 in total.  
+- Visa-free entry to begin the process.  
 
-The trade-off is uncertainty where it matters most. You will need to confirm how your income will be evaluated, manage foreign-document formalities, handle the process in Uruguay, and keep entry permission separate in your planning. The paperwork is not necessarily the hard part; the hard part is getting the details right before you depend on them.
+**What you may give up:**  
+- A published income test you can plan around.  
+- A predictable completion date.  
+- Flexibility to leave for long periods mid-process.  
 
 ![Uruguay cityscape](https://images.unsplash.com/photo-1772717138614-e1a684cccd10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxVcnVndWF5JTIwc3RyZWV0JTIwbGlmZXxlbnwwfDB8fHwxNzk3MjA2MTk4fDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Confirm current U.S.-national entry requirements through official Uruguay government or consular guidance before booking travel.
-2. Contact the Dirección Nacional de Migración and ask how it assesses U.S. Social Security, pensions, investment income, and household income.
-3. Build a document inventory using the official checklist: identity documents, criminal records, vaccination documentation, livelihood evidence, apostilles or legalization, and translations.
-4. Ask the authority to confirm document-validity windows, current fees, appointment steps, re-entry arrangements, and any continuing obligations in writing.
-5. If you visit Montevideo, compare long-term one-bedroom asking listings with furnished short-stay options rather than assuming one price represents both.
-6. Review the current U.S. travel advisory and inspect the intended area personally.
+1. Confirm that U.S. citizens can enter visa-free for 90 days, and plan your arrival around the process.
+2. Ask Migración how it assesses U.S. Social Security, pensions, investment income, and household income.
+3. Order national-level criminal records for every country where you lived at least six months in the last five years.
+4. Get a current health card and vaccination certificate from an authorized Uruguayan provider.
+5. Ask a Uruguayan notary about the livelihood certificate, and have foreign papers apostilled and translated.
+6. Compare long-term Montevideo listings with furnished short stays, and inspect your intended area in person.
 
 ![Uruguay neighborhood](https://images.unsplash.com/photo-1766792852741-a230a2cc15ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxVcnVndWF5JTIwc3RyZWV0JTIwbGlmZXxlbnwwfDB8fHwxNzk3MjA2MTk4fDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### Is there a permanent residency route for foreign retirees?
+### Does Uruguay have a retirement visa?
 
-Uruguay’s permanent-residency process is for foreign nationals intending to reside permanently in the country. Retirees should confirm how their particular income evidence will be assessed by the Dirección Nacional de Migración. [Dirección Nacional de Migración: Residencia Legal - Permanente](https://www.gub.uy/tramites/residencia-legal-permanente)
+Not as a separate category. Retirees apply for permanent residency and prove their income with a notarized certificate. [Dirección Nacional de Migración](https://www.gub.uy/tramites/residencia-legal-permanente)
 
-### Does Uruguay publish a fixed income minimum for an American retiree?
+### Does Uruguay set an income minimum for retirees?
 
-The current permanent-residency materials require evidence of means of livelihood but do not provide a universal retiree income figure. Ask for written guidance that addresses your income source and household circumstances. [Dirección Nacional de Migración: Residencia Legal - Permanente](https://www.gub.uy/tramites/residencia-legal-permanente)
+The official page names none. It asks for a certificate stating your status, income type, nominal monthly amount, and how you receive it in Uruguay. [Dirección Nacional de Migración](https://www.gub.uy/tramites/residencia-legal-permanente)
 
-### Where does an applicant file for residency?
+### Where do I apply, and do I need a visa to enter?
 
-Uruguay’s Foreign Ministry says residency applications are made in Uruguay before the Dirección Nacional de Migración. Any entry visa requirement is separate from the residency process. [Uruguay Ministry of Foreign Affairs: Residir en Uruguay](https://www.gub.uy/ministerio-relaciones-exteriores/embajada-republica-oriental-del-uruguay-alemania/residir-uruguay)
+Applications are made in Uruguay before Migración. U.S. citizens need no visa for visits of 90 days or less. [U.S. Department of State](https://travel.state.gov/en/international-travel/travel-advisories/uruguay.html)
 
-### What documents should a retiree expect to prepare?
+### What does residency cost?
 
-The official requirements include identity documentation, criminal-record certificates, a vaccination certificate, and evidence of livelihood. Foreign documents generally require apostille or legalization and may require Spanish translation by a Uruguayan public translator. [Dirección Nacional de Migración: Residencia Legal - Permanente](https://www.gub.uy/tramites/residencia-legal-permanente)
+The procedure fee is 557.30 UI, plus 55.70 UI for the identity-card certificate and 225.60 UI for a re-entry permit. At the December 13 UI value, that totals up to about $136. [El País: UI value](https://www.elpais.com.uy/negocios/finanzas/unidad-indexada-hoy-cuanto-cotiza-la-ui-este-domingo-13-de-diciembre-de-2026-en-pesos-uruguayos)
 
-### How long does Uruguay permanent residency take?
+### How long does it take?
 
-The Ministry of Interior says there is no stipulated processing timeframe for permanent residency. Timing depends on the individual case and the documents submitted, so document preparation deserves early attention. [Uruguay Ministry of Interior: Permanent Residency Processing Time](https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/frequently-asked-questions-about-uruguayan-residency/frequently-asked-6)
+The Interior Ministry says no time frame is stipulated. It depends on your case and documents. [Ministry of the Interior](https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/frequently-asked-questions-about-uruguayan-residency/frequently-asked-6)
 
 ## Check Today's Information Before You Decide
 
-- [Dirección Nacional de Migración permanent-residency requirements](https://www.gub.uy/tramites/residencia-legal-permanente)
-- [Uruguay Foreign Ministry residency guidance](https://www.gub.uy/ministerio-relaciones-exteriores/embajada-republica-oriental-del-uruguay-alemania/residir-uruguay)
-- [Uruguay Ministry of Interior processing-time guidance](https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/frequently-asked-questions-about-uruguayan-residency/frequently-asked-6)
-- [U.S. Department of State Uruguay Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/uruguay.html)
-- [Montevideo one-bedroom rental listings](https://rental.uy/alquiler/apartamentos/montevideo/1-dormitorio)
+- [Dirección Nacional de Migración: permanent residency](https://www.gub.uy/tramites/residencia-legal-permanente)
+- [Uruguay Foreign Ministry: residency guidance](https://www.gub.uy/ministerio-relaciones-exteriores/embajada-republica-oriental-del-uruguay-alemania/residir-uruguay)
+- [U.S. Department of State Uruguay advisory](https://travel.state.gov/en/international-travel/travel-advisories/uruguay.html)
+- [DGI: tax holiday for new residents](https://www.gub.uy/direccion-general-impositiva/sites/direccion-general-impositiva/files/documentos/noticias/Impatriados_Tax%20Holiday.%20Isabel%20Laventure.pdf)
 
 ## Sources & Verification
 
-Information checked: December 13, 2026
+- [Dirección Nacional de Migración: permanent residency](https://www.gub.uy/tramites/residencia-legal-permanente) — documents, livelihood evidence, process steps, and fees (updated February 19, 2026).
+- [Uruguay Foreign Ministry: Residir en Uruguay](https://www.gub.uy/ministerio-relaciones-exteriores/embajada-republica-oriental-del-uruguay-alemania/residir-uruguay) — applications are made in Uruguay.
+- [Ministry of the Interior: processing time](https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/frequently-asked-questions-about-uruguayan-residency/frequently-asked-6) — no stipulated time frame.
+- [U.S. Department of State: Uruguay advisory](https://travel.state.gov/en/international-travel/travel-advisories/uruguay.html) — Level 2, issued July 28, 2026, and the 90-day visa-free rule.
+- [El País: UI value, December 13, 2026](https://www.elpais.com.uy/negocios/finanzas/unidad-indexada-hoy-cuanto-cotiza-la-ui-este-domingo-13-de-diciembre-de-2026-en-pesos-uruguayos) — UYU 6.7343 per UI.
+- [Ámbito: dollar in Uruguay](https://www.ambito.com/uruguay/economia/el-dolar-volvio-alcanzar-un-record-anual-una-semana-altos-y-bajos-n6354575) — about UYU 41.5 per dollar (secondary).
+- [Rental.uy: Montevideo one-bedrooms](https://rental.uy/alquiler/apartamentos/montevideo/1-dormitorio) — asking-price median, December 8, 2026.
+- [DGI: tax holiday](https://www.gub.uy/direccion-general-impositiva/sites/direccion-general-impositiva/files/documentos/noticias/Impatriados_Tax%20Holiday.%20Isabel%20Laventure.pdf) and [Guyer & Regules](https://www.guyer.com.uy/informes-&-noticias/regimen-de-impatriados-en-uruguay-tax-holiday) — the 2026 regime for new tax residents.
+- [GlobalTax: Uruguay retirement visa](https://globaltax.com.uy/en/uruguay-retirement-visa/) — no fixed income minimum and the $1,500 customs-regime figure (secondary).
 
-- [Dirección Nacional de Migración: Residencia Legal - Permanente](https://www.gub.uy/tramites/residencia-legal-permanente) — permanent-residency purpose, documentation, livelihood evidence, foreign-document formalities, and listed fees.
-- [Uruguay Ministry of Foreign Affairs: Residir en Uruguay](https://www.gub.uy/ministerio-relaciones-exteriores/embajada-republica-oriental-del-uruguay-alemania/residir-uruguay) — residency applications are made in Uruguay before the Dirección Nacional de Migración; entry requirements are separate.
-- [Uruguay Ministry of Interior: Permanent Residency Processing Time](https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/frequently-asked-questions-about-uruguayan-residency/frequently-asked-6) — no stipulated processing timeframe; timing depends on the case and documents.
-- [Uruguay government-hosted decree text](https://www.gub.uy/tramites/sites/catalogo-tramites/files/2020-10/52788019Decreto%2520N%2530394_009.pdf#page=2) — retirees, pensioners, and rentiers must show status and income sufficient to cover expenses in Uruguay; current application should be confirmed.
-- [U.S. Department of State: Uruguay Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/uruguay.html) — Level 2 advisory and crime-related caution for Uruguay.
-- [Rental.uy: Montevideo one-bedroom listings](https://rental.uy/alquiler/apartamentos/montevideo/1-dormitorio) — advertised one-bedroom asking prices; not completed leases or a full living-cost estimate.
+Information checked: December 13, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
@@ -175,6 +176,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY RESIDENCY**
 
-Uruguay may suit an American retiree who wants a formal permanent-residency route and is willing to treat the process as a careful project rather than a quick transaction. It will be less appealing if you need a fixed income test, a predictable completion date, or a move that can be planned entirely from afar.
-
-Before you decide, get clear written answers about your income records, document timing, entry permission, fees, and re-entry needs. Then spend enough time in the place you may call home to see whether the practical life—not just the residency route—feels right.
+Uruguay may suit a retiree who wants a formal permanent-residency route and is willing to treat it as a careful document project. It will frustrate anyone who needs a published income test, a fixed completion date, or a process handled from abroad. Get written answers on your income evidence and document timing before you move, then spend time in Montevideo to see whether daily life fits.
