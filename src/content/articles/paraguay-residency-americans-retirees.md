@@ -3,8 +3,8 @@ title: "Paraguay Residency: What Retirees Should Know"
 category: Visa
 slug: paraguay-residency-americans-retirees
 date: 2026-12-14
-image: https://images.unsplash.com/photo-1617712797786-d1a86e6de1dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxQYXJhZ3VheSUyMGxhbmRzY2FwZXxlbnwwfDB8fHwxNzk3Mjc3MjMxfDA&ixlib=rb-4.1.0&q=80&w=1080
-description: "Paraguay’s residency framework includes retirees, but financial proof and full relocation costs need careful confirmation."
+image: "https://images.unsplash.com/photo-1617712797786-d1a86e6de1dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxQYXJhZ3VheSUyMGxhbmRzY2FwZXxlbnwwfDB8fHwxNzk3Mjc3MjMxfDA&ixlib=rb-4.1.0&q=80&w=1080"
+description: "How an American retiree gets Paraguayan residency: two-year temporary status first, then permanent residency with proof of income, plus documents and fees."
 featured: false
 ---
 
@@ -12,156 +12,159 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY RESIDENCY
 
-> **THE SHORT ANSWER:** Paraguay’s current residency framework includes retirees and pensioners among its economic-solvency categories. That is encouraging—but it is not a promise of easy qualification or a complete price tag. The government publishes residency fees, yet you will still need to confirm the financial proof required for your household and price the documents, translations, travel, and housing that surround the application.
-
-A published government fee can make a country sound straightforward. In Paraguay, the more useful question comes one step earlier: what must you prove before that fee even matters?
-
-For retirees, there is a real opening worth exploring. Paraguay’s immigration authority now names retirees and pensioners within its permanent-residency solvency framework. But the exact financial standard for that category is something to request directly before you order records, make travel plans, or start comparing apartments.
+> **THE SHORT ANSWER:** Paraguay has no pensioner visa. Retirees apply for temporary residency of up to two years, then prove income for permanent residency with a pension certificate stating the amount and the bank. No minimum amount is published, and each stage carries a fee of Gs. 2,926,925, about $462, before documents.
 
 ## Retirement Snapshot
 
-**Primary decision:** Can you document the financial solvency Paraguay currently requires for a retiree or pensioner residency application?
+**Primary decision:** Whether you can document your pension and assemble the apostilled records Paraguay requires.
 
-**Best fit:** Retirees who are comfortable confirming requirements directly with Paraguay’s immigration authority before committing money to travel, documents, or housing.
+**Best fit:** Retirees comfortable with an in-person application and with confirming requirements before ordering documents.
 
-**Biggest warning:** The current retiree-specific income, pension, savings, and document thresholds need direct confirmation from the Dirección Nacional de Migraciones.
+**Biggest warning:** No fixed minimum income is published, so Migraciones decides whether your pension is enough.
 
-**Planning-budget lens:** The published government application charge is not a total for apostilles, translations, travel, professional help, housing, or relocation.
+**Planning-budget lens:** Both stages cost the same fee, so the two together come to about Gs. 5.85 million, roughly $925, before documents and translations.
 
-**Residency:** Under the general route, temporary residency generally comes before permanent residency. Temporary residency may last up to two years and may be renewed for an equal period.
+**Residency:** Temporary residency comes first, lasts up to two years, and can be renewed for an equal period.
 
-**Housing / daily life:** Get written long-term rent and utility quotes for the city you are considering. A residency fee tells you little about the cost of an ordinary month.
+**Housing / daily life:** Wise puts a single person's costs in Asunción at about $1,151 a month, including rent.
 
-**Safety:** The U.S. State Department lists Paraguay at Level 1 overall, while advising increased caution in Alto Paraná, Amambay, Canindeyú, Concepción, and San Pedro.
+**Safety:** The State Department rates Paraguay Level 1, with increased caution in five northeastern departments.
 
-**What the current rules mean for retirees**
+## The Step-by-Step Process
 
-Paraguay’s Dirección Nacional de Migraciones updated its permanent-residency solvency framework through Resolution DNM 407/2026 for applications filed from July 6, 2026. The framework includes 12 categories, among them retirees and pensioners, and calls for verifiable financial documentation.
+1. **Enter Paraguay.** U.S. citizens need no visa for stays of up to 90 days, and the application is made in person in Paraguay.
+2. **Gather your documents.** The checklist is below, with apostilles and certified Spanish translations.
+3. **Apply for temporary residency.** You pay the fee in guaraníes cash, or by card with a surcharge. While the case is pending you get "precarious resident" status, which lets you leave and re-enter the country.
+4. **Receive your temporary residence.** It lasts up to two years, with a Paraguayan ID card on the same term.
+5. **Apply for permanent residency.** Before the temporary term ends, you show financial solvency for the first time.
+6. **Document your pension.** Under Resolution DNM 407/2026, retirees provide a pension certificate with the monthly amount and the bank or channel that pays it, apostilled or legalized.
 
-That category matters. It tells you retirees are part of the current framework—not that every pension or savings arrangement will qualify. Before treating Paraguay as a retirement-residency plan, ask the immigration authority what proof applies to your household: pension income, other income, assets, or a combination.
+## Documents to Prepare
 
-Under the general route, temporary residency generally precedes permanent residency. Temporary status can last up to two years and may be renewed for an equal period. Foreign documents also need apostille or legalization under the stated conditions and generally require Spanish translation.
+The official temporary-residency requirements include:
 
-Older online checklists can be especially tempting here. Skip them. Start with the current rules and get the retiree-specific document list in writing.
+- **Identity.** A valid passport or national ID, original plus an authenticated copy.
+- **Entry proof.** A stamped entry slip or passport stamp.
+- **Birth and civil-status certificates.** Apostilled or legalized.
+- **Criminal record.** A national or federal certificate from your home country if you lived there. If you lived in another country during the last three years, you provide that country's certificate with proof of residence.
+- **Two more certificates.** An INTERPOL certificate and a Paraguayan police certificate for foreigners.
+- **Sworn declarations.** Generated by Migraciones when you apply.
 
-**The application fee is only the opening number**
+Foreign documents need an apostille or legalization, and anything in another language needs a translation by a Paraguayan public translator. The application is personal and in person, and admission of your papers doesn't guarantee residency.
 
-Paraguay’s official fee schedule, effective July 1, 2026, lists a cash application fee of PYG 2,926,925 for permanent residency. The same cash fee is listed for temporary residency.
+## Income, Fees, and Timing
 
-Useful? Yes. A full relocation budget? No. Electronic payment includes provider surcharges, while the government fee schedule does not settle what you may spend on apostilles, certified translations, supporting records, travel, professional assistance, housing, or daily life.
+**Income.** The temporary-residency list doesn't ask for proof of income. Resolution DNM 407/2026 applies at the permanent stage to filings from July 6, 2026, with 12 categories. For retirees it asks for the pension certificate described above. Guides agree no fixed minimum is published and that Migraciones weighs whether your income suffices. The only retiree figure I found on an official page applies to Mercosur nationals, so don't use it for a U.S. application.
 
-The Banco Central del Paraguay showed an interbank reference quotation of USD 1 = PYG 6,303.75 on December 11, 2026. Treat that as a reference point, not the rate you will necessarily receive; customer transaction costs, spreads, and fees can change the final amount.
+**Fees.** The schedule in force from July 1, 2026 (Decree 6225/2026) lists Gs. 2,926,925 in cash for each stage, based on 25 jornales. Card payment adds a surcharge. Extensions of temporary residency are priced separately. At Gs. 6,334 per dollar, the quote reported for December 11, that is about $462 per stage. Rates move, so convert on the day.
 
-The appeal is not a magical bargain. It is a formal route that explicitly recognizes retirees and pensioners—provided you can meet the current rules.
+**Timing.** I found no processing time frame. Ask Migraciones how long each stage takes.
 
-**What to confirm before you begin**
+## Everyday Costs and Safety
 
-Before ordering a single document, ask the Dirección Nacional de Migraciones for the current Resolution DNM 407/2026 requirements for retirees and pensioners. Request clarity on the financial proof, whether an application is assessed individually, and how a spouse or dependent may affect the file.
+Wise's 2026 Asunción page shows a one-bedroom averaging $561 in the center and $349 outside, with a single person needing about $590 a month without rent. Guides describe Encarnación as cheaper. These figures are estimates, not leases.
 
-Then price the practical pieces: apostilles, certified Spanish translations, supporting records, and any professional help you may want. If you are considering a scouting stay, confirm current entry conditions through an official Paraguayan source before booking. Residency eligibility does not establish permission for a particular visitor stay.
-
-Housing belongs in the same conversation. Request long-term rent and utility quotes in your intended city, and make sure you are comparing a longer lease with furnished short-term accommodation. The difference can reshape the decision quickly.
+The State Department's Level 1 advisory, issued August 19, 2026, says Paraguay is generally safe, with Level 2 caution in Alto Paraná, Amambay, Canindeyú, Concepción, and San Pedro because of crime. The U.S. Embassy issued a demonstration alert on November 6, 2026.
 
 ## Practical Comparison
 
-### Qualifying financial evidence
-
-**What the evidence says:**  
-Retirees and pensioners are included among the 12 economic-solvency categories in Paraguay’s 2026 permanent-residency framework. The announcement does not state the exact qualifying threshold.
-
-**What to check next:**  
-Request the complete current retiree or pensioner evidence list from the Dirección Nacional de Migraciones.
-
 ### Residency path
+**What the evidence says:**
+Temporary residency comes first and lasts up to two years, renewable once for an equal term.
+**What to check next:**
+Ask whether any exception applies to you, and how long each stage takes.
 
-**What the evidence says:**  
-Temporary residency generally precedes permanent residency under the general route. Temporary status may be valid for up to two years and renewable for an equal period.
+### Financial evidence
+**What the evidence says:**
+Retirees show a pension certificate with the amount and paying bank, but no minimum is published.
+**What to check next:**
+Ask Migraciones in writing what income level it accepts for your household.
 
-**What to check next:**  
-Ask whether your circumstances fall under the general route or a specific exception.
+### Documents and cost
+**What the evidence says:**
+Each stage costs Gs. 2,926,925, and apostilles and translations are extra.
+**What to check next:**
+Price certificates, apostilles, and Paraguayan translations before ordering records.
 
-### Official application charge
-
-**What the evidence says:**  
-The government publishes cash application fees for temporary and permanent residency, but those figures do not represent a complete document, relocation, or living-cost estimate.
-
-**What to check next:**  
-Ask which certificates, translations, apostilles, and other individual charges apply to your case.
-
-### Regional travel guidance
-
-**What the evidence says:**  
-The U.S. State Department lists Paraguay at Level 1 overall and advises increased caution in Alto Paraná, Amambay, Canindeyú, Concepción, and San Pedro.
-
-**What to check next:**  
-Review current guidance for your intended city and any planned travel route.
+### Safety
+**What the evidence says:**
+Paraguay is Level 1, with Level 2 caution in five departments.
+**What to check next:**
+Review the current advisory for your city and route.
 
 ## The Trade-Off
 
-The attraction is clear: Paraguay has a formal residency framework that specifically includes retirees and pensioners, plus published government charges for temporary and permanent residency.
+**What you may gain:**
+- A formal route with no pensioner-specific visa hurdle at the start.
+- A stated way to prove a pension, with no fixed minimum.
+- Precarious-resident status while your application is pending.
 
-The trade-off is just as clear. You should not expect to know your full financial commitment from the fee schedule alone. The retiree-specific qualifying amount, supporting-document expenses, and local cost of living all deserve answers before Paraguay becomes more than a possibility on paper.
+**What you may give up:**
+- A published income test you can plan around.
+- A clear timeline.
+- Two sets of fees and an in-person process.
 
 ![Paraguay neighborhood scene](https://images.unsplash.com/photo-1771206841973-f1b29fb77a52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxQYXJhZ3VheSUyMHN0cmVldCUyMGxpZmV8ZW58MHwwfHx8MTc5NzI3NzIzMnww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-- Check current visitor-entry conditions through an official Paraguayan source before arranging a scouting stay.
-- Contact the Dirección Nacional de Migraciones for the complete current Resolution DNM 407/2026 retiree/pensioner requirements.
-- Ask whether pension income, other income, assets, or a combination can satisfy the solvency evidence standard.
-- Confirm how a spouse or dependent affects the application and financial-document requirements.
-- Price apostilles, certified Spanish translations, and any supporting documents before ordering records.
-- Get written long-term rent and utility quotes in your intended city.
-- Review the current U.S. travel advisory and ask local providers about health-service access and insurance eligibility before making a residence decision.
+1. Confirm that U.S. citizens can enter visa-free for 90 days, and plan your arrival.
+2. Ask Migraciones for the current Resolution DNM 407/2026 retiree requirements and the income level it accepts.
+3. Order national criminal records and an INTERPOL certificate, and get apostilles and Paraguayan translations priced.
+4. Ask whether a spouse or dependent changes the file or the evidence.
+5. Get written long-term rent and utility quotes in the city you're considering.
+6. Review the current State Department advisory, and ask about health-service access and insurance.
 
 ![Paraguay daily life](https://images.unsplash.com/photo-1792514407473-f4fd297ed011?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxQYXJhZ3VheSUyMHN0cmVldCUyMGxpZmV8ZW58MHwwfHx8MTc5NzI3NzIzMnww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### Is Paraguay’s residency route specifically available to retirees?
+### Does Paraguay have a retirement or pensioner visa?
 
-Paraguay’s immigration authority includes retirees and pensioners among the economic-solvency categories in its 2026 permanent-residency framework. Inclusion in that category does not mean automatic approval; your documents must meet the current standard. [Dirección Nacional de Migraciones](https://migraciones.gov.py/migraciones-actualiza-el-regimen-de-acreditacion-de-solvencia-economica-para-extranjeros/)
+No separate one. A retiree applies for temporary residency, then proves a pension for permanent residency. [Dirección Nacional de Migraciones](https://migraciones.gov.py/residencia-temporal/)
 
-### What income or pension amount must a U.S. retiree show?
+### What income must a U.S. retiree show?
 
-The current announcement names the retiree and pensioner category but does not state an exact pension, income, savings, or household threshold. Ask the Dirección Nacional de Migraciones for the current category-specific amount and proof requirements before making plans around this route. [Dirección Nacional de Migraciones](https://migraciones.gov.py/migraciones-actualiza-el-regimen-de-acreditacion-de-solvencia-economica-para-extranjeros/)
+No fixed minimum is published. Under Resolution DNM 407/2026, retirees provide a pension certificate with the amount and paying bank, apostilled or legalized. [Clarity PY](https://claritypy.com/es/blog/resolucion-407-2026-solvencia-economica)
 
-### What is the published permanent-residency application fee?
+### What does residency cost?
 
-The official schedule lists PYG 2,926,925 for a cash permanent-residency application, effective July 1, 2026. That is a government application fee, not a total for documents, translations, travel, professional assistance, or relocation. [Dirección Nacional de Migraciones](https://migraciones.gov.py/aranceles-migratorios/)
+The schedule in force from July 1, 2026 lists Gs. 2,926,925 in cash for each of temporary and permanent residency. [Circle Group](https://circlegroup.com.py/legal/dnm-migration-fee-schedule-2026)
 
-### Does an applicant go straight to permanent residency?
+### Do I go straight to permanent residency?
 
-Under Paraguay’s general route, temporary residency is a prerequisite for permanent residency. Temporary residency may be valid for up to two years and renewable for an equal period; ask the authority whether a specific exception applies to your circumstances. [Dirección Nacional de Migraciones](https://migraciones.gov.py/residencia-temporal/)
+No. Temporary residency of up to two years is a prerequisite, and it can be renewed for an equal period. [Dirección Nacional de Migraciones](https://migraciones.gov.py/residencia-temporal/)
 
 ### What is the U.S. travel advisory for Paraguay?
 
-The U.S. State Department lists Paraguay at Level 1, Exercise Normal Precautions. It separately advises increased caution in Alto Paraná, Amambay, Canindeyú, Concepción, and San Pedro, so review guidance for your intended destination and travel route. [U.S. Department of State](https://travel.state.gov/en/international-travel/travel-advisories/paraguay.html)
+Level 1, issued August 19, 2026, with Level 2 caution in Alto Paraná, Amambay, Canindeyú, Concepción, and San Pedro. U.S. citizens need no visa for up to 90 days. [U.S. Department of State](https://travel.state.gov/en/international-travel/travel-advisories/paraguay.html)
 
-## Check Today’s Information Before You Decide
+## Check Today's Information Before You Decide
 
-- [Dirección Nacional de Migraciones: 2026 solvency-framework update](https://migraciones.gov.py/migraciones-actualiza-el-regimen-de-acreditacion-de-solvencia-economica-para-extranjeros/)
-- [Dirección Nacional de Migraciones: Migration fee schedule](https://migraciones.gov.py/aranceles-migratorios/)
-- [Dirección Nacional de Migraciones: Temporary residency](https://migraciones.gov.py/residencia-temporal/)
-- [Banco Central del Paraguay: Interbank reference quotation](https://www.bcp.gov.py/webapps/web/cotizacion/referencial-fluctuante-interbancario)
-- [U.S. Department of State: Paraguay Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/paraguay.html)
+- [Dirección Nacional de Migraciones: temporary residency](https://migraciones.gov.py/residencia-temporal/)
+- [Dirección Nacional de Migraciones: fee schedule](https://migraciones.gov.py/aranceles-migratorios/)
+- [Banco Central del Paraguay: interbank reference](https://www.bcp.gov.py/webapps/web/cotizacion/referencial-fluctuante-interbancario)
+- [U.S. Department of State: Paraguay advisory](https://travel.state.gov/en/international-travel/travel-advisories/paraguay.html)
 
 ## Sources & Verification
 
-Information checked: December 14, 2026
+- [Dirección Nacional de Migraciones: temporary residency](https://migraciones.gov.py/residencia-temporal/) — requirements, duration, precarious status, and translations.
+- [Dirección Nacional de Migraciones: fee schedule](https://migraciones.gov.py/aranceles-migratorios/) — the fee structure in jornales.
+- [Circle Group: 2026 fee schedule](https://circlegroup.com.py/legal/dnm-migration-fee-schedule-2026) — a copy of the schedule in force from July 1, 2026, including Gs. 2,926,925 (secondary).
+- [Migraciones Paraguay on X](https://x.com/MigracionesPY/status/2070149458612936747) — the June 25, 2026 announcement of Resolution DNM 407/2026 and its July 6 start.
+- [Clarity PY](https://claritypy.com/es/blog/resolucion-407-2026-solvencia-economica) and [EK Standard](https://ekstandard.com/preguntas/jubilarse-en-paraguay/) — the retiree category and "no minimum" (secondary).
+- [Clarín: dollar in Paraguay](https://www.clarin.com/economia/dolar-hoy-en-paraguay-precio-y-cotizacion-de-la-divisa-este-viernes-11-de-diciembre-de-2026_0_IK267UVdbN.html) — Gs. 6,334 per dollar on December 11, 2026.
+- [U.S. Department of State: Paraguay advisory](https://travel.state.gov/en/international-travel/travel-advisories/paraguay.html) — Level 1, regional cautions, and the 90-day visa-free rule.
+- [Wise: Cost of living in Asunción](https://wise.com/us/cost-of-living/paraguay/asuncion) — one-person cost estimates (secondary).
 
-- [Dirección Nacional de Migraciones: Migraciones actualiza el régimen de acreditación de solvencia económica para extranjeros](https://migraciones.gov.py/migraciones-actualiza-el-regimen-de-acreditacion-de-solvencia-economica-para-extranjeros/) — Resolution DNM 407/2026, effective date, and retiree/pensioner category.
-- [Dirección Nacional de Migraciones: Aranceles Migratorios](https://migraciones.gov.py/aranceles-migratorios/) — Current temporary- and permanent-residency application charges.
-- [Dirección Nacional de Migraciones: Residencia Temporal establecida por la Ley N° 6984/2022 de Migraciones](https://migraciones.gov.py/residencia-temporal/) — General temporary-residency duration, renewal, prerequisite status, and foreign-document formalities.
-- [Banco Central del Paraguay: Mercado Libre Fluctuante Interbancario - Diario](https://www.bcp.gov.py/webapps/web/cotizacion/referencial-fluctuante-interbancario) — December 11, 2026 interbank reference quotation.
-- [U.S. Department of State: Paraguay Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/paraguay.html) — Countrywide Level 1 advisory and listed regional cautions.
+Information checked: December 14, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
@@ -171,6 +174,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY RESIDENCY**
 
-Paraguay suits the retiree who is willing to do the unglamorous work first: obtain the current rule, confirm the financial proof, and price every document before committing to a move. It may frustrate anyone looking for an instant answer or a single all-in number.
-
-A scouting stay can still be useful—but use it to test practical life, request current housing quotes, and speak directly with the immigration authority. The route is there. The details are where your decision begins.
+Paraguay suits a retiree who wants a clear two-stage route and will do the paperwork carefully. It will frustrate anyone who needs a published income test or a fixed timeline. Get Migraciones' answer on your pension in writing, price your documents, and visit before you commit.
