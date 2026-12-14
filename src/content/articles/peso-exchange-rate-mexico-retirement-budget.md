@@ -12,7 +12,7 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY COSTS
 
-> **THE SHORT ANSWER:** A fixed peso bill costs you more or fewer dollars as the rate moves. Banco de México's rate was 19.9222 pesos per dollar on December 11, 2026, about 9.6% weaker for the peso than at year-end, so MXN 25,000 costs about $1,255 instead of $1,389. MXN 1,000 is about $50.20 before fees, and your card, ATM, or deposit rate will differ.
+> **THE SHORT ANSWER:** A fixed peso bill costs you more or fewer dollars as the rate moves. Banco de México's rate was 19.9222 per dollar on December 11, 2026, about 9.6% weaker for the peso than at year-end, so a 25,000-peso budget costs about $1,255 instead of $1,389. The catch: your card, ATM, or deposit rate will differ from that official rate, and a stronger peso would push costs back up.
 
 ## Retirement Snapshot
 
@@ -24,7 +24,7 @@ featured: false
 
 **Planning-budget lens:** A Mexico City illustration shows about $651 to $914 a month for one person outside the center at the December 11 rate, excluding healthcare and other items.
 
-**Housing / daily life:** One-bedroom rent outside the center in Mexico City runs MXN 8,000 to 12,800 a month, or about $402 to $642.
+**Housing / daily life:** One-bedroom rent outside the center in Mexico City runs 8,000 to 12,800 in pesos a month, or about $402 to $642.
 
 ## How the Rate Changes Your Costs
 
@@ -32,9 +32,9 @@ Mexico is paid for in pesos, so the rate is the bridge from your dollar income t
 
 **USD cost = peso expense ÷ pesos per dollar**
 
-When the peso weakens, each dollar buys more pesos and a fixed peso bill takes fewer dollars. When it strengthens, the same bill takes more. Here is a MXN 25,000 monthly budget at several rates:
+When the peso weakens, each dollar buys more pesos and a fixed peso bill takes fewer dollars. When it strengthens, the same bill takes more. Here is a 25,000-peso monthly budget at several rates:
 
-| Pesos per dollar | MXN 25,000 in dollars |
+| Pesos per dollar | Cost of a 25,000-peso budget |
 |---|---|
 | 17.22 (mid-May 2026) | $1,452 |
 | 18.00 (December 31, 2025) | $1,389 |
@@ -48,7 +48,7 @@ The spread between the May rate and today's is about $197 a month on the same pe
 
 Banxico's FIX was 18.0012 on December 31, 2025, and 19.9222 on December 11. That is about 9.6% fewer dollars per peso. In the month since November 11, when it was 18.6192, the dollar rose about 7%. In the week of December 7 to 11, the FIX ranged from 19.7590 to 19.9222. There is no FIX on weekends, so December 11 is the latest.
 
-**Inflation partly offsets it.** Mexico's annual inflation was 3.88% in November 2026. If your peso costs rose 3.88% over the same period, MXN 25,000 of spending would become about MXN 25,970, or about $1,304 at today's rate. That is 6.1% below the $1,389 it cost at year-end, a smaller saving than the currency move alone.
+**Inflation partly offsets it.** Mexico's annual inflation was 3.88% in November 2026. If your peso costs rose 3.88% over the same period, a 25,000-peso budget would become about 25,970 in pesos, or about $1,304 at today's rate. That is 6.1% below the $1,389 it cost at year-end, a smaller saving than the currency move alone.
 
 A saving from a weak peso isn't a promise. If the peso returns toward its May level, the dollar cost of the same bills rises again, so keep a buffer.
 
@@ -56,9 +56,9 @@ A saving from a weak peso isn't a promise. If the peso returns toward its May le
 
 Banxico's FIX is a daily average of wholesale quotations for settling dollar obligations payable in Mexico, not a consumer quote.
 
-- **Social Security.** SSA calculates your benefit in dollars and doesn't adjust it for exchange rates. If you set up international direct deposit to a Mexican bank, Treasury generally pays in local currency, converted before the money arrives. SSA says direct deposit saves the average beneficiary $7 to $30 a month in fees. You can instead keep a U.S. account and convert yourself.
+- **Social Security.** If you set up international direct deposit to a Mexican bank, Treasury generally pays in local currency, converted before the money arrives. SSA says this saves the average beneficiary $7 to $30 a month in check-cashing and conversion fees. You can instead keep a U.S. account and convert yourself.
 - **Cards and ATMs.** Decline any prompt to pay in dollars and choose pesos. Paying in your home currency lets the merchant set the rate, and consumer guides say it often costs more. Card issuers may also add a foreign-transaction fee.
-- **Fees matter.** A 3% fee on MXN 25,000 at today's rate costs about $38 a month, as much as a 3% move in the peso.
+- **Fees matter.** A 3% fee on a 25,000-peso budget at today's rate costs about $38 a month, as much as a 3% move in the peso.
 
 Ask each provider in writing how it sets its rate and what fees it charges.
 
@@ -84,26 +84,26 @@ The totals exclude clothes, medicines and doctors, household supplies, entertain
 
 ### A weaker or stronger peso
 **What the evidence says:**  
-At the December 11 FIX, MXN 1,000 is about $50.20. The dollar bought about 9.6% more pesos than at year-end, and in mid-May the same pesos cost about 15.7% more dollars.  
-**What to do with that:**  
+At the December 11 FIX, 1,000 in pesos is about $50.20. The dollar bought about 9.6% more pesos than at year-end, and in mid-May the same pesos cost about 15.7% more dollars.  
+**What to check next:**  
 Track bills in pesos first, then record the dollar amount that clears.
 
 ### Inflation
 **What the evidence says:**  
 Annual inflation was 3.88% in November, so peso prices are rising even as the currency weakens.  
-**What to do with that:**  
+**What to check next:**  
 Budget peso costs to rise each year, and compare real prices, not just rates.
 
 ### Payment route
 **What the evidence says:**  
-SSA pays in dollars, and Treasury generally converts international direct deposits to local currency before they arrive.  
-**What to do with that:**  
+Treasury generally pays international direct deposits in local currency, so the conversion happens before the money reaches you.  
+**What to check next:**  
 Compare a Mexican deposit with a U.S. account plus card or ATM, using actual statements.
 
 ### Reference rate versus your rate
 **What the evidence says:**  
 The FIX is a wholesale reference rate. Cards, ATMs, and transfers add spreads and fees.  
-**What to do with that:**  
+**What to check next:**  
 Get each provider's rate method and fees in writing.
 
 ## The Trade-Off
@@ -111,7 +111,7 @@ Get each provider's rate method and fees in writing.
 **What you may gain:**  
 - Lower dollar costs when the peso weakens.  
 - A clear formula for translating any peso bill.  
-- Dollar income that doesn't change with the exchange rate.  
+- Dollar income you can keep in a U.S. account and convert when you choose.  
 
 **What you may give up:**  
 - Predictability, since a reversal raises dollar costs.  
@@ -126,7 +126,7 @@ Get each provider's rate method and fees in writing.
 2. Compare Banxico's published FIX on each payment date with the rate shown on your statement.
 3. Ask your bank and card issuer in writing for their conversion method and foreign-transaction fees.
 4. Choose pesos, not dollars, whenever a terminal or ATM offers the choice.
-5. Rerun your budget at 17.2 and 22 pesos per dollar to see your cushion.
+5. Rerun your budget at 17.2 and 22 per dollar to see your cushion.
 6. If you plan to deposit Social Security into a Mexican account, compare that route with keeping a U.S. account.
 
 ![Mexico cityscape](https://images.unsplash.com/photo-1564688414647-b2c1ecf243ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNZXhpY28lMjBzdHJlZXQlMjBtYXJrZXR8ZW58MHwwfHx8MTc5NzIwNzY0OHww&ixlib=rb-4.1.0&q=80&w=1080)
@@ -135,29 +135,29 @@ Get each provider's rate method and fees in writing.
 
 ### What was the peso-dollar reference rate on December 11, 2026?
 
-Banxico's FIX was 19.9222 pesos per dollar. It is a wholesale reference rate, not a consumer quote. [Banco de México](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=en)
+Banxico's FIX was 19.9222 per dollar, so 1,000 in pesos is about $50.20 before any fees or spreads. It is a wholesale reference rate, not a consumer quote. ([banxico.org.mx](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=en))
 
-### How much has the peso moved in 2026?
+### How high is Mexico's inflation?
 
-The FIX went from 18.0012 on December 31, 2025 to 19.9222 on December 11, 2026, about 9.6% fewer dollars per peso. [Banco de México](https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?accion=consultarCuadroAnalitico&idCuadro=CA91)
+Mexico's annual inflation was 3.88% in November 2026, up for a fourth straight month. Peso prices are rising even though the currency weakened in 2026. ([efe.com](https://efe.com/economia/2026-12-09/inflacion-mexico-noviembre-2/))
 
-### How do I convert pesos to dollars?
+### Does Social Security pay in pesos if I deposit to a Mexican bank?
 
-Divide the peso amount by the rate. At 19.9222, MXN 1,000 is about $50.20 before any fees or spreads. [Banco de México](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=en)
+Generally yes. SSA says Treasury usually pays international direct deposits in local currency, which saves the average beneficiary $7 to $30 a month in conversion fees. ([secure.ssa.gov](https://secure.ssa.gov/poms.nsf/links/0202402201))
 
-### Does Social Security change with the exchange rate?
+### Should I pay in pesos or dollars with my card?
 
-No. SSA calculates benefits in dollars and doesn't adjust them for exchange rates. A deposit to a Mexican account is generally converted to pesos before it arrives. [SSA: payments outside the U.S.](https://www.ssa.gov/pubs/EN-05-10137.pdf)
+Pay in pesos. Paying in dollars lets the merchant set the rate, and one payments guide calls it often the most expensive way to pay. Even a 3% markup adds about $1.51 to a $50.20 purchase. ([cardflo.io](https://cardflo.io/blog/dynamic-currency-conversion-explained))
 
 ### Is the Mexico City budget current?
 
-It uses prices collected October 29, 2026, converted here at the December 11 FIX, and it excludes healthcare, taxes, and several other costs. [LATAM Atlas](https://latamatlas.com/en/cost-of-living/mexico-city)
+It uses 5 lines of one-person prices collected October 29, 2026, converted here at the December 11 FIX, and it excludes healthcare, taxes, and several other costs. ([latamatlas.com](https://latamatlas.com/en/cost-of-living/mexico-city))
 
 ## Check Today's Information Before You Decide
 
 - [Banco de México: exchange rates](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=en)
 - [EFE: Mexico's November inflation](https://efe.com/economia/2026-12-09/inflacion-mexico-noviembre-2/)
-- [SSA: payments outside the United States](https://www.ssa.gov/pubs/EN-05-10137.pdf)
+- [SSA POMS: direct deposit outside the U.S.](https://secure.ssa.gov/poms.nsf/links/0202402201)
 - [LATAM Atlas: Mexico City](https://latamatlas.com/en/cost-of-living/mexico-city)
 
 ## Sources & Verification
@@ -167,18 +167,17 @@ It uses prices collected October 29, 2026, converted here at the December 11 FIX
 - [Yahoo Finanzas: peso in May](https://es-us.noticias.yahoo.com/peso-mexicano-deprecia-fortalecimiento-d%C3%B3lar-210859958.html) — the 17.2228 close on May 12, 2026, citing Banxico.
 - [EFE: Mexico inflation](https://efe.com/economia/2026-12-09/inflacion-mexico-noviembre-2/) — 3.88% annual inflation in November 2026.
 - [LATAM Atlas: Mexico City](https://latamatlas.com/en/cost-of-living/mexico-city) — one-person price ranges collected October 29, 2026.
-- [SSA: Your payments while you are outside the U.S.](https://www.ssa.gov/pubs/EN-05-10137.pdf) — benefits are calculated in dollars.
 - [SSA POMS: direct deposit outside the U.S.](https://secure.ssa.gov/poms.nsf/links/0202402201) — Treasury generally pays in local currency and saves $7 to $30 a month.
-- [Cardflo: dynamic currency conversion](https://cardflo.io/blog/dynamic-currency-conversion-explained) — how paying in your home currency works (secondary).
+- [Cardflo: dynamic currency conversion](https://cardflo.io/blog/dynamic-currency-conversion-explained) — how paying in your home currency works (secondary; says home-currency conversion is often the costliest option).
 
-Information checked: December 13, 2026
+Information checked: December 14, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
