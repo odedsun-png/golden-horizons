@@ -12,7 +12,7 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
 
-> **THE SHORT ANSWER:** IESS lists a 2026 minimum voluntary contribution of $84.83 a month, but a foreign retiree's base is tied to their home-country pension. If IESS sets it at your full pension, a $1,600 pension would mean about $282 a month, plus 3.41% for a spouse. Ecuador's minimum wage rises to $500 in January 2027, lifting the floor to $88. IESS doesn't replace private insurance, and Medicare doesn't cover care abroad.
+> **THE SHORT ANSWER:** IESS lists a 2026 minimum voluntary contribution of $84.83 a month, but a foreign retiree's base is tied to their home-country pension. If IESS sets it at your full pension, a $1,600 pension would mean about $282 a month, plus 3.41% of the base ($55) for a spouse. Back home, Medicare Part B costs $202.90 a month in 2026, and Medicare won't pay for most care in Ecuador. Treat IESS as a possible layer on top of private insurance, not a replacement.
 
 ## Retirement Snapshot
 
@@ -20,7 +20,7 @@ featured: false
 
 **Best fit:** A foreign retiree already living in Ecuador with a residency cédula who wants public-system access and can budget for a pension-based contribution.
 
-**Biggest warning:** The $84.83 minimum is a floor, not a quote. Your base may be your pension.
+**Biggest warning:** The minimum is a floor, not a quote. Your base may be your pension.
 
 **Residency:** Foreign applicants need a cédula issued in Ecuador, must be at least 18, and can't owe IESS money.
 
@@ -28,43 +28,47 @@ featured: false
 
 ## What IESS Actually Charges
 
-IESS charges 17.60% of your contribution base, with a floor of one basic wage. For 2026 that floor is $482, so the minimum is $84.83. For foreign retirees, IESS says the base relates to the pension received in the home country and can't fall below the minimum wage. It may ask for documents backing up your declaration.
+IESS charges 17.60% of your contribution base, with a floor of one basic wage. For 2026 that floor is $482. For foreign retirees, IESS says the base relates to the pension received in the home country and can't fall below the minimum wage. It may ask for documents backing up your declaration.
 
-IESS doesn't say the base equals your full pension. If it does, these are the monthly amounts at 17.60%, using my own arithmetic:
+IESS doesn't say the base equals your full pension. If it does, these are the monthly amounts at 17.60%, calculated by Golden Horizons from the published rates:
 
 | Base | Monthly contribution | Spouse added (3.41%) |
 |---|---|---|
 | $482 (2026 minimum) | $84.83 | $16.44 |
-| $500 (2027 minimum) | $88.00 | $17.05 |
 | $1,000 | $176.00 | $34.10 |
 | $1,500 | $264.00 | $51.15 |
 | $1,600 | $281.60 | $54.56 |
 | $2,000 | $352.00 | $68.20 |
 
-A couple with a $1,600 pension base would pay about $336 a month. Ecuador's pensioner visa needs about $1,500 a month from January 2027, so a retiree who qualifies could face a base at or above that level. Ask IESS to calculate your contribution before you plan around the minimum.
+A couple with a $1,600 pension base would pay about $336 a month. The 17.60% rate means every $100 of base adds $17.60 a month. Ask IESS to calculate your contribution before you plan around the minimum.
 
 ## What You Get and What Is Unclear
 
-IESS lists the voluntary benefits as old-age and disability pensions, health insurance without coverage limits, funeral aid, and survivor benefits. A spouse or partner can be added for 3.41%, and children under 18 have coverage. The spouse must be registered as a dependent first.
+IESS lists the voluntary benefits as old-age and disability pensions, health insurance without coverage limits, funeral aid, and survivor benefits. A spouse or partner can be added for 3.41% of the base, and children under 18 are covered. The spouse must be registered as a dependent first.
 
-For care, you request a first appointment at a primary-care unit through the call center on 140. A general doctor refers you to specialists, and IESS also contracts with private providers.
+IESS runs 102 medical units in three levels. The three national high-complexity hospitals are Hospital Carlos Andrade Marín in Quito, Hospital Teodoro Maldonado Carbo in Guayaquil, and Hospital José Carrasco Arteaga in Cuenca. Pensioners request a first appointment by calling 140; confirm whether the same line and referral path apply to you. IESS also contracts with private providers.
 
 Three things remain unconfirmed:
 
-- **Waiting period.** The no-waiting rule is for IESS pensioners. I found no official figure for foreign voluntary members. IESS's guide for Ecuadorians abroad requires three continuous monthly contributions for first-time health coverage, but that is a different category.
-- **Emergencies.** IESS pays for emergency care at outside facilities for its pensioners if notified within three business days. Confirm whether the same applies to you.
+- **Waiting period.** IESS says pensioners who receive a pension need no waiting time. It publishes no waiting period for foreign voluntary members, so ask for yours in writing.
+- **Emergencies.** For pensioners, IESS covers emergency care at outside facilities if it is notified within 3 business days and documents follow within 10 days of discharge. Confirm whether the same applies to you.
 - **Missed payments.** IESS removes a voluntary member automatically if no payment is recorded within 60 days after the month due.
 
 ## Private Care Costs
 
-IESS doesn't remove private costs. A national survey of quoted fees (2024) found these initial-visit prices before insurance:
+IESS doesn't remove private costs. A national survey of private-physician fees (Encuesta Nacional 2024, calls made February to June 2025, 897 physicians) found these initial-visit prices before insurance:
 
 - **General medicine:** A mean of $22.47 and a median of $20, the lowest of the specialties surveyed.
 - **By province:** Means from $23.40 in Sucumbíos to $64.67 in Guayas.
 - **Quito:** A mean of $45.67 across all specialties, not general medicine alone.
-- **Example price list:** SuMédico lists a $15 general-medicine consultation in Guayaquil, valid to November 2026 and varying by branch.
 
-I found no verified private-insurance premium for retirees, so get written quotes for your age and history. Medicare and Medicaid don't cover care abroad, and the State Department says private hospitals often require payment up front.
+This article has no verified private-insurance premium for retirees, so get written quotes for your age and history.
+
+## Medicare at Home and Safety in Ecuador
+
+Original Medicare's 2026 standard Part B premium is $202.90 a month, the Part B deductible is $283, and the Part A inpatient deductible is $1,736 per benefit period. Medicare's own fact sheet says that in most situations it won't pay for health care or supplies outside the U.S. If you keep Part B while living in Ecuador, you keep paying that premium without using it there. Compare that with the IESS cost before you decide.
+
+The State Department rates Ecuador Level 2, Exercise Increased Caution (advisory dated August 17, 2026). Guayaquil is split: areas north of Portete de Tarqui Avenue are Level 3, Reconsider Travel, and some districts are off-limits to U.S. government staff. Check the advisory for your town before you choose where to settle.
 
 ## Practical Comparison
 
@@ -82,13 +86,13 @@ Confirm the current requirements and whether your residency category qualifies.
 
 ### Access and timing
 **What the evidence says:**
-IESS pensioners have no waiting period. A rule for foreign voluntary members wasn't found.
+IESS pensioners have no waiting period. No rule for foreign voluntary members is published.
 **What to check next:**
 Request your coverage start date and emergency-care rules in writing.
 
 ### Private-care exposure
 **What the evidence says:**
-Quoted initial visits run from $15 to about $65 depending on specialty and province.
+Mean initial visits run from about $23 to about $65 depending on province.
 **What to check next:**
 Get quotes for the care you expect, including insurance premiums for your age.
 
@@ -97,12 +101,12 @@ Get quotes for the care you expect, including insurance premiums for your age.
 **What you may gain:**
 - Health insurance without stated coverage limits and a monthly price tied to a formula.
 - A spouse can be added for 3.41% of the base.
-- A published floor of $84.83, rising to $88 in 2027.
+- A published floor and a published formula, so you can calculate your own number.
 
 **What you may give up:**
 - A low price, if your base follows a pension of $1,500 or more.
 - A confirmed start date for coverage.
-- Medicare coverage, since it doesn't pay abroad.
+- Medicare coverage in Ecuador, since it won't pay for most care abroad.
 
 ![Ecuador daily life](https://images.unsplash.com/photo-1597091379881-57568496f1ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxFY3VhZG9yJTIwc3RyZWV0JTIwbGlmZXxlbnwwfDB8fHwxNzk3MjA3MzIzfDA&ixlib=rb-4.1.0&q=80&w=1080)
 
@@ -122,52 +126,51 @@ Get quotes for the care you expect, including insurance premiums for your age.
 
 ### What is the IESS minimum monthly contribution for 2026?
 
-$84.83, from a $482 base at 17.60%. It isn't necessarily what a foreign retiree will pay. [IESS: affiliation](https://www.iess.gob.ec/aplicaciones/AfiliacionIESS/)
+$84.83, from a $482 base at 17.60%. A foreign retiree's base relates to the pension received at home, so you may pay more than the minimum. ([iess.gob.ec](https://www.iess.gob.ec/aplicaciones/AfiliacionIESS/))
 
-### Will my contribution be higher than the minimum?
+### Can I add my spouse to IESS?
 
-Possibly. IESS says a foreign retiree's base relates to the pension received at home and can't fall below the minimum wage. [IESS: affiliation FAQ](https://www.iess.gob.ec/afiliacion-cobertura-pf/)
+Yes, for a 3.41% premium on the base, which is $16.44 a month at the 2026 minimum, after registering your spouse as a dependent. Children under 18 are covered. ([metroecuador.com.ec](https://www.metroecuador.com.ec/noticias/2024/01/20/si-eres-afiliado-al-iess-asi-puedes-extender-cobertura-a-tu-conyuge-e-hijos/))
 
-### Can I add my spouse?
+### Does Medicare pay for care in Ecuador?
 
-Yes, for an additional 3.41% premium, after registering your spouse as a dependent. [Metro Ecuador](https://www.metroecuador.com.ec/noticias/2024/01/20/si-eres-afiliado-al-iess-asi-puedes-extender-cobertura-a-tu-conyuge-e-hijos/)
+Almost never. Medicare says it won't pay for health care outside the U.S. in most situations, and its 3 exceptions involve hospitals closer than a U.S. one, not retirement abroad. ([medicare.gov](https://www.medicare.gov/publications/11037-medicare-coverage-outside-the-united-states.pdf))
 
-### Do IESS pensioners wait before treatment?
+### What does a private doctor visit cost in Ecuador?
 
-IESS pensioners who receive pensions need no waiting period for illness. Don't assume the rule covers voluntary members. [IESS: pensioner health services](https://www.iess.gob.ec/web/pensionados/servicios-de-salud)
+A national survey found a $22.47 mean and a $20 median for a first general-medicine visit. Provincial means across specialties ran from $23.40 in Sucumbíos to $64.67 in Guayas. ([journals.plos.org](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364284))
 
-### What does a private doctor visit cost?
+### What is the State Department advisory level for Ecuador?
 
-A national survey of quoted initial fees found a $22.47 mean for general medicine, with provincial means from $23.40 to $64.67 across specialties. [PLOS One](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364284)
+Level 2, Exercise Increased Caution, dated August 17, 2026. Guayaquil north of Portete de Tarqui Avenue is Level 3, Reconsider Travel. ([travel.state.gov](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html))
 
 ## Check Today's Information Before You Decide
 
 - [IESS voluntary affiliation](https://www.iess.gob.ec/aplicaciones/AfiliacionIESS/)
 - [IESS affiliation and coverage FAQ](https://www.iess.gob.ec/afiliacion-cobertura-pf/)
 - [IESS pensioner health services](https://www.iess.gob.ec/web/pensionados/servicios-de-salud)
-- [Ministry of Labour: 2027 basic wage](https://www.trabajo.gob.ec/el-gobierno-de-daniel-noboa-acoge-el-pedido-de-los-trabajadores-el-salario-basico-subira-a-usd-500/)
+- [Medicare coverage outside the U.S.](https://www.medicare.gov/publications/11037-medicare-coverage-outside-the-united-states.pdf)
 - [U.S. Department of State Ecuador Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html)
 
 ## Sources & Verification
 
 - [IESS: voluntary affiliation](https://www.iess.gob.ec/aplicaciones/AfiliacionIESS/) — the 2026 floor, benefits, and the 60-day removal rule.
 - [IESS: affiliation FAQ](https://www.iess.gob.ec/afiliacion-cobertura-pf/) — foreign-retiree requirements and the pension-linked base. Parts of this page still show 2021 amounts.
-- [IESS: pensioner health services](https://www.iess.gob.ec/web/pensionados/servicios-de-salud) — pensioner waiting rule, dependent rates, and appointments.
-- [Ministry of Labour: 2027 basic wage](https://www.trabajo.gob.ec/el-gobierno-de-daniel-noboa-acoge-el-pedido-de-los-trabajadores-el-salario-basico-subira-a-usd-500/) — the rise to $500.
-- [Metro Ecuador: dependent coverage](https://www.metroecuador.com.ec/noticias/2024/01/20/si-eres-afiliado-al-iess-asi-puedes-extender-cobertura-a-tu-conyuge-e-hijos/) — the 3.41% premium.
-- [IESS (Cancillería): voluntary affiliation abroad](https://www.cancilleria.gob.ec/caracas/wp-content/uploads/sites/119/2022/03/Afiliacion_IESS_residentes_en_el_exterior_feb2022.pdf) — the three-contribution rule for Ecuadorians abroad.
-- [PLOS One: private consultation fees](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364284) — the 2024 national fee survey.
-- [SuMédico: prices](https://www.sumedico.ec/paquetes-y-precios/) — the Guayaquil general-medicine price.
-- [U.S. Department of State: Ecuador advisory](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html) — Medicare and payment guidance.
+- [IESS: pensioner health services](https://www.iess.gob.ec/web/pensionados/servicios-de-salud) — pensioner waiting rule, call 140, and emergency notice.
+- [Metro Ecuador: dependent coverage](https://www.metroecuador.com.ec/noticias/2024/01/20/si-eres-afiliado-al-iess-asi-puedes-extender-cobertura-a-tu-conyuge-e-hijos/) — the 3.41% premium for voluntary members.
+- [Metro Ecuador: IESS facility levels](https://www.metroecuador.com.ec/noticias/2026/01/21/asi-puedes-conocer-en-que-hospital-del-iess-te-atienden-segun-tu-necesidad-medica/) — 102 units and the three national hospitals.
+- [Medicare.gov: coverage outside the U.S.](https://www.medicare.gov/publications/11037-medicare-coverage-outside-the-united-states.pdf) — what Medicare pays abroad. The 2026 Part A and B amounts come from the Medicare costs page on the same site.
+- [PLOS One: private consultation fees](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364284) — the national fee survey.
+- [U.S. Department of State: Ecuador advisory](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html) — Level 2 and the Guayaquil sub-areas.
 
-Information checked: December 13, 2026
+Information checked: December 14, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
