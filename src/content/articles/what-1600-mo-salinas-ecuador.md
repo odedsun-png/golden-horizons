@@ -3,8 +3,8 @@ title: "What Rent and Everyday Prices Look Like in Salinas, Ecuador"
 category: Cost
 slug: what-1600-mo-salinas-ecuador
 date: 2026-12-13
-image: https://images.unsplash.com/photo-1593303079791-9d5e94a4d07b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxTYWxpbmFzJTIwRWN1YWRvciUyMGJlYWNofGVufDB8MHx8fDE3OTcyMDQ4NjV8MA&ixlib=rb-4.1.0&q=80&w=1080
-description: "Salinas rent listings and everyday prices offer useful clues, but not enough evidence for a complete one-person monthly budget."
+image: "https://images.unsplash.com/photo-1593303079791-9d5e94a4d07b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxTYWxpbmFzJTIwRWN1YWRvciUyMGJlYWNofGVufDB8MHx8fDE3OTcyMDQ4NjV8MA&ixlib=rb-4.1.0&q=80&w=1080"
+description: "What $1,600 a month buys a retiree in Salinas, Ecuador: rent, groceries, utilities, transit, healthcare, safety, and the pensioner visa income test."
 featured: false
 ---
 
@@ -12,162 +12,167 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY COSTS
 
-> **THE SHORT ANSWER:** Salinas has dated one-bedroom listings from $350 to $400 per month and low reported bus fares, but the available prices cannot establish whether a full $1,600 monthly plan works for one person. A current one-person grocery total, all-in utilities and internet, healthcare, and other recurring costs still need to be priced for the exact home and lifestyle you would choose.
-
-A long-term one-bedroom listing at $350. A reported breakfast at Mercado Municipal for $3.50. A local bus ride for about $0.50. Those are the kinds of numbers that make Salinas worth a closer look for anyone wondering whether a $1,600 monthly plan could stretch farther here.
-
-But rent and a few inexpensive errands are not the same thing as a complete retirement budget. The useful question is not whether Salinas has a magic number. It is whether the prices now available give you enough reason to spend a month testing daily life yourself. On that narrower question, the answer is yes—provided you arrive ready to gather your own receipts.
+> **THE SHORT ANSWER:** On $1,600 a month, a single retiree's everyday costs in Salinas come to roughly $660 to $900, leaving about $700 to $940 before healthcare. Costs are not the obstacle. The pensioner visa needs about $1,500 a month from January 2027, which leaves only a $100 margin, and Santa Elena province carries a U.S. "Reconsider Travel" advisory.
 
 ## Retirement Snapshot
 
-**Primary decision:** Can current Salinas rent and selected everyday prices justify a closer look at a $1,600 monthly plan?  
-**Best fit:** You are willing to collect address-specific quotes rather than rely on a citywide budget estimate.  
-**Biggest warning:** A complete one-person monthly total for groceries, utilities, internet, healthcare, and other recurring costs is not available from comparable current figures.  
-**Planning-budget lens:** Ecuador uses the U.S. dollar, so a dollar-based plan has no exchange-rate conversion step.  
-**Housing / daily life:** The available rental figures are asking prices, not signed leases.  
-**Safety:** The U.S. State Department lists Ecuador at Level 2 and includes Santa Elena province under “Reconsider Travel”; it does not assign Salinas its own rating.
+**Primary decision:** Whether Salinas's low everyday costs outweigh its thin data, safety advisory, and the visa income margin.  
+**Best fit:** A retiree with a certified lifetime pension of at least $1,500 a month who will scout in person first.  
+**Biggest warning:** The U.S. State Department lists Santa Elena province, which includes Salinas, at Level 3, "Reconsider Travel," for terrorism and crime.  
+**Planning-budget lens:** Ecuador uses the U.S. dollar, so there is no exchange-rate conversion.  
+**Housing / daily life:** Asking prices for a one-bedroom run about $350 to $467, though they are not signed leases.  
+**Estimated core monthly spend:** About $661 in the base case and about $900 in a higher-cost case.  
+**Remaining buffer vs the $1,600 budget:** About $939 in the base case and about $700 in the higher-cost case, before healthcare.  
+**How your money compares to the US:** A $400 one-bedroom is $808 to $1,126 below a typical U.S. one-bedroom.  
+**Income requirement:** About $1,446 a month for the pensioner visa in 2026, rising to about $1,500 in January 2027.
 
-## The Rent Clues That Make Salinas Worth a Look
+## The $1,600 Monthly Test
 
-Housing is where the story gets interesting. A dated listing in Carlos Espinoza Larrea showed a 45-square-meter one-bedroom at $400 per month. In San Lorenzo, a furnished one-bedroom suite was listed at $350 per month for a long-term rental, while the same home was listed at $400 for one or a few months.
+Prices come from Wise's 2026 Salinas page, Numbeo's Salinas page, and rental listings. Wise says it has limited data for Salinas, and Numbeo's page was last updated in May 2025 from six contributors, so treat every line as an estimate.
 
-That gap matters. A month-long scouting stay and a longer lease may not carry the same price, furnishings, or included services. Before you get attached to a number, ask exactly what comes with it—and whether utilities, building fees, and seasonal terms are part of the agreement.
+**Headline budget:** $1,600 a month  
+**1-bedroom long-term rent:** $400 in the base case (a Carlos Espinoza Larrea listing), $550 in the higher case  
+**Groceries / basic food:** $89 in the base case, $134 in the higher case  
+**Utilities + internet + mobile:** $79 in the base case ($38 utilities, $28 internet, $13 mobile), $123 in the higher case  
+**Local transportation:** $24 (40 rides at about $0.60)  
+**Dining / everyday extras:** $69 (assumption: 12 meals at $4 and 8 cappuccinos at $2.58)  
+**Estimated core monthly spend:** $661 base case, $900 higher case  
+**Remaining buffer versus the headline budget:** $939 base case, $700 higher case  
+**Income requirement:** About $1,500 a month for the pensioner visa from January 2027  
+**Evidence confidence:** LOW  
+**GH Budget Read:** COULD WORK  
 
-A separate local account, citing 14 Salinas listings, reported an October 2026 average asking rent of $500 per month. That is useful context, not a one-bedroom benchmark: the sample included larger homes. One San Lorenzo/Malecón listing at $550, for example, was a two-bedroom apartment.
+The grocery basket is hypothetical but identical to the one in our other comparisons: 8 liters of milk, 8 loaves of bread, 2 kg of rice, 24 eggs, 0.5 kg of cheese, 4 kg of chicken, 1 kg of beef, 3 kg each of apples, bananas, tomatoes, and potatoes, 2 kg of onions, and 4 heads of lettuce. It is a floor. For scale, the October 2026 INEC basket for a four-person Coast household puts food and drinks at $360.69, which is about $90 a person, close to this floor. The higher case multiplies the groceries by 1.5 and uses Numbeo's top utilities figure of $82.
 
-The pleasant practical detail is that Ecuador’s legal currency is the U.S. dollar. Your rental notes, grocery receipts, and retirement worksheet can all remain in one currency. That makes the arithmetic simpler; it does not fill in the missing parts of a monthly budget.
+Published single-person estimates for Salinas run from about $540 to about $1,400, so no single figure is reliable. Spending on air conditioning, imported food, or a larger home would move you toward the higher case.
 
-**A Typical Day in Salinas**
+## How Your Money Compares to the US
 
-Your Tuesday could begin by checking the $400 one-bedroom listing in Carlos Espinoza Larrea, then stopping at Mercado Municipal, where a local writer reported a $3.50 breakfast in September 2026. An in-canton bus ride was reported at about $0.50, while the Salinas-to-Santa Elena route was about $0.70 per ride in August 2026.
+**How your money compares to the US:** A $400 one-bedroom in Salinas is $808 to $1,126 below the U.S. one-bedroom median of $1,208 (Apartment List, November 2026) to $1,526 (Zumper, November 2026). That is 67% to 74% lower. The indexes measure differently, so treat this as direction, not a precise gap.
 
-Those three observed purchases add up to $4.70—but they are only a breakfast and two rides, not a daily allowance. The point of a trial stay is to discover what the quiet, recurring purchases look like after the first week.
+## A Typical Day in Salinas
 
-## Why a $1,600 Budget Still Needs a Real-World Test
+A $4 meal, a $2.58 cappuccino, two bus rides at $0.60, and about $2.97 of groceries add up to about $11 a day before rent and utilities. These are estimates, not quotes from a particular café or market.
 
-The rent figures are encouraging. The rest of the monthly picture remains unfinished.
+## The Rent Evidence
 
-The official coastal household basket was $820.91 per month in September 2026, including $356.41 for food and drinks. Yet this is a four-person household measure for Ecuador’s Coast region—not a one-person grocery bill in Salinas. Don’t divide it into four and call the result your food budget. Your shopping habits, household size, and the stores you use will decide that number.
+- **$400:** A one-bedroom of 45 square meters in Carlos Espinoza Larrea, reviewed November 26, 2026, on a listing site that shows no posting date.
+- **$350:** A fully furnished, 50-square-meter San Lorenzo one-bedroom with air conditioning and building fees included, for a long-term lease. The same listing asks $400 for one or a few months.
+- **$550 to $700:** A San Lorenzo seafront apartment with a pool and fees included, listed in October 2026 at $550 on an annual contract and $700 month to month.
+- **$467 and $275:** Wise's averages for a one-bedroom in the center and outside it.
 
-Transportation is clearer by the ride than by the month. Reported fares of about $0.50 within the canton and $0.70 between Salinas and Santa Elena suggest that individual trips can be inexpensive. Still, there is no verified monthly pass or typical riding pattern. A person who walks most days will have a different total from someone who rides frequently for errands and appointments.
+Month-to-month terms can cost 14% to 27% more than a long-term lease, so ask for both.
 
-Then there are the bills that can quietly reshape a good-looking rent figure: electricity use, water, internet, building fees, air-conditioning, healthcare, travel, deposits, furnishing, taxes, and emergency savings. Ask landlords for recent bills, ask internet providers for pricing at the exact address, and keep your own grocery receipts. Until then, treat $1,600 as a question to test—not a promise.
+## Visa, Healthcare, and Safety
 
-## Safety Context Before You Book a Trial Stay
+**Visa.** The pensioner visa needs a certified lifetime pension from abroad of at least three times Ecuador's basic wage. That is $1,446 in 2026. The basic wage rises to $500 on January 1, 2027, so the threshold becomes $1,500, with about $250 more for each dependent. These figures come from secondary guides, so confirm with the consulate. Our [guide to the pension letter](https://golden-horizons.org/articles/ecuador-retirement-visa-pension-letter) explains the documents.
 
-Cost is only one part of deciding whether a place feels right. The U.S. Department of State’s Ecuador advisory, issued August 18, 2026, assigns Ecuador Level 2—Exercise Increased Caution—and lists Santa Elena province under “Reconsider Travel.”
+**Healthcare.** The State Department says Medicare and Medicaid don't cover care abroad, care isn't free in Ecuador, and hospitals often need payment up front. Well-resourced facilities are in Quito, Guayaquil, and Cuenca, and ambulances are unreliable outside major cities. IESS, the public system, accepts voluntary members at 17.6% of a contribution base. The agency's 2021 rule ties the base to a foreign retiree's pension, with a floor of the minimum wage, which would be about $85 a month on the floor or about $282 on a $1,600 pension. That rule is dated, so confirm the current amount with IESS.
 
-That is province-level guidance, not a Salinas-specific rating. Review the current advisory before you travel, then consider your route, lodging, and daily plans alongside the latest conditions.
+**Safety.** The State Department's Level 2 advisory for Ecuador, issued August 18, 2026, cites crime, terrorism, unrest, and kidnapping. It lists Santa Elena province at Level 3, "Reconsider Travel," and says narcotics-driven violent crime is worst on the coast. It doesn't rate Salinas separately.
 
 ## Practical Comparison
 
-### Rent evidence
-
+### Rent
 **What the evidence says:**  
-A dated Carlos Espinoza Larrea one-bedroom listing was $400 monthly, while a furnished San Lorenzo one-bedroom was listed at $350 for a long-term rental. A separate report cited a $500 average asking price across 14 Salinas listings.
-
+Listings run $350 to $400 for a one-bedroom, and Wise's averages are $467 in the center and $275 outside. Month-to-month terms can cost more.  
 **What to check next:**  
-Request current quotes for your exact lease length and confirm furnishings, utilities, building fees, and seasonal terms before treating any asking price as your likely rent.
+Get written quotes for your lease length, with furnishings, fees, and who pays electricity.
 
-### Food
-
+### Everyday costs
 **What the evidence says:**  
-The official coastal food-and-drinks figure was $356.41 for a four-person household basket, not a one-person Salinas grocery budget.
-
+Utilities are about $38 and internet about $28, while the fixed grocery basket is about $89.  
 **What to check next:**  
-Build a one-person basket from the markets and supermarkets you would actually use. Keep the receipts instead of scaling down a regional household figure.
+Ask landlords for recent electricity bills, since air conditioning can raise them, and price a week of your own groceries.
 
-### Transportation
-
+### Healthcare
 **What the evidence says:**  
-Reported August 2026 fares were about $0.50 within the same canton and $0.70 between Salinas and Santa Elena, per ride.
-
+Care isn't free, and IESS membership may cost $85 to $282 a month. Private insurance prices weren't found.  
 **What to check next:**  
-Ride the routes you would use for errands and appointments. Note both the fare and how often you would realistically need the bus.
+Get current IESS terms and written private quotes before relying on either.
 
-### Utilities
-
+### Residency and safety
 **What the evidence says:**  
-Electricity charges depend on consumption, and there is no reliable all-in utilities-plus-internet figure for a defined rental.
-
+The visa threshold is about $1,500 from January 2027, and Santa Elena province is at "Reconsider Travel."  
 **What to check next:**  
-Ask for recent electricity and water bills, then request home-internet pricing for the specific address under consideration.
-
-### Safety
-
-**What the evidence says:**  
-Ecuador is listed at Level 2 in the U.S. advisory, and Santa Elena province appears under “Reconsider Travel.”
-
-**What to check next:**  
-Review the advisory again shortly before travel and weigh conditions relevant to your route and lodging.
+Confirm the figure with the consulate and read the current advisory before booking.
 
 ## The Trade-Off
 
-The appeal is easy to see: a dollar-based budget, a long-term one-bedroom listing below $400, and low reported per-ride bus fares.
+**What you may gain:**  
+- Everyday costs that leave about $700 to $940 of a $1,600 budget.  
+- A dollar-based budget with no exchange-rate step.  
+- A one-bedroom rent roughly 67% to 74% below a typical U.S. one.  
 
-The trade-off is just as important. A dependable solo monthly budget still requires your own current quotes for groceries, home bills, internet, healthcare, and the exact rental terms you can secure. Santa Elena province also appears under “Reconsider Travel” in the U.S. State Department advisory.
+**What you may give up:**  
+- A comfortable margin over the visa income test.  
+- Reliable price data, since Salinas figures are thin.  
+- A calm safety picture, given the province-level advisory.  
 
 ![Salinas Ecuador neighborhood](https://images.unsplash.com/photo-1597091379881-57568496f1ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxTYWxpbmFzJTIwRWN1YWRvciUyMHN0cmVldCUyMGxpZmV8ZW58MHwwfHx8MTc5NzIwNDg2Nnww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Compare available one-bedroom quotes in Carlos Espinoza Larrea and San Lorenzo, noting lease term, furnishings, utilities, and building fees.
-2. Ask landlords for recent electricity and water bills; a tariff schedule cannot predict a particular household’s bill.
-3. Keep a dated grocery-receipt log for a one-person food basket rather than mechanically dividing the coastal household basket.
-4. Ride the routes you would use for errands and confirm fares when boarding.
-5. Price home internet directly for the address you are considering, including installation fees and the end date of any promotional price.
-6. Review the current U.S. State Department advisory before travel; a trial stay does not determine legal permission for a longer stay.
+1. Compare one-bedroom quotes in Carlos Espinoza Larrea and San Lorenzo for both a long-term and a month-to-month lease.
+2. Ask landlords for recent electricity and water bills, and note whether building fees are included.
+3. Keep a dated grocery-receipt log for a one-person basket and compare it with $89 and $134.
+4. Ride the routes you would use, since fares run about $0.50 to $0.70, and ask whether a senior discount applies to you.
+5. Get internet pricing for the exact address, and ask about installation fees.
+6. Ask the Ecuadorian consulate for the 2027 pension threshold, and review the current State Department advisory before you book.
 
 ![Salinas Ecuador daily life](https://images.unsplash.com/photo-1611460414660-9b102659991e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxTYWxpbmFzJTIwRWN1YWRvciUyMHN0cmVldCUyMGxpZmV8ZW58MHwwfHx8MTc5NzIwNDg2Nnww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### Does $1,600 a month cover a full life in Salinas?
+### Does $1,600 a month cover everyday costs in Salinas?
 
-Not from the available figures alone. You would still need current prices for a one-person grocery routine, utilities, internet, healthcare, and several other recurring expenses before relying on that budget. [Salinas Notebook: Cost of living in Salinas](https://www.salinasnotebook.com/p/cost-of-living-salinas-ecuador)
+Yes on estimated everyday costs, which come to about $661 in the base case and about $900 in a higher case. Healthcare, travel, and tax come on top, and the data is thin. [Wise: Salinas](https://wise.com/us/cost-of-living/ecuador/salinas)
 
-### What does a one-bedroom listing cost in Salinas?
+### What does a one-bedroom cost in Salinas?
 
-One dated Carlos Espinoza Larrea listing was $400 per month for a 45-square-meter one-bedroom. It is a single asking-price observation, not a citywide rent range. [Expatcase: Salinas price report](https://expatcase.com/es/ecuador/salinas/prices/)
+A Carlos Espinoza Larrea listing reviewed November 26, 2026 asked $400, and a furnished San Lorenzo one-bedroom asks $350 for a long-term lease. Both are asking prices, not signed leases. [Expatcase](https://expatcase.com/es/ecuador/salinas/prices/)
 
-### What does the coastal food-basket figure mean?
+### Does $1,600 meet the pensioner visa income test?
 
-The September 2026 food-and-drinks component was $356.41 within a coastal household basket for four people. It is not a Salinas-only figure and should not be used as one retiree’s grocery budget. [INEC: September 2026 IPC technical bulletin](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Inflacion/2026/septiembre/BOLETIN_TECNICO_IPC_2026_09.pdf)
+Yes by about $154 under the 2026 threshold of $1,446, and by about $100 under the expected $1,500 from January 2027. Both figures come from secondary guides. [Ministry of Labour](https://www.trabajo.gob.ec/el-gobierno-de-daniel-noboa-acoge-el-pedido-de-los-trabajadores-el-salario-basico-subira-a-usd-500/)
 
-### Is local transportation priced monthly?
+### What does the official food basket show?
 
-No monthly pass or monthly transportation total was verified. August 2026 reporting described per-ride fares of about $0.50 within the same canton and $0.70 from Salinas to Santa Elena, so your monthly total depends on how often you ride. [Primicias: Santa Elena bus fare adjustment](https://www.primicias.ec/sociedad/santa-elena-gremio-turistico-preocupacion-alza-pasajes-ecuador-129739/)
+INEC's October 2026 basket for a four-person Coast household costs $826.23, with $360.69 for food and drinks. It is a household measure, not a Salinas grocery bill. [INEC bulletin](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Inflacion/2026/octubre/BOLETIN_TECNICO_IPC_2026_10.pdf)
 
 ### What safety advisory applies to Salinas?
 
-The U.S. State Department’s Ecuador advisory is Level 2, issued August 18, 2026. It lists Santa Elena province under “Reconsider Travel” but does not provide a separate Salinas-specific advisory level. [U.S. Department of State: Ecuador Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html)
+The State Department lists Ecuador at Level 2, issued August 18, 2026, and Santa Elena province at Level 3, "Reconsider Travel." It gives Salinas no separate rating. [U.S. Department of State](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html)
 
 ## Check Today's Information Before You Decide
 
-- [INEC coastal household basket statistics](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Inflacion/2026/septiembre/BOLETIN_TECNICO_IPC_2026_09.pdf)
 - [U.S. Department of State Ecuador Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html)
-- [Banco Central del Ecuador legal-currency regulation](https://www.bce.fin.ec/storage/JPRM/resoluciones/JPRM-2023-015-M.pdf#page=3)
+- [INEC October 2026 price bulletin](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Inflacion/2026/octubre/BOLETIN_TECNICO_IPC_2026_10.pdf)
 - [Expatcase Salinas price report](https://expatcase.com/es/ecuador/salinas/prices/)
-- [Primicias Santa Elena bus fare report](https://www.primicias.ec/sociedad/santa-elena-gremio-turistico-preocupacion-alza-pasajes-ecuador-129739/)
+- [Ministry of Labour: 2027 basic wage](https://www.trabajo.gob.ec/el-gobierno-de-daniel-noboa-acoge-el-pedido-de-los-trabajadores-el-salario-basico-subira-a-usd-500/)
 
 ## Sources & Verification
 
-Information checked: December 13, 2026
+- [Wise: Cost of living in Salinas](https://wise.com/us/cost-of-living/ecuador/salinas) — 2026 rents, utilities, internet, and dining, with limited data.
+- [Numbeo: Salinas](https://www.numbeo.com/cost-of-living/in/Salinas-Ecuador) — grocery and mobile prices, updated May 2025 from six contributors.
+- [Expatcase: Salinas prices](https://expatcase.com/es/ecuador/salinas/prices/) — listing observations reviewed November 26, 2026.
+- [MLS-Ecuador: San Lorenzo suite](https://mls-ecuador.com/en/residental-lease/rl2600171) — the $350 and $400 rental terms.
+- [INEC: October 2026 IPC bulletin](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Inflacion/2026/octubre/BOLETIN_TECNICO_IPC_2026_10.pdf) — the Coast household basket.
+- [EcuaWiki: Línea 7](https://ecuawiki.com/index.php/Linea_7) — fares of $0.50 to $0.70 and the senior discount (secondary).
+- [Ministry of Labour: 2027 basic wage](https://www.trabajo.gob.ec/el-gobierno-de-daniel-noboa-acoge-el-pedido-de-los-trabajadores-el-salario-basico-subira-a-usd-500/) — the increase from $482 to $500.
+- [Golden Horizons: pension letter guide](https://golden-horizons.org/articles/ecuador-retirement-visa-pension-letter) — the visa threshold (secondary).
+- [IESS: voluntary affiliation](https://iess.gob.ec/?p=4455) — the 17.6% rate and pension-based base, from 2021.
+- [U.S. Department of State: Ecuador advisory](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html) — Level 2, Santa Elena at Level 3, and healthcare guidance.
+- [Apartment List](https://www.apartmentlist.com/research/national-rent-data) and [Zumper](https://www.zumper.com/rent-research/national-rent-report) — U.S. one-bedroom medians, November 2026.
 
-- [Banco Central del Ecuador: Legal-currency regulation](https://www.bce.fin.ec/storage/JPRM/resoluciones/JPRM-2023-015-M.pdf#page=3) — Ecuador’s legal tender is the U.S. dollar and transactions are expressed in USD.
-- [INEC: September 2026 IPC technical bulletin](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Inflacion/2026/septiembre/BOLETIN_TECNICO_IPC_2026_09.pdf) — coastal household basket and food-and-drinks component for September 2026.
-- [Expatcase: Salinas price report](https://expatcase.com/es/ecuador/salinas/prices/) — dated Salinas rental-listing observations, including the Carlos Espinoza Larrea one-bedroom.
-- [MLS-Ecuador: San Lorenzo Suite Rental](https://mls-ecuador.com/en/residental-lease/rl2600171) — furnished San Lorenzo one-bedroom long-term rental listing.
-- [Salinas Notebook: Cost of living in Salinas](https://www.salinasnotebook.com/p/cost-of-living-salinas-ecuador) — reported Salinas asking-rent sample and selected local price observations.
-- [Primicias: Santa Elena bus fare adjustment](https://www.primicias.ec/sociedad/santa-elena-gremio-turistico-preocupacion-alza-pasajes-ecuador-129739/) — reported August 2026 local and intercity bus fares.
-- [U.S. Department of State: Ecuador Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html) — Ecuador Level 2 advisory and Santa Elena province guidance.
+Information checked: December 13, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
@@ -177,4 +182,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY COSTS**
 
-Salinas is a sensible place to scout if a U.S.-dollar budget and modest rental listings have caught your attention. It may suit you if you enjoy doing the legwork: comparing leases, riding your likely routes, and learning what your own grocery basket costs. It will frustrate anyone looking for a ready-made promise that $1,600 covers everything. Spend a month collecting the ordinary receipts, and you will come home with something better than an estimate: a clear sense of whether Salinas works for your life.
+Salinas's everyday costs fit comfortably inside $1,600, with about $700 to $940 to spare before healthcare. The harder questions are the visa margin, healthcare, and the safety advisory. Scout in person, confirm the 2027 pension threshold with the consulate, and price your own healthcare before you commit.
