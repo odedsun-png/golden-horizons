@@ -4,7 +4,7 @@ category: Cost
 slug: what-1500-mo-coronado-panama
 date: 2026-12-14
 image: https://images.unsplash.com/photo-1705350007200-816e367f96b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxDb3JvbmFkbyUyMFBhbmFtYSUyMGJlYWNofGVufDB8MHx8fDE3OTcyNzg2MDF8MA&ixlib=rb-4.1.0&q=80&w=1080
-description: "Current Coronado rental listings and everyday price indicators show why a $1,500 monthly budget needs closer testing."
+description: "On $1,500 a month in Coronado, Panama, current listings put core costs near $1,598. Rent, bills, visa income and Medicare gaps."
 featured: false
 ---
 
@@ -12,98 +12,109 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY COSTS
 
-> **THE SHORT ANSWER:** Current Coronado apartment listings run from $1,100 to $2,800 a month, while crowd-sourced one-bedroom estimates are lower. A $1,500 budget is not established as a complete monthly plan because food, healthcare, transport, and other recurring costs do not have a verified monthly total. Treat the available figures as useful starting points, not a finished retirement budget.
+> **THE SHORT ANSWER:** On $1,500 a month, a single retiree's core costs in Coronado come to about $1,598 if you rent the cheapest current listing, which leaves you $98 short. The catch is that every current listing is a beach-area condo asking $1,100 to $1,900, while crowdsourced rents run far lower. The pensionado visa needs a lifetime pension of $1,000 a month, so your budget clears it. Healthcare is not in that total, and Original Medicare generally will not pay for it here.
 
 ## Retirement Snapshot
 
-A $1,500 plan can look workable until housing enters the picture. Current apartment asks begin at $1,100, leaving little room for the parts of daily life that do not appear on a rental listing.
+**Primary decision:** Whether you can find a Coronado home well below the current asking rents, because the listed condos break this plan.  
+**Best fit:** A retiree with a lifetime pension who will rent a smaller or inland unit and test a month first.  
+**Biggest warning:** The five current listings all sit above the crowdsourced rent averages, and healthcare is not priced here.  
+**Planning-budget lens:** Panama uses the U.S. dollar at par, so there is no exchange-rate step.  
+**Housing / daily life:** Listings ask $1,100 to $1,900 a month, while Numbeo's one-bedroom averages are $563 outside the center and $760 in it.  
+**Safety:** The State Department lists Panama at Level 2, "Exercise increased caution," and gives Panamá Oeste, the province that includes Coronado, no separate level.  
+**Estimated core monthly spend:** $1,598 in the base case and $2,452 in a higher-cost case.  
+**Remaining buffer vs the $1,500 budget:** $98 short in the base case and $952 short in the higher-cost case, before healthcare.  
+**How your money compares to the US:** The cheapest Coronado listing is $108 below the $1,208 U.S. one-bedroom median.  
+**Income requirement:** $1,000 a month in lifetime pension for the pensionado visa, plus $250 for each dependent.
 
-**Primary decision:** Can a real Coronado apartment, with its actual bills and terms, fit your personal $1,500 monthly plan?  
-**Best fit:** Someone willing to compare units carefully, price a personal grocery basket, and get healthcare quotes before making a longer commitment.  
-**Biggest warning:** There is no complete one-person monthly total for groceries, healthcare, insurance, or transportation.  
-**Housing / daily life:** Crowdsourced rent indicators and current listing asks tell different stories. You need to know which one resembles the home you would actually rent.  
-**Safety:** Panama is under a U.S. Level 2 advisory to exercise increased caution. The named Level 4 areas are elsewhere in the country, not Coronado.
+## The Monthly Budget Test in Coronado
 
-## What Current Coronado Rental Listings Show
+Prices come from the PanamaInmo rental portal and Numbeo's Coronado page, which was updated in November 2026 and rests on 98 submissions from 18 contributors over 12 months. That is a small sample, and Numbeo has no price for a monthly transit pass, rice or apples. Treat every line as an estimate.
 
-The central question is not simply whether Coronado has apartments below a certain price. It is whether the apartment you could actually use leaves enough breathing room for the rest of your month.
+**Headline budget:** $1,500 a month  
+**1-bedroom long-term rent:** $1,100 in the base case (the cheapest current listing, 47 square meters), $1,800 in the higher case (a furnished 56-square-meter unit with beach-club access)  
+**Groceries / basic food:** $106 in the base case, $158 in the higher case  
+**Utilities + internet:** $190 in the base case ($140 utilities, $50 internet), $266 in the higher case ($200 utilities, $66 internet)  
+**Local transportation:** $28 (40 one-way rides at $0.70) in the base case, $42 in the higher case  
+**Dining / everyday extras:** $174 (12 meals at $12 and 8 cappuccinos at $3.80) in the base case, $186 in the higher case  
+**Estimated core monthly spend:** $1,598 base case, $2,452 higher case  
+**Remaining buffer versus the headline budget:** $98 short in the base case, $952 short in the higher case  
+**Data confidence:** LOW  
+**GH Budget Read:** TIGHT  
 
-A current rental portal displayed six Coronado apartment listings asking $1,100 to $2,800 per month, with a displayed median of $1,800. Listings included Las Lajas and Chame, and they differed in size and amenities. These are asking prices, not signed leases or a complete survey of long-term rentals.
+The grocery basket is hypothetical: 8 liters of milk, 8 loaves of bread, 24 eggs, 0.5 kg of cheese, 4 kg of chicken, 1 kg of beef, and 3 kg each of bananas, tomatoes, and potatoes, plus 2 kg of onions and 4 heads of lettuce, priced at Numbeo's Coronado averages. Numbeo has no rice or apple price, so the basket leaves them out. The higher case multiplies groceries by 1.5, uses the top of Numbeo's utility and internet ranges, assumes 60 rides, and prices meals at the top of the $8 to $13 range.
 
-Start at the lowest displayed ask and the tension becomes clear: $1,100 in rent leaves $400 from a $1,500 plan before utilities, internet, food, transportation, healthcare, insurance, taxes, or other spending. That is a useful caution, not proof that the unit remains available or that the remainder can carry a month.
+If you found a home at Numbeo's $563 outside-center average, the base case would fall to about $1,061 and leave $439. No current listing asks that little, so treat it as a target to search for, not a price you can count on.
 
-The citywide estimates are lower. Numbeo’s November 2026 figures put a one-bedroom at $760 in the center, with a range of $380 to $1,000, and at $563.33 outside the center, with a range of $240 to $750. Those are crowdsourced city indicators drawn from 98 submissions by 16 contributors in the prior year—not quotes for a particular apartment in Las Lajas, Chame, or another named area.
+## What the Current Listings Show
 
-Panama’s balboa is at par with the U.S. dollar, and U.S. dollars are legal tender. That keeps these everyday comparisons straightforward, but it does not make an advertised apartment comparable to a signed lease. Ask about the term, furnishings, utilities, deposit, and availability before you let any listing shape your budget.
+The PanamaInmo portal showed five Coronado apartments, a median ask of $1,200, and a range of $1,100 to $1,900. Two are beachfront or beach-club units, two sit in the Coronado Bay building, and one is a resort lock-off. These are asking prices, not signed leases, and the portal is a single source.
 
-## Everyday Price Anchors—and What Is Still Missing
+- **Lowest ask:** A one-bedroom of 47 square meters, advertised as turnkey and beachfront.
+- **$1,200:** Two one-bedrooms, one of 75 square meters in Coronado Bay and a 37-square-meter resort lock-off.
+- **$1,800 and $1,900:** A furnished 56-square-meter one-bedroom with beach-club access, and a 111-square-meter two-bedroom.
 
-Rent is only the first line of the monthly ledger. Utilities can change the feel of a modest-looking apartment price quickly.
+Numbeo's one-bedroom averages are $760 in the center, with a range of $380 to $1,000, and $563 outside it, with a range of $240 to $750. They are crowdsourced and do not describe any listing above. Ask each landlord about the lease term, furnishings, deposit, and who pays utilities.
 
-Numbeo reports basic utilities of $140 to $200 per month for an 85-square-meter apartment, including electricity, heating, cooling, water, and garbage. Internet is listed at $50 to $66 monthly for unlimited service of 60 Mbps or more. That utility estimate is for a larger apartment than many one-bedroom units, so ask for recent bills from the exact home you are considering—especially if air-conditioning use matters to you.
+**A Typical Day in Coronado**  
+A $12 lunch at an inexpensive restaurant, a $3.80 cappuccino, two bus rides at $0.70 each, and about $3.50 of groceries come to roughly $21 a day before rent and utilities. These are Numbeo averages, not quotes from a particular café or market.
 
-Food offers useful reference points, but not a monthly answer. Milk is listed at $1.90 per liter, white bread at $1.57 for 500 grams, and 12 eggs at $2.33. Those figures can help you start a shopping list, yet they do not add up to a grocery budget without knowing what and how much you buy.
+## Visa, Healthcare, and Safety in Coronado
 
-Transportation and meals remain partial, too. A local one-way fare is reported at $0.70, but no monthly pass is listed. An inexpensive restaurant meal is reported at $8 to $13, with an average of $12, while a cappuccino is listed at $3.80. These are citywide observations rather than prices from named businesses, so use them as markers while you test your own routine.
+**Visa.** Panama's immigration service (Servicio Nacional de Migración) says the retiree pension must be at least $1,000 a month and granted for life, with an extra $250 a month of financial solvency for each dependent. Spouses can combine pensions to reach the minimum. The same sheet allows $750 a month if you own Panamanian property worth more than $100,000. The sheet is a 2025 upload, so confirm the current figure with the service or a Panamanian attorney before you apply. Our [guide to visa rules](/visa-rules-for-americans-retiring-abroad) covers the wider picture.
 
-**A Typical Day in Coronado**
+**Healthcare.** [Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.) says Original Medicare generally does not cover care abroad, with narrow exceptions, and that Medigap policies may cover emergency care when you travel. At home in 2026, Medicare Part A has a $1,736 deductible per benefit period, and Part B has a $283 yearly deductible and a $202.90 standard monthly premium, according to [Medicare.gov's cost page](https://www.medicare.gov/basics/costs/medicare-costs). For a 65-plus retiree with ongoing conditions, care at home may cost less than private care abroad. I found no verified Coronado hospital or insurance prices, so none are quoted here.
 
-Your weekday starts with groceries rather than a guessed-at monthly food total: milk at $1.90 per liter, white bread at $1.57 for 500 grams, and 12 eggs at $2.33. A local ride is listed at $0.70 one way. If lunch is an inexpensive restaurant meal, the reported range is $8 to $13. Those are helpful stops along an ordinary day—but they are separate price markers, not a daily total or a complete monthly budget.
-
-## Safety Context for Panama
-
-For travel planning, the U.S. Department of State lists Panama at Level 2: “Exercise increased caution,” issued August 19, 2026. Its Level 4 warnings apply to the Mosquito Gulf and specified parts of Darién, not Coronado.
-
-Read the full advisory before a scouting trip, particularly if your plans extend beyond Coronado. A national advisory is useful context; it is not a substitute for getting to know the specific area and housing arrangement you are considering.
+**Safety.** The State Department's data feed lists Panama at Level 2, "Exercise increased caution," for crime, published August 18, 2026. It names the Mosquito Gulf and parts of the Darién Region as "Do not travel" areas. I found no separate level for Panamá Oeste province. The advisory notes residential break-ins, especially around the holidays, and demonstrations that can disrupt transportation.
 
 ## Practical Comparison
 
-### Housing: Match the Number to the Actual Apartment
+### Housing
+**What the evidence says:**  
+Current listings ask more than Numbeo's crowdsourced one-bedroom averages of $563 outside the center and $760 in it.  
+**What to check next:**  
+Ask landlords for written quotes covering lease length, furnishings, deposit, and utilities, and search listings away from the beach.
 
-Crowdsourced one-bedroom indicators are lower than current portal asking prices, but they describe different things. Listings vary by unit size, amenities, and lease conditions.
+### Food
+**What the evidence says:**  
+A fixed one-person basket at Numbeo's prices comes to about $106 a month, with milk at $1.90 a liter and 12 eggs at $2.33.  
+**What to check next:**  
+Price a week of your own groceries at a local shop and scale it to a month.
 
-Before you get attached to a price, confirm the lease length, furnished status, utilities, deposit, and current availability directly with the listing contact.
+### Utilities
+**What the evidence says:**  
+Numbeo reports $140 to $200 for utilities in an 85-square-meter apartment and $50 to $66 for internet.  
+**What to check next:**  
+Ask for recent electricity and water bills for the exact unit, since air conditioning can raise them.
 
-### Food: Build the Basket You Actually Eat
-
-Milk, bread, and eggs provide a few starting points, but there is no verified groceries-only monthly total for one person.
-
-Bring your own weekly habits to the question. Price the foods and quantities you routinely buy at local shops, then see how that number feels alongside rent.
-
-### Utilities: Ask for the Bills, Not Just the Estimate
-
-The reported utility range applies to an 85-square-meter apartment, while internet has its own separate monthly range. Neither is a quote for the one-bedroom you may rent.
-
-Ask for recent electricity, water, and garbage bills for the exact unit. Find out how air-conditioning affects them before you decide what the rent really costs.
-
-### Transportation: Test the Routine You Would Keep
-
-A one-way local fare is reported, but there is no monthly transit-pass figure.
-
-Take the routes you would use for groceries, appointments, and social plans. Frequency matters as much as fare when you are deciding whether life without a car feels comfortable.
-
-### Currency: Simple Prices, Still Worth Watching
-
-Panama’s balboa is at par with the U.S. dollar, and U.S. dollars are legal tender. You will not need a routine currency conversion for the prices here.
-
-Still, check what your bank and card issuer charge for transactions. Those costs are not included in the local price indicators.
+### Healthcare and residency
+**What the evidence says:**  
+Original Medicare generally does not pay abroad, and the pensionado visa has a lifetime-pension minimum.  
+**What to check next:**  
+Get written private-insurance quotes for your age and ask your Medigap insurer what it covers abroad.
 
 ## The Trade-Off
 
-Coronado gives you enough current information to begin a serious scouting trip. You can see asking rents, compare them with citywide one-bedroom indicators, and put a few everyday prices beside your own habits.
+**What you may gain:**  
+- A dollar-based budget with no exchange-rate step.  
+- A visa income bar that a $1,500 pension clears.  
+- Everyday costs that fit your budget if you rent below the listed asks.  
 
-But the neat $1,500 answer is not here. Groceries do not have a verified monthly total, healthcare and insurance remain unpriced, and transportation is represented by a one-way fare rather than a monthly routine. The appealing number is the rental ask; the harder question is everything that follows it.
+**What you may give up:**  
+- A comfortable margin once you pay current Coronado asking rents.  
+- Reliable price data, since Numbeo's sample is small.  
+- Medicare coverage for routine care, which generally stops at the border.  
 
 ![Coronado Panama neighborhood](https://images.unsplash.com/photo-1468413253725-0d5181091126?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxQYW5hbWElMjBiZWFjaHxlbnwwfDB8fHwxNzk3Mjc4NjAzfDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Compare a short-term furnished-stay quote separately from advertised monthly apartment listings. Confirm the term, furnishings, utilities, deposit, and availability before treating a listing as usable rent.
-2. Ask for recent electricity, water, and garbage bills for the exact unit. The available utility estimate is based on an 85-square-meter apartment.
-3. Build a personal grocery basket at local shops using the quantities that match your own routine. Individual food prices do not create a monthly grocery budget by themselves.
-4. Test the actual transportation routes you would need, recording both fare and frequency. The available transit figure is a one-way marker, not a monthly total.
-5. Obtain written private health-insurance and out-of-pocket medical-care quotes for your age and status. Those costs are not included in the local price indicators.
-6. Read the State Department advisory and its regional exceptions before traveling, especially if your Panama plans extend beyond Coronado.
+1. Get written quotes for at least three Coronado rentals, and include one away from the beach, noting term, furnishings, deposit, and utilities.
+2. Ask each landlord for recent electricity and water bills for the exact unit.
+3. Keep a dated grocery-receipt log for a one-person basket and compare it with the $106 base case.
+4. Ride the bus routes you would use for groceries and appointments, and record the fare and how often buses run.
+5. Ask your Medigap insurer what it covers abroad, and get written private-insurance quotes for your age.
+6. Ask a Panamanian attorney to confirm the current pensionado income figure, and review the State Department advisory before you book.
 
 ![Coronado Panama street scene](https://images.unsplash.com/photo-1562678845-e8af0857435d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwzfHxQYW5hbWElMjBiZWFjaHxlbnwwfDB8fHwxNzk3Mjc4NjAzfDA&ixlib=rb-4.1.0&q=80&w=1080)
 
@@ -111,39 +122,41 @@ But the neat $1,500 answer is not here. Groceries do not have a verified monthly
 
 ### Does $1,500 a month cover a one-bedroom in Coronado?
 
-It is not established. Current asking listings begin at $1,100 per month, while crowdsourced one-bedroom indicators are lower; neither figure creates a complete budget once food, utilities, healthcare, and other recurring costs enter the picture. [PanamaInmo Coronado apartment rentals](https://www.panamainmo.com/alquiler/apartamentos/coronado)
+Not at current asking rents. The cheapest of five listings asks $1,100, which leaves $400 for bills, food, and everything else, and the listings run up to $1,900. ([panamainmo.com](https://www.panamainmo.com/alquiler/apartamentos/coronado))
 
-### What do current Coronado listings show?
+### How much are utilities and groceries in Coronado?
 
-The rental portal displayed six apartment listings asking $1,100 to $2,800 per month, with a displayed median of $1,800. They are asking prices for differing apartments, not signed rents or guaranteed availability. [PanamaInmo Coronado apartment rentals](https://www.panamainmo.com/alquiler/apartamentos/coronado)
+Numbeo lists utilities at $140 to $200 and internet at $50 to $66 a month. A fixed one-person grocery basket at its prices comes to about $106, based on a small sample. ([es.numbeo.com](https://es.numbeo.com/coste-de-vida/ciudad/Coronado-Panama))
 
-### How much are utilities and internet in Coronado?
+### What income does Panama's pensionado visa require?
 
-Numbeo lists basic utilities at $140 to $200 monthly for an 85-square-meter apartment and internet at $50 to $66 monthly. These are crowdsourced city indicators, not a quote for a particular one-bedroom unit. [Numbeo: Coronado cost of living](https://es.numbeo.com/coste-de-vida/ciudad/Coronado-Panama)
+A lifetime pension of at least $1,000 a month, plus $250 a month for each dependent. The sheet allows $750 with Panamanian property worth over $100,000. ([migracion.gob.pa](https://www.migracion.gob.pa/wp-content/uploads/2025/09/02-JUBILADO-PENSIONADO-1.pdf))
 
-### Is there a verified monthly grocery estimate for one person?
+### Does Medicare pay for care in Panama?
 
-No. Available figures include individual observations for milk, bread, and eggs, but not a groceries-only monthly total or a transparent one-person food basket. Price the foods you actually buy during a stay before turning item prices into a monthly plan. [Numbeo: Coronado cost of living](https://es.numbeo.com/coste-de-vida/ciudad/Coronado-Panama)
+Generally no. Original Medicare does not cover most care abroad, while at home in 2026 Part A has a $1,736 deductible and Part B a $283 deductible. ([medicare.gov](https://www.medicare.gov/basics/costs/medicare-costs))
 
 ### What does the U.S. travel advisory say about Panama?
 
-The State Department lists Panama at Level 2, advising travelers to exercise increased caution. It identifies the Mosquito Gulf and specified parts of Darién as Level 4 areas; the advisory does not identify Coronado as a restricted area. [U.S. Department of State: Panama Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/panama.html)
+Level 2, "Exercise increased caution," for crime, published August 18, 2026. Level 4 "Do not travel" areas are the Mosquito Gulf and parts of Darién, not Coronado. ([travel.state.gov](https://travel.state.gov/en/international-travel/travel-advisories/panama.html))
 
 ## Check Today's Information Before You Decide
 
-- [PanamaInmo Coronado apartment rentals](https://www.panamainmo.com/alquiler/apartamentos/coronado)
-- [Numbeo: Coronado cost of living](https://es.numbeo.com/coste-de-vida/ciudad/Coronado-Panama)
 - [U.S. Department of State: Panama Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/panama.html)
-- [Banco Nacional de Panamá financial statements](https://www.banconal.com.pa/wp-content/uploads/2025/04/EF2024English.pdf#page=16)
+- [Medicare.gov: travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
+- [PanamaInmo Coronado apartment rentals](https://www.panamainmo.com/alquiler/apartamentos/coronado)
 
 ## Sources & Verification
 
-Information checked: December 14, 2026
+Information checked: December 15, 2026
 
-- [Numbeo: Coronado cost of living](https://es.numbeo.com/coste-de-vida/ciudad/Coronado-Panama) — crowdsourced Coronado rent, utility, internet, grocery-item, transport, meal, and cappuccino indicators updated November 2026.
-- [PanamaInmo: Coronado apartment rentals](https://www.panamainmo.com/alquiler/apartamentos/coronado) — current displayed Coronado apartment asking prices, listing count, median, and listed areas.
-- [U.S. Department of State: Panama Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/panama.html) — Panama’s Level 2 advisory and the specified Level 4 regional exceptions.
-- [Banco Nacional de Panamá: Financial statements](https://www.banconal.com.pa/wp-content/uploads/2025/04/EF2024English.pdf#page=16) — the balboa’s parity with the U.S. dollar and use of U.S. dollars as legal tender.
+- [PanamaInmo: Coronado apartment rentals](https://www.panamainmo.com/alquiler/apartamentos/coronado) — five current listings, the $1,200 median, and asking prices.
+- [Numbeo: Coronado cost of living](https://es.numbeo.com/coste-de-vida/ciudad/Coronado-Panama) — rents, utilities, groceries, transit, meals, updated November 2026, 98 submissions from 18 contributors.
+- [Servicio Nacional de Migración: jubilado pensionado requirements](https://www.migracion.gob.pa/wp-content/uploads/2025/09/02-JUBILADO-PENSIONADO-1.pdf) — $1,000 lifetime pension, $250 per dependent, $750 with property.
+- [Medicare.gov: costs](https://www.medicare.gov/basics/costs/medicare-costs) — 2026 Part A and Part B deductibles and premium.
+- [Medicare.gov: travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — Original Medicare and Medigap abroad.
+- [U.S. Department of State: Panama advisory](https://travel.state.gov/en/international-travel/travel-advisories/panama.html) — Level 2, published August 18, 2026, per the department's data feed.
+- [Apartment List](https://www.apartmentlist.com/research/national-rent-data) — U.S. one-bedroom median of $1,208, November 2026.
 
 ## Related Golden Horizons Guides
 
