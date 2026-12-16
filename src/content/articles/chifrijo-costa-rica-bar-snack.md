@@ -10,13 +10,13 @@ image: https://images.pexels.com/photos/27819110/pexels-photo-27819110.jpeg?auto
 
 ## Quick Taste
 
-As the sun dips below the horizon in San José, the clinking of glasses and the hum of conversation fill the air at a local cantina. Here, you'll find chifrijo, a Costa Rican bar snack that combines crispy chicharrones with a hearty mix of rice, beans, and pico de gallo, all located in a bowl. The first bite offers a satisfying crunch followed by the warmth of the beans and the freshness of the tomatoes and cilantro. For around CRC 3,000-4,500 (about $5-7), this dish is a staple for anyone looking to experience the everyday flavors of Costa Rica.
+As the sun dips below the horizon in San José, the clinking of glasses and the hum of conversation fill the air at a local cantina. Here, you'll find chifrijo, a Costa Rican bar snack that combines crispy chicharrones with a hearty mix of rice, beans, and pico de gallo, all located in a bowl. The first bite offers a satisfying crunch followed by the warmth of the beans and the freshness of the tomatoes and cilantro. Priced as a bar snack, it is a staple for anyone looking to experience the everyday flavors of Costa Rica.
 
 ![Chifrijo, Costa Rica](https://images.pexels.com/photos/10051775/pexels-photo-10051775.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200)
 
 ## The Story Behind the Dish
 
-Chifrijo is a relatively modern creation, born in the 1990s in the lively bars of San José. The name itself is a portmanteau of its main ingredients: chicharrones (fried pork rinds) and frijoles (beans). This dish quickly gained popularity as a convenient and satisfying snack that paired perfectly with a cold beer. Its origins are often credited to a local bar owner who wanted to offer something more substantial than the usual bar fare. Over the years, chifrijo has become a symbol of Costa Rican casual dining, representing the country's knack for combining simple, hearty ingredients into something greater than the sum of its parts.
+Chifrijo is a relatively modern creation, widely said to date from the 1990s, when a San José-area bar owner is credited with first serving it. The name itself is a portmanteau of its main ingredients: chicharrones (fried pork rinds) and frijoles (beans). This dish quickly gained popularity as a convenient and satisfying snack that paired perfectly with a cold beer. Origin stories vary, so treat any single account as one version of the tale. Over the years, chifrijo has become a symbol of Costa Rican casual dining, representing the country's knack for combining simple, hearty ingredients into something greater than the sum of its parts.
 
 ## How Locals Eat It
 
@@ -26,21 +26,21 @@ In Costa Rica, chifrijo is more than just a dish; it's a social ritual. Locals t
 
 ## Where to Find It
 
-While chifrijo can be found in many bars and restaurants across Costa Rica, the most traditional experiences are often in local cantinas and sodas (small, family-run eateries). In San José, neighborhoods like Escazú and Barrio Amón are known for their popular food scenes and offer plenty of options. For those looking to prepare it at home, local markets such as Mercado Central provide fresh ingredients like pork belly, beans, and ripe tomatoes. Buying from these markets not only supports local farmers but also offers a more affordable option than dining out, with ingredients for chifrijo costing around CRC 2,000-3,000 (about $3-5).
+While chifrijo can be found in many bars and restaurants across Costa Rica, the most traditional experiences are often in local cantinas and sodas (small, family-run eateries). In San José, ask at your hotel or a neighborhood bar for a nearby cantina. For those looking to prepare it at home, local markets such as Mercado Central provide fresh ingredients like pork belly, beans, and ripe tomatoes. Buying from these markets supports local vendors, and cooking at home is usually cheaper than ordering a bowl out.
 
 ![Where to find Chifrijo, Costa Rica](https://images.pexels.com/photos/5393660/pexels-photo-5393660.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200)
 
 ## Regional Variations
 
-Though chifrijo is a staple throughout Costa Rica, slight variations can be found depending on the region. In coastal areas, you might encounter a seafood twist, with shrimp or fish replacing the traditional pork. Some cooks add avocado or a fried egg on top, creating a richer, more enjoynt version. In the highlands, the dish might feature black beans instead of the more common red beans, reflecting local agricultural practices. These variations highlight the adaptability of chifrijo, making it a versatile dish that can be tailored to suit different tastes and ingredient availability.
+Though chifrijo is a staple throughout Costa Rica, slight variations can be found depending on the region. In coastal areas, you might encounter a seafood twist, with shrimp or fish replacing the traditional pork. Some cooks add avocado or a fried egg on top, creating a richer, more enjoyable version. In the highlands, cooks may use black beans instead of the more common red beans. These variations highlight the adaptability of chifrijo, making it a versatile dish that can be tailored to suit different tastes and ingredient availability.
 
 ## Cost, Portions, and Ordering Tips
 
-A typical serving of chifrijo is generous, often enough to serve as a light meal or a shared snack between two people. In most bars and restaurants, you can expect to pay between CRC 3,000-4,500 (about $5-7) for a bowl. When ordering, don't hesitate to ask for extra lime or hot sauce if you enjoy a bit of heat. If you're dining in a more tourist-heavy area, prices may be slightly higher, but the quality and experience often justify the cost. For those planning to cook at home, purchasing ingredients from local markets can reduce the cost significantly, making it an economical option for regular enjoyment.
+A typical serving of chifrijo is generous, often enough to serve as a light meal or a shared snack between two people. Prices vary by bar and neighborhood, so check the menu board in colones before you order. When ordering, don't hesitate to ask for extra lime or hot sauce if you enjoy a bit of heat. If you're dining in a more tourist-heavy area, prices may be slightly higher, but the quality and experience often justify the cost. For those planning to cook at home, purchasing ingredients from local markets can reduce the cost significantly, making it an economical option for regular enjoyment.
 
 ## What to Know Before You Try It
 
-Before diving into a bowl of chifrijo, it's helpful to know that this dish is all about balance. The crispy pork, creamy beans, and tangy pico de gallo work together to create a harmony of flavors and textures. While traditionally made with pork, many places offer variations with chicken or even vegetarian options, catering to different dietary preferences. For those concerned about spice, the dish is generally mild, but hot sauce is usually available for those who prefer a kick. Understanding these elements can enhance your appreciation of chifrijo and help you make the most of this Costa Rican classic.
+Before diving into a bowl of chifrijo, it's helpful to know that this dish is all about balance. The crispy pork, creamy beans, and tangy pico de gallo work together to create a harmony of flavors and textures. While traditionally made with pork, some places offer variations, so ask what is on offer. For those concerned about spice, the dish is generally mild, but hot sauce is usually available for those who prefer a kick. Understanding these elements can enhance your appreciation of chifrijo and help you make the most of this Costa Rican classic.
 
 ## Common Mistakes Visitors Make
 
@@ -54,7 +54,7 @@ Chifrijo is generally mild, but you can add hot sauce to increase the spice leve
 
 ### Can I find vegetarian chifrijo?
 
-Yes, many restaurants offer a vegetarian version, substituting the pork with ingredients like avocado or grilled vegetables, while keeping the beans and rice base.
+Some places may, but chifrijo is built around chicharrones, so ask before ordering. A vegetarian bowl keeps the rice and beans and drops the pork.
 
 ### What drink pairs well with chifrijo?
 
