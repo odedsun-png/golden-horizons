@@ -1,76 +1,137 @@
 ---
-title: "Olla de Carne: Costa Rica's Sunday Beef-and-Vegetable Soup"
+title: "Olla de Carne: Costa Rica's Weekend Beef-and-Vegetable Soup and a $12 San José Price Check"
 category: food
 slug: olla-de-carne-costa-ricas-sunday-beef-and-vegetable-soup
 date: 2026-11-30
-country: Costa Rica
-description: "A practical food guide to Olla de Carne: Costa Rica's Sunday Beef-and-Vegetable Soup, covering flavor, prices, portions, ordering tips, and local eating habits."
 image: https://images.pexels.com/photos/18303016/pexels-photo-18303016.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200
+description: "Olla de carne is Costa Rica's beef-and-vegetable soup. San José's cheap-restaurant meal averages $12.19, so ask the price first. Sources checked Dec 1, 2026."
+featured: false
 ---
 
-## Quick Taste
+# Olla de Carne: Costa Rica's Weekend Beef-and-Vegetable Soup and a $12 San José Price Check
 
-Picture yourself in a lively Costa Rican home on a Sunday afternoon, where the comforting aroma of olla de carne fills the air. This hearty beef-and-vegetable soup is a staple of family gatherings, simmering with chunks of tender beef, yucca, carrots, and plantains. The soup's broth is savory, offering a taste of home-cooked warmth. Typically served with a side of white rice, this meal can cost between CRC 3,000-5,000 (about $5-8) at local eateries. For those contemplating life in Costa Rica, this dish captures the essence of leisurely weekend meals shared with loved ones.
+**Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY COSTS
+
+> **THE SHORT ANSWER:** Olla de carne is a Costa Rican soup of beef on the bone with about 6 kinds of vegetables and starches, usually served with rice. Numbeo's San José average for a meal at an inexpensive restaurant is $12.19, with a reported range of $9.02 to $20.30. The catch is that this number covers all cheap meals, not olla de carne alone, and we found no current bowl price we could verify. Ask the price before you sit down, and try 1 bowl before you build a weekend routine around it.
+
+## Retirement Snapshot
+
+- **What it is:** a slow-cooked beef soup with potatoes, cassava, sweet potatoes, green plantains, carrots and corn on the cob.
+- **When you eat it:** it was traditionally a midday meal, and these days it is more often eaten on weekends.
+- **Price benchmark:** $12.19 for a meal at an inexpensive restaurant in San José, from Numbeo, last updated November 25, 2026.
+- **Sample size:** 582 entries from 22 contributors in the past 12 months for the whole city. Numbeo does not show a sample size for this single item, so treat the figure as a rough guide.
+- **Safety:** the U.S. State Department rates Costa Rica Level 2, Exercise Increased Caution, due to crime, in an advisory dated April 1, 2026.
+
+## What Goes in the Pot
+
+The base is beef short ribs and stew meat, simmered with potatoes, cassava, sweet potatoes, green plantains, carrots and corn on the cob. Chayote and squash also turn up in many recipes, and the exact mix changes from cook to cook.
+
+Cooks in Costa Rica serve it hot in a large bowl with the bone-in meat, the broth and the vegetables. Rice goes in the bottom of the bowl or on the side, and many cooks add Salsa Lizano, a Costa Rican sauce. One recipe writer says diners often eat with their hands and keep a spare plate for bones and peels.
+
+## Where It Comes From
+
+Olla de carne is likely based on a similar Spanish dish called olla podrida. Wikipedia describes it as a stew that comes from Spanish influences in post-colonial Costa Rica. The Costa Rican version uses local ingredients such as cassava, taro, plantains and corn.
+
+## Where to Find It, and How Long It Takes
+
+Sodas are the small, cheap, casual restaurants where locals eat. We could not verify which sodas serve olla de carne or on which days. One recipe writer says it is not always on restaurant menus, but you can ask "Do you have olla de carne today?" and a cook may be able to make it.
+
+At home, a recipe from Pura Vida Moms gives 20 minutes in a pressure cooker once pressure builds, or 4 to 6 hours in a slow cooker on high. Numbeo lists beef round at $6.66 per pound and potatoes at $1.93 per pound in San José, which gives you a starting point for a home pot.
+
+## Practical Comparison
+
+### What a bowl may cost against other San José meals
+
+**What the evidence says:** Numbeo lists an inexpensive-restaurant meal in San José at $12.19, a mid-range meal for 2 at $67.66 and a cappuccino at $4.65, all last updated November 25, 2026. A bowl of olla de carne may cost less or more than the $12.19 average, and we could not verify a current price.
+
+**What to check next:** Ask for the full price, including tax and service, before you order. Compare it with 1 other soda on the same street.
+
+### Eating it out against cooking it at home
+
+**What the evidence says:** Numbeo shows beef round at $6.66 per pound, with a range of $5.12 to $8.18, and potatoes at $1.93 per pound. Beef short ribs and stew meat are the usual cuts, and we did not find a price for them.
+
+**What to check next:** Price a pound of stew meat and a pound of ribs at a local market, and compare the total with 1 restaurant bowl.
+
+### What it means for your Medicare and visa plans
+
+**What the evidence says:** Medicare.gov lists the 2026 Part B premium at $202.90 per month, the Part B deductible at $283 per year and the Part A inpatient deductible at $1,736 per benefit period. The page does not describe Original Medicare coverage outside the U.S., and it says some Medigap policies include extra benefits when you travel out of the country. Costa Rica's immigration regulation asks pensionado applicants to show a lifetime pension of at least $1,000 per month.
+
+**What to check next:** Call your Medigap insurer and ask whether it covers care outside the U.S. Ask a Costa Rican consulate or Migración whether the $1,000 figure is still the current requirement.
+
+## The Trade-Off
+
+**What you may gain:** A filling, traditional meal built around beef, rice and vegetables, in a casual setting where you can watch how locals eat.
+
+**What you may give up:** A single clear price and a guarantee it is on the menu. Olla de carne is not always listed, and the only city-wide number we could verify is a general cheap-meal average. If you are watching a fixed income, ask the price first every time.
 
 ![Olla de Carne, Costa Rica](https://images.pexels.com/photos/37017289/pexels-photo-37017289.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200)
 
-## The Story Behind the Dish
+## The Golden Horizons 30-Day Test
 
-Olla de carne has deep roots in Costa Rican food traditions, often associated with family and community gatherings. Historically, it was a way to make use of available ingredients, combining whatever vegetables were in season with affordable cuts of beef. The dish evolved over time, becoming a symbol of togetherness and comfort. It's not just a meal; it's a ritual. Families often spend hours preparing the soup, allowing the flavors to meld and deepen. This tradition is passed down through generations, with each family adding its own twist to the recipe.
-
-## How Locals Eat It
-
-In Costa Rica, olla de carne is traditionally enjoyed as a leisurely Sunday meal. Families gather around large tables, bowls steaming with the fragrant soup. Locals often add a squeeze of lime or a sprinkle of cilantro to enhance the flavors. It's common to see the soup accompanied by a simple salad or fresh tortillas. While some might prefer a more elaborate spread, the heart of the meal remains the same—a shared experience that brings people together. For those considering a move to Costa Rica, embracing this culinary tradition is a delightful way to connect with the local culture.
+1. In week 1, ask at 3 sodas whether they have olla de carne today, and write down who says yes.
+2. In week 1, order 1 bowl and record the price, whether tax was added and whether rice came with it.
+3. In week 2, try a second soda in a different neighborhood and compare the two prices with the Numbeo city average.
+4. In week 3, order on a weekend and on a weekday and note any change in price or availability.
+5. In week 3, price a pound of beef and a pound of potatoes at a market and compare them with Numbeo's $6.66 and $1.93.
+6. In week 4, call your Medigap insurer and ask in writing what it pays for care outside the U.S.
 
 ![Olla de Carne as locals eat it, Costa Rica](https://images.pexels.com/photos/28902895/pexels-photo-28902895.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200)
 
-## Where to Find It
-
-Olla de carne can be found in many sodas—small, family-run eateries—throughout Costa Rica. These establishments offer an traditional taste of local life, often at more affordable prices than tourist-centric restaurants. In San José, head to the Central Market, where you can find food stalls serving steaming bowls of the soup. For those looking to recreate the dish at home, local markets sell fresh vegetables and beef at reasonable prices. A trip to the market can be an adventure in itself, offering a glimpse into the daily life of Costa Ricans.
-
-![Where to find Olla de Carne, Costa Rica](https://images.pexels.com/photos/41278868/pexels-photo-41278868.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200)
-
-## Regional Variations
-
-While the core ingredients of olla de carne remain consistent, variations do exist across different regions of Costa Rica. In the Central Valley, the soup often includes chayote and sweet corn, adding a touch of sweetness to the broth. Coastal areas might incorporate seafood, reflecting the abundance of fresh fish available. Some families add a splash of beer or a hint of chili pepper for an extra kick. These variations reflect the diverse landscapes and cultural influences of the country, offering a taste of each region's culinary identity.
-
-## Cost, Portions, and Ordering Tips
-
-Expect to pay between CRC 3,000-5,000 (about $5-8) for a generous portion of olla de carne at a local soda. The serving size is typically quite large, often enough to satisfy even the heartiest of appetites. When ordering, consider asking for extra lime or hot sauce if you enjoy a bit of tang or spice. If you're cooking at home, buying ingredients in bulk from local markets can be cost-effective. A weekly market visit might set you back CRC 10,000-15,000 (about $16-24), a reasonable expense for those planning an extended stay.
-
-## What to Know Before You Try It
-
-Olla de carne is more than just a soup; it's a cultural experience. When dining with locals, expect the meal to be a leisurely affair, often accompanied by lively conversation and laughter. The dish is traditionally served in large bowls, with the broth poured over rice. If you're invited to a local's home, consider it a sign of hospitality and friendship. Be prepared for a long, relaxed meal that might stretch into the afternoon. For those new to Costa Rican cuisine, this dish offers a welcoming introduction to the country's food traditions.
-
-## Common Mistakes Visitors Make
-
-One common mistake visitors make is underestimating the portion size of olla de carne. It's easy to overorder, especially if you're not familiar with the hearty servings typical in Costa Rica. Another pitfall is neglecting to try the soup with its traditional accompaniments, such as rice or tortillas, which enhance the overall experience. Some tourists also miss out on the opportunity to enjoy the dish in a local setting, opting instead for more tourist-oriented restaurants. To truly appreciate the dish, seek out local eateries and embrace the communal dining experience.
-
 ## Frequently Asked Questions
 
-### What is the main ingredient in olla de carne?
-The main ingredient in olla de carne is beef, typically a tougher cut that becomes tender through slow cooking. It's combined with a variety of vegetables like yucca, carrots, and plantains.
+### What is in olla de carne?
 
-### Can I find vegetarian versions of olla de carne in Costa Rica?
-While traditional olla de carne is meat-based, some restaurants offer vegetarian versions, substituting beef with hearty vegetables and beans to maintain the soup's depth.
+Olla de carne has beef short ribs and stew meat plus 6 vegetables and starches: potatoes, cassava, sweet potatoes, green plantains, carrots and corn on the cob ([whats4eats.com](https://www.whats4eats.com/?p=2174))
 
-### Is olla de carne spicy?
-Olla de carne is not inherently spicy, but it can be customized with hot sauce or chili peppers. Locals often add a bit of spice to suit personal preferences.
+### How much does olla de carne cost in Costa Rica?
 
-### How long does it take to prepare olla de carne?
-Preparing olla de carne can take several hours, as the soup benefits from slow cooking to develop its flavors. It's often started in the morning to be ready for a midday meal.
+We could not verify an olla-only price, but a meal at an inexpensive restaurant in San José averages $12.19, with a range of $9.02 to $20.30, based on Numbeo's listing last updated November 25, 2026 ([numbeo.com](https://www.numbeo.com/cost-of-living/in/San-Jose-Costa-Rica?displayCurrency=USD))
+
+### Is Costa Rica safe for older visitors?
+
+The U.S. State Department rates Costa Rica Level 2, Exercise Increased Caution, due to crime, in an advisory dated April 1, 2026, and says petty crime is common throughout the country ([cadataapi.state.gov](https://cadataapi.state.gov/api/TravelAdvisories))
+
+### How much pension income does Costa Rica's pensionado residency need?
+
+Costa Rica's immigration regulation requires a lifetime pension of at least $1,000 per month, or the equivalent in colones, shown by a document from the paying authority ([migracion.go.cr](https://migracion.go.cr/wp-content/uploads/2025/02/REGLAMENTO-EXTRANJERIA-CONTIENE-REFORMA-INCLUIDA-POR-DECRETO-42389.pdf))
+
+### Does Medicare cover me in Costa Rica?
+
+The Medicare.gov costs page does not describe Original Medicare coverage abroad, and your 2026 Part B deductible at home is $283, so ask your Medigap insurer about the 1 benefit that covers travel outside the U.S. ([medicare.gov](https://www.medicare.gov/basics/costs/medicare-costs))
+
+## Check Today's Information Before You Decide
+
+- Ask each soda whether olla de carne is on today, what it costs, and whether tax and service are included.
+- Check the current U.S. State Department advisory for Costa Rica before you travel.
+- Look at the Numbeo San José page again, since its averages change as people add entries.
+- Confirm the pensionado income figure with Migración, since the regulation we read may have been updated.
+- Ask your Medigap insurer for its out-of-country coverage terms in writing.
+
+## Sources & Verification
+
+- [Numbeo, cost of living in San José, Costa Rica (USD)](https://www.numbeo.com/cost-of-living/in/San-Jose-Costa-Rica?displayCurrency=USD)
+- [U.S. State Department travel advisory feed](https://cadataapi.state.gov/api/TravelAdvisories)
+- [Medicare.gov, Medicare costs](https://www.medicare.gov/basics/costs/medicare-costs)
+- [Costa Rica Migración, Reglamento de Extranjería (PDF)](https://migracion.go.cr/wp-content/uploads/2025/02/REGLAMENTO-EXTRANJERIA-CONTIENE-REFORMA-INCLUIDA-POR-DECRETO-42389.pdf)
+- [What's4Eats, Olla de Carne](https://www.whats4eats.com/?p=2174)
+- [Pura Vida Moms, Costa Rican olla de carne](https://www.puravidamoms.com/costa-rican-vegetable-beef-soup-recipe/)
+- [Wikipedia, Costa Rican cuisine](https://en.wikipedia.org/wiki/Costa_Rican_cuisine)
+
+Information checked: December 1, 2026
 
 ## Related Golden Horizons Guides
 
-- [Best Countries to Retire Abroad on a Budget](/best-countries-to-retire-abroad-on-a-budget)
 - [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
 - [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
 - [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
-Golden Horizons is the retirement abroad magazine for Americans who aren't done yet.
+Golden Horizons helps Americans approaching retirement or already retired explore what their Social Security, pension income, and savings might make possible abroad. We focus on the decision that matters: what your money may make possible, whether you can legally stay, whether healthcare and ordinary daily life work for you, and what you should test before committing. Travel first. Test the reality. Then decide.
 
-## Final Bite
+## Final Verdict
 
-Olla de carne offers more than just nourishment; it provides a window into the heart of Costa Rican culture. For those considering retirement or extended stays, sampling this dish is a delicious way to experience the warmth and hospitality of the local community. Before deciding to make Costa Rica your home, enjoy a Sunday afternoon spent around a table laden with this comforting soup, and see if it feels like a place where you could truly belong.
+Olla de carne is a good, filling way to test everyday food in Costa Rica, but the price is the open question. Try a bowl at 2 sodas, record what you pay, and compare it with the Numbeo city benchmark before you build a food budget.
+
+**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY COSTS**
