@@ -12,188 +12,197 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
 
-> **THE SHORT ANSWER:** A single retiree can live in Chiang Mai on $1,400 a month, with core costs of about $686 outside the center and about $714 left before health insurance and burning-season travel. The retirement extension needs 800,000 baht (about $23,534) in a Thai bank, 65,000 baht a month (about $1,912) in income, or a mix. At $1,400 a month you'd deposit about $6,734. Air quality from February through April is the main drawback.
+> **THE SHORT ANSWER:** Yes for daily costs, but the visa and the smoke are the catch. A one-bedroom outside the center averages about $319 a month, and Numbeo's single-person estimate for everything except rent is about $576, so core costs come to about $895. That leaves about $505 before health insurance. The embassy's O-A retirement visa asks for about $1,910 a month in income by one test and $2,500 by another, so your income alone falls short. February to April air quality is the other drawback.
 
 ## Retirement Snapshot
 
-**Primary decision:** Whether $1,400 a month leaves enough after health insurance, burning-season travel, and the visa deposit.
-**Best fit:** Retirees aged 50 or older who want a low-cost city, are in good respiratory health, and are comfortable with a scooter, taxis, or songthaews.
-**Biggest warning:** Smoke from seasonal burning pushes air quality into unhealthy levels from February through April, and the State Department warns of hazardous readings in some years.
-**Planning-budget lens:** Core costs average about $686 a month. A published expat budget for a local-style lifestyle runs 18,500 to 41,000 baht, about $544 to $1,206.
-**Residency:** The Non-Immigrant O extension needs age 50 or older and either 800,000 baht in a Thai bank, 65,000 baht a month in income, or a combination. It does not require insurance, but it allows no work.
-**Healthcare:** Chiangmai Ram and Bangkok Hospital Chiang Mai are the two private hospitals listed as JCI-accredited, and Medicare doesn't cover care in Thailand.
-**Housing / daily life:** Santitham one-bedrooms run about 8,000 baht ($235), and a Nimman one-bedroom about 12,000 baht ($353).
-**Climate:** Burning season runs about January through April and peaks in March, so many long-term residents leave for a month or more.
+**Primary decision:**
+Whether a northern Thai city fits a single retiree's budget once rent, insurance, smoky-season travel and the visa are priced.
 
-## Living on $1,400/month in Chiang Mai: what it actually looks like
+**Best fit:**
+A renter in good respiratory health who can leave for a month or more in March and confirms the visa income test before booking a flight.
 
-Chiang Mai sits in a valley ringed by mountains, and the Old City, a square moat around temples and guesthouses, anchors the layout. Most retirees settle in one of four areas:
+**Biggest warning:**
+IQAir reported an AQI above 220 in Chiang Mai on March 26, 2026, a level it rates very unhealthy. Plan to be elsewhere in the worst weeks.
 
-- **Santitham:** The budget pick, with local markets and cafes and a one-bedroom around 8,000 baht ($235). Expect a ten-minute scooter or taxi ride to Nimman.
-- **Nimman:** The walkable expat hub of cafes, coworking spaces, and shops. A decent one-bedroom is about 12,000 baht ($353), and a nicer studio or one-bedroom runs 8,000 to 15,000 baht ($235 to $441).
-- **Chang Phueak:** Just north of the Old City, a middle ground for price and convenience.
-- **Old City:** Walking distance to temples and the Sunday market, but touristy in high season.
+**Safety:**
+The U.S. State Department rates Thailand Level 1, Exercise Normal Precautions, in an advisory dated July 6, 2026. It advises increased caution near the Thai-Cambodian border and in Yala, Pattani and Narathiwat provinces. The summary names no restriction for Chiang Mai province.
 
-A typical Thursday: a cappuccino for about $2.23, a casual local lunch for about $1.90, a songthaew or local ride each way at about $1.14, and groceries that average about $3.70 a day. That comes to about $12 for the day before rent and utilities, and a heavier Western-style day costs several times more. The prices are LivingCost averages, not a specific stall.
+**Residency:**
+The O-A long-stay visa is for applicants aged 50 or older. The embassy fee is $200.
 
-The expat community is large, and a Chiang Mai guide describes weekly meetups, volunteer groups, and clubs. A second guide estimates more than 40,000 foreign residents, though I didn't find an official count.
+**Healthcare:**
+Chiang Mai Ram Hospital and Bangkok Hospital Chiang Mai are described as the only two private hospitals in the city accredited by Joint Commission International. Medicare generally doesn't cover care outside the United States.
 
-## Costs and Budgeting for a Retiree in Chiang Mai
+**Housing:**
+Rent first. Buying is a separate decision for a later trip.
 
-### The $1,400 Monthly Test
+## What Your Budget Has to Cover in Chiang Mai
 
-Prices are LivingCost averages updated December 2, 2026, converted at the Bank of Thailand's reference rate of 33.994 baht per dollar (December 4, 2026, the latest published).
+Start with rent. Numbeo, updated December 8, 2026 from 650 entries by 38 contributors in the past 12 months, puts a one-bedroom outside the center at about $319 a month and in the center at about $487. Those are contributor-reported prices, so treat them as a planning anchor.
 
-**Headline budget:** $1,400 a month (about 47,592 baht)
-**1-bedroom long-term rent:** $291 outside the center, $434 in the center
-**Groceries / basic food:** $111 (the same fixed monthly basket used in our comparisons, a floor)
-**Utilities + internet:** $110 ($83 utilities and $26 internet)
-**Local transportation:** $118 ($38 monthly pass plus ten 5-km taxi or Grab rides at about $80)
-**Dining / everyday extras:** $56 (assumption: 20 casual meals and 8 cappuccinos)
-**Estimated core monthly spend:** $686
-**Remaining buffer versus the headline budget:** $714
-**Income requirement:** 47,592 baht a month is below the 65,000 baht income test, so the extension needs a deposit of about $6,734 on top
-**Evidence confidence:** MODERATE
-**GH Budget Read:** COULD WORK
+Numbeo's single-person estimate, excluding rent, is about $576 a month. Within that, utilities for a 915 square foot apartment run about $62 and broadband about $17. A monthly public transport pass is about $53.
 
-Evidence confidence is moderate because LivingCost is crowdsourced. An established guide says Thai residents peg a single person's realistic cost at about 35,000 baht, or $1,030, which is above the average here.
+Numbeo shows these prices in baht and gives dollar totals only for the monthly estimates, so we converted the rest at about 34 to the dollar, the rate its own totals imply. Prices move with the exchange rate.
 
-Health insurance and burning-season travel come on top of that:
+## The $1,400 Monthly Test
 
-- **A basic inpatient plan:** About $128 to $256 a month, a range from $1,532 to $3,071 a year according to Pacific Prime.
-- **A fuller retiree plan:** About 6,000 to 15,000 baht a month, $177 to $441 or more, according to a Chiang Mai guide.
-- **Burning season:** One guide estimates $1,000 to $3,000 for a 6- to 10-week stay elsewhere, which is about $83 to $250 a month spread over a year.
-- **Part B:** Keeping Medicare Part B costs $203 a month and doesn't pay for care in Thailand, but dropping it carries a late-enrollment penalty if you return.
+**Headline budget:** $1,400 per month
 
-With a $192 inpatient plan and $125 a month set aside for burning season, about $397 is left. A fuller plan or Part B narrows it to about $200 or less.
+**One-bedroom rent (outside the center):** about $319 (center: about $487)
 
-**The electricity caveat:** Heavy air conditioning can push a bill from about 500 baht ($15) to 3,000 baht or more ($88) in hot months, according to a Chiang Mai guide.
+**Everything except rent (Numbeo single-person estimate):** about $576
 
-## How Your Money Compares to the US
+**Utilities and internet:** about $79 of that
 
-**How your money compares to the US:** An outside-center one-bedroom in Chiang Mai averages $291, against a U.S. one-bedroom median of $1,208 (Apartment List, November 2026) to $1,526 (Zumper, November 2026), a gap of about $917 to $1,235. The indexes measure differently, so treat this as direction, not a precise gap.
+**Estimated core monthly spend:** $895 for one person renting outside the center
+
+**Remaining buffer vs the $1,400 budget:** about $505 a month, or about $337 if you rent in the center
+
+**Income requirement:** the embassy lists about $1,910 a month or $2,500 a month for the O-A visa, so your income needs a deposit on top
+
+**How your money compares to the US:** Apartment List puts the national median U.S. one-bedroom rent at $1,208 for November 2026. An outside-center one-bedroom in Chiang Mai averages about $319, roughly a quarter of that. The two sources measure differently, so treat it as direction, not a precise gap.
+
+Health insurance, care, flights home, taxes, deposits and visa costs are not in the $895. If you keep Medicare, the 2026 Part B premium is $202.90 a month and the Part B deductible is $283. The Part A inpatient deductible is $1,736. You pay the premium wherever you live, and Medicare generally doesn't cover care abroad, so you pay for private insurance as well.
+
+Add Part B and your buffer drops to about $302 a month. That has to cover private insurance, a month away from the smoke and flights home.
+
+**A Typical Day in Chiang Mai**
+
+A cappuccino runs about $1.76 and a meal at an inexpensive restaurant about $2.20. A taxi starts at about $1.18. A day of coffee, lunch and one short ride comes to roughly $5 before rent and utilities, and imported or Western-style food costs more.
+
+## Rent and Smoke Decide Whether It Works
+
+Food and local transport are cheap here. Rent and the smoky season decide whether the cushion holds.
+
+Outside the center you keep about $505 a month. In the center at about $487, you keep about $337. Compare homes on the all-in monthly total, not the advertised rent. Ask who pays for electricity and water, and request recent bills.
+
+Smoke is the other cost. IQAir reported an AQI above 220 on March 26, 2026, and an earlier poor spell around March 4, linked to crop burning. If you leave for several weeks, price that trip into your monthly budget.
 
 ## Residency and Practical Steps
 
-The Non-Immigrant O extension is the usual route for Americans. You need to be 50 or older and show one of the following:
+Low prices do not give you permission to stay. The Royal Thai Embassy in Washington says O-A applicants must be 50 or older, and its page was updated November 24, 2026. For income, it lists these options:
 
-- 800,000 baht (about $23,534) held in your own Thai bank account for two months before the first filing and three before renewals.
-- 65,000 baht a month (about $1,912) in provable income, using an embassy letter or 12 months of bank transfers.
-- A combination that totals 800,000 baht. At $1,400 a month (571,099 baht a year), that means a deposit of about 228,901 baht, or $6,734.
+- A monthly income worth about $1,910 or more, in the Thai-currency test.
+- A bank deposit worth about $23,500 or more over the last three months.
+- A deposit plus income that totals about $23,500 in one year.
+- In dollars, proof of $2,500 a month in pension income, or a bank balance of $30,000.
 
-After approval you hold the full amount for three months, then the balance may fall to 400,000 baht, about $11,767. The O-A route adds mandatory health insurance, but the Non-O doesn't. The yearly extension costs 1,900 baht, about $56, and you report your address every 90 days. Work of any kind, including remote work, is not allowed.
+At your income you make about $16,800 a year. The combined option would then need a deposit of roughly $6,700. The page lists different bars in baht and dollars, so ask the embassy which one applies to you.
 
-**Taxes.** Thailand taxes foreign income that a tax resident, someone staying 180 days or more, remits into the country, effective January 1, 2024. Most guides say Article 20(2) of the U.S.–Thailand treaty makes U.S. Social Security taxable only in the United States, but one guide says there is no relief, and pensions can differ. Ask a cross-border tax professional.
+The visa also needs health insurance for the whole stay, with a sum insured of $100,000 per policy year. The fee is $200. We did not verify the rules for extending a stay inside Thailand from an official source, so ask the embassy or an immigration office.
 
-![Chiang Mai temple and mountain scenery](https://images.unsplash.com/photo-1552598715-7eeb9232a2ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxMXx8Q2hpYW5nJTIwTWFpfGVufDB8MHx8fDE3ODI0NjMyMTB8MA&ixlib=rb-4.1.0&q=80&w=1080)
+**Taxes.** Thailand's treatment of foreign income and U.S. Social Security can depend on how long you stay. Ask a cross-border tax professional before you move.
 
 ## Practical Comparison
 
-### Neighborhood rent vs. walkability
-**What the evidence says:**
-Santitham runs about 8,000 baht ($235) and Nimman about 12,000 baht ($353), but only Nimman is easy to walk. Basic studios start near 4,000 baht ($118).
-**What to check next:**
-Collect three dated rental quotes in Santitham, Nimman, and Chang Phueak, and ask what the rent includes.
+### Rent: the number that changes everything
 
-### Local vs. Western food
 **What the evidence says:**
-A casual local meal averages about 64 baht ($1.90), and imported groceries can cost many times more.
-**What to check next:**
-Track your own meals for two weeks and scale to a month.
+Numbeo lists about $487 in the center and less outside it, from 650 entries over 12 months.
 
-### Healthcare costs
-**What the evidence says:**
-A private-hospital consultation runs 700 to 3,000 baht ($21 to $88), against 200 to 500 baht ($6 to $15) in public hospitals. A clinic GP visit was 800 baht ($24), and a dental cleaning 400 to 1,600 baht ($12 to $47).
 **What to check next:**
-Request two written insurance quotes for your age and health history.
+Ask two local agents for written all-in quotes on 12-month leases, including deposit, utilities and furnishing.
+
+### Visa income test
+
+**What the evidence says:**
+The embassy lists about $1,910 a month in one test and $2,500 in another, and your income sits below both.
+
+**What to check next:**
+Email the Royal Thai Embassy in Washington and ask which income proof it accepts and how a deposit can fill the gap.
+
+### Healthcare access and cost
+
+**What the evidence says:**
+A walk-in visit with consultation, service fee and X-ray at Chiang Mai Ram totaled about $54 in a September 2026 check by a Thailand guide. That is one visit, not a price list.
+
+**What to check next:**
+Ask each hospital's international-patient desk for written prices and whether your insurer pays the hospital directly.
 
 ### Burning season
-**What the evidence says:**
-IQAir reported AQI above 220 on March 26, 2026, with Chiang Mai the most polluted major city, and above 150 on March 4 and April 16.
-**What to check next:**
-Check IQAir's Chiang Mai page and plan a February to April stay elsewhere.
 
-### Scooter, Grab, or songthaew
 **What the evidence says:**
-Grab fares run 50 to 150 baht ($1.50 to $4.40) on a scooter, and a songthaew about 30 baht ($0.88). The State Department notes that U.S. citizens die in two- and three-wheeled accidents in Thailand each year.
+IQAir reported AQI above 220 on March 26, 2026, and ranked Chiang Mai the most polluted major city that night.
+
 **What to check next:**
-If you ride a scooter, hold a valid license, wear a helmet, and price travel insurance that covers it.
+Check IQAir's Chiang Mai page and price a February to April stay elsewhere.
 
 ## The Trade-Off
 
 **What you may gain:**
-- Rent under a third of a typical U.S. one-bedroom.
-- A large expat community and low-cost local food.
-- Two JCI-accredited private hospitals in the city.
+
+- Core living costs of about $895 a month, with about $505 left from this budget.
+- Meals out from about $2, so eating out is routine, not a splurge.
+- Two private hospitals described as JCI-accredited in the city.
 
 **What you may give up:**
-- Two to three months a year to burning-season smoke for many residents.
-- Medicare coverage, since care abroad is paid in full.
-- Easy transport, with traffic risks for scooter riders.
-- Tax certainty on remitted income.
+
+- Certainty on the visa, since your $1,400 income sits below both embassy income bars.
+- Clean air for several weeks a year during burning season.
+- Medicare coverage. Medicare generally doesn't pay abroad, so you pay for private insurance as well.
+
+![Chiang Mai temple and mountain scenery](https://images.unsplash.com/photo-1552598715-7eeb9232a2ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxMXx8Q2hpYW5nJTIwTWFpfGVufDB8MHx8fDE3ODI0NjMyMTB8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Collect three dated one-bedroom rental quotes in Santitham, Nimman, and Chang Phueak, and compare them with $291.
-2. Track every baht you spend for four weeks, split between local and Western food.
-3. Request two written health-insurance quotes for your age and history, and ask about pre-existing conditions.
-4. Visit Chiangmai Ram and Bangkok Hospital Chiang Mai and ask for international-patient prices.
-5. Check IQAir daily during your stay and price a February to April stay elsewhere.
-6. Ask a cross-border tax professional how Thailand's remittance rule applies to your Social Security.
+1. Email the Royal Thai Embassy in Washington and ask whether your pension plus a deposit satisfies the O-A income test.
+2. Ask two local agents for written 12-month quotes on a one-bedroom, and compare them with Numbeo's outside-center figure.
+3. Ask each landlord for 12 months of electricity bills and the exact water, internet and deposit terms.
+4. Track every purchase for four weeks and compare your total with Numbeo's $576 estimate.
+5. Ask Chiang Mai Ram and Bangkok Hospital Chiang Mai for international-patient prices and whether your insurer allows direct billing.
+6. Check IQAir daily during your stay and price a February to April stay elsewhere.
 
 ![Chiang Mai neighborhood street life](https://images.unsplash.com/photo-1552598715-7eeb9232a2ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxMXx8Q2hpYW5nJTIwTWFpfGVufDB8MHx8fDE3ODI0NjMyMTB8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### Does $1,400 a month work in Chiang Mai?
+### Can one person live in Chiang Mai on $1,400 a month?
 
-Yes. Core costs average about $686 outside the center, leaving about $714 before health insurance and burning-season travel. [LivingCost Chiang Mai](https://www.livingcost.net/thailand/chiang-mai)
+Yes, a core budget of about $895 fits, leaving about $505 a month. That uses about $319 in rent and Numbeo's $576 estimate for everything else, from 650 entries. Insurance and medical care are not included. ([numbeo.com](https://www.numbeo.com/cost-of-living/in/Chiang-Mai))
 
-### What does the retirement extension require?
+### Does $1,400 a month qualify me for a Thai retirement visa?
 
-Age 50 or older, plus 800,000 baht in a Thai bank, 65,000 baht a month in income, or a combination. At $1,400 a month, the combination needs a deposit of about $6,734. [Siam Legal](https://www.siam-legal.com/thailand-visa/Thailand-Retirement-Visa.php)
+Not on income alone. The O-A page lists about $1,910 a month in one test and $2,500 in another, and applicants must be 50 or older. A deposit can fill part of the gap, so confirm the rule. ([washingtondc.thaiembassy.org](https://washingtondc.thaiembassy.org/en/page/non-oa))
 
-### How good is healthcare for retirees?
+### Is Chiang Mai safe for Americans?
 
-Chiangmai Ram and Bangkok Hospital Chiang Mai are the two private hospitals listed as JCI-accredited. A private consultation costs 700 to 3,000 baht, and Medicare doesn't cover care abroad. [Pacific Prime](https://www.pacificprime.com/blog/expat-senior-health-insurance-thailand.html)
+Thailand is Level 1, Exercise Normal Precautions, in a State Department advisory dated July 6, 2026. It advises increased caution near the Cambodian border and in three southern provinces. ([travel.state.gov](https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tha.html))
 
-### How bad is burning season?
+### Does Medicare cover me in Thailand?
 
-IQAir reported AQI above 220 on March 26, 2026, when Chiang Mai ranked most polluted major city. The State Department says unhealthy to hazardous air can occur from February through late April. [IQAir](https://www.iqair.com/newsroom/chiang-mai-among-top-10-most-polluted-cities-in-the-world-3-27-2026)
+Generally no. Medicare says it usually doesn't cover care outside the U.S., so you pay costs yourself. Part B still costs $202.90 a month in 2026. ([medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.))
 
-### Is Chiang Mai safe for retirees?
+### How bad is burning season in Chiang Mai?
 
-The State Department rates Thailand Level 1, says violent crime against foreigners is rare, and warns about traffic deaths and scams. [U.S. State Department](https://travel.state.gov/en/international-travel/travel-advisories/thailand.html)
+IQAir reported an AQI above 220 on March 26, 2026, when Chiang Mai ranked as the most polluted major city that night. Many residents leave for part of February to April. ([iqair.com](https://www.iqair.com/newsroom/chiang-mai-among-top-10-most-polluted-cities-in-the-world-3-27-2026))
 
 ## Check Today's Information Before You Decide
 
-- [Royal Thai Embassy, Washington, D.C.: visa information](https://thaiembdc.org/visa-information/)
+- [U.S. State Department, Thailand travel advisory](https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tha.html)
+- [Royal Thai Embassy, Washington: O-A requirements](https://washingtondc.thaiembassy.org/en/page/non-oa)
+- [Numbeo, Chiang Mai cost of living](https://www.numbeo.com/cost-of-living/in/Chiang-Mai)
 - [IQAir: Chiang Mai air quality](https://www.iqair.com/thailand/chiang-mai)
-- [U.S. State Department: Thailand advisory](https://travel.state.gov/en/international-travel/travel-advisories/thailand.html)
-- [Bank of Thailand: daily exchange rates](https://www.bot.or.th/en/statistics/exchange-rate.html)
 
 ## Sources & Verification
 
-- [LivingCost Chiang Mai](https://www.livingcost.net/thailand/chiang-mai) — rent, utilities, internet, transit, and grocery prices, updated December 2, 2026.
-- [Bank of Thailand](https://www.bot.or.th/en/statistics/exchange-rate.html) — 33.994 baht per dollar on December 4, 2026.
-- [CNX Local: Chiang Mai cost of living](https://cnxlocal.com/chiang-mai-cost-of-living/) — budget tiers, rents, transport, and health costs (secondary).
-- [Siam Legal: retirement visa](https://www.siam-legal.com/thailand-visa/Thailand-Retirement-Visa.php) — extension requirements and fees (law firm).
-- [Pacific Prime: senior health insurance](https://www.pacificprime.com/blog/expat-senior-health-insurance-thailand.html) — insurance costs and consultation prices (broker).
-- [ThailandCare: Chiang Mai hospitals](https://thailandcare.com/hospitals/chiang-mai) — JCI-accredited hospitals (secondary).
-- [IQAir: March 27, 2026](https://www.iqair.com/newsroom/chiang-mai-among-top-10-most-polluted-cities-in-the-world-3-27-2026) — air-quality ranking and readings.
-- [U.S. State Department: Thailand](https://travel.state.gov/en/international-travel/travel-advisories/thailand.html) — advisory level, air quality, traffic, and Medicare limits.
-- [Navoy: Thailand foreign income tax](https://navoy.io/blog/thailand-foreign-income-tax-2026) — remittance rule and treaty reading (secondary).
-- [Retire Destinations: Chiang Mai guide](https://www.retiredestinations.com/blog/retire-in-chiang-mai-thailand-2026) — community size and seasonal-relocation estimate (secondary).
-- [Apartment List](https://www.apartmentlist.com/research/national-rent-data) and [Zumper](https://www.zumper.com/rent-research/national-rent-report) — U.S. one-bedroom medians, November 2026.
+- [U.S. State Department, Thailand](https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tha.html) — Level 1, July 6, 2026, via the official advisory feed
+- [Numbeo, Chiang Mai](https://www.numbeo.com/cost-of-living/in/Chiang-Mai) — rent, food, utilities and transport, 650 entries from 38 contributors, updated December 8, 2026
+- [Royal Thai Embassy, Washington, O-A](https://washingtondc.thaiembassy.org/en/page/non-oa) — age, fee, income, deposit and insurance requirements, page updated November 24, 2026
+- [Medicare.gov, travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — Medicare generally doesn't cover care abroad
+- [CMS, 2026 Medicare premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles) — Part A and Part B amounts
+- [IQAir, March 27, 2026](https://www.iqair.com/newsroom/chiang-mai-among-top-10-most-polluted-cities-in-the-world-3-27-2026) — air-quality reading and ranking
+- [Apartment List](https://www.apartmentlist.com/research/national-rent-data) — U.S. median one-bedroom rent, November 2026
+- [Thailand Starter Kit, Chiang Mai hospitals](https://www.thailandstarterkit.com/health/hospitals-in-chiang-mai/) — JCI-accredited hospitals and a sample visit price (secondary)
 
-Information checked: December 10, 2026
+Information checked: December 11, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
@@ -203,4 +212,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY HEALTHCARE**
 
-$1,400 a month covers Chiang Mai's core costs with room to spare, and the retirement extension needs a deposit near $6,734 at that income, not the full amount. Health insurance, burning-season travel, and scooter safety are what decide whether it works for you. Get a written insurance quote and plan to be elsewhere from February to April before committing.
+Chiang Mai fits this budget on daily costs, with about $895 of core spending and about $505 left before insurance and Part B. The open questions are the visa income bar and the smoky season. Before you commit, email the embassy about income proof, get two written lease quotes, and ask the hospitals about direct billing.
