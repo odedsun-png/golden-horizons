@@ -4,7 +4,7 @@ category: Comparison
 slug: new-jersey-vs-costa-rica-retiree-costs
 date: 2026-11-29
 image: "https://images.unsplash.com/photo-1674170110772-2fc6b278658e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxDb3N0YSUyMFJpY2ElMjBjb2FzdHxlbnwwfDB8fHwxNzk1OTkzMzU1fDA&ixlib=rb-4.1.0&q=80&w=1080"
-description: "San José rent runs about $900–$1,000, versus $1,250–$2,750 in Newark and Jersey City. Property tax is 0.25% there and roughly 1.8%–2.2% in New Jersey."
+description: "A San José one-bedroom runs about $998 a month versus $1,699 in Newark. Costa Rica's property tax is 0.25%; New Jersey's average bill is $10,340."
 featured: false
 ---
 
@@ -12,111 +12,107 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY COSTS
 
-Rent is the number everyone quotes when they compare New Jersey with Costa Rica. Property tax is the one that can change the math, and groceries are the one people tend to get wrong.
+Rent is the number everyone quotes when they compare New Jersey with Costa Rica. Property tax is the one that can change the math, and healthcare is the one that can eat the savings.
 
-> **THE SHORT ANSWER:** For a single retiree, San José can be meaningfully cheaper than New Jersey on all three. A one-bedroom in central San José averages roughly $900–$1,000 a month, versus about $1,250–$1,750 in Newark and $2,250–$2,750 in Jersey City. Groceries for one person run about $230–$365 a month. Costa Rica's property tax is a flat 0.25% of registered value, while New Jersey's effective rate is roughly 1.8%–2.2%, with an average bill above $10,000. The catch is that the lower cost has to be earned through legal residency, healthcare enrollment, and a real-world budget, and that's where the savings can shrink.
+> **THE SHORT ANSWER:** A one-bedroom in central San José averages about $998 a month, versus $1,699 in Newark and $2,685 in Jersey City. Groceries for one person run about $265–$365 a month. Costa Rica charges 0.25% of a home's registered value in property tax, while New Jersey's average bill was $10,340 in 2025. The catch is that the savings only count if you qualify for residency, pay into the public health system (CAJA), and price private insurance at your age. Medicare generally won't pay for your care there.
 
 ## Retirement Snapshot
 
-**Primary decision:** Whether San José's lower rent, groceries, and property tax outweigh the cost and complexity of residency and healthcare abroad.
+**Primary decision:** Whether San José's lower rent, groceries, and property tax outweigh the cost and effort of residency and healthcare abroad.
 
-**Best fit:** A single retiree or couple with steady foreign income, comfortable renting first, who can test San José neighborhoods before committing.
+**Best fit:** A single retiree or couple with steady pension income, comfortable renting first, who can test San José neighborhoods before committing.
 
-**Biggest warning:** Comparing rent, groceries, and tax alone leaves out healthcare, which is likely San José's biggest budget unknown for retirees over 60.
+**Biggest warning:** Healthcare is the budget item most likely to shrink your savings, and premiums rise with age.
 
-**Planning-budget lens:** Published single-person budgets for San José run from about $2,040 a month (Wise) to $2,250–$3,250 (Expat.com) and $2,780 (Expat KnowHow), depending on lifestyle and health coverage.
+**Planning-budget lens:** Wise puts a single person's San José budget at about $2,040 a month, including $998 of rent.
 
-**Residency:** The Pensionado route requires a lifetime pension of at least $1,000 a month. The Rentista route requires $2,500 a month.
+**Residency:** The Pensionado route requires a lifetime pension of at least $1,000 a month. The Rentista route requires $2,500 a month for two years, or a $60,000 deposit.
 
-**Healthcare:** Legal residents join the public CAJA system. Many also keep private insurance. Medicare generally doesn't pay for care abroad.
+**Healthcare:** Residents join the public CAJA system, and many also keep private insurance. Original Medicare generally doesn't pay for care abroad.
 
-**Housing / daily life:** Prices vary by neighborhood. Escazú and Santa Ana are the higher-priced, expat-heavy areas, while Barrio Escalante and Curridabat run lower.
+**Safety:** The State Department rates Costa Rica Level 2, "Exercise Increased Caution," because of crime (advisory dated April 1, 2026).
 
 ## Rent: Where the Savings Start
 
-Rent is where the gap shows up first.
+In central San José, a one-bedroom averages about $998 a month on Wise, with a range of roughly $659–$1,209. Expat.com cites about $908 from Numbeo (April 2026). Outside the center, one-bedrooms run about $632–$700. ([Wise](https://wise.com/us/cost-of-living/costa-rica/san-jose), [Expat.com](https://www.expat.com/en/guide/central-america/costa-rica/san-jose/))
 
-In San José, one-bedroom averages in the city center run about $908 (Expat.com), $946 (Expat KnowHow), and $998 (Wise), with a range of roughly $660–$1,210. Outside the center, averages run about $630–$765. Premium Escazú and Santa Ana apartments can run $1,200–$2,500. ([Wise](https://wise.com/us/cost-of-living/costa-rica/san-jose), [Expat.com](https://www.expat.com/en/guide/central-america/costa-rica/san-jose/), [Expat KnowHow](https://www.expatknowhow.com/cities/san-jose-costa-rica))
+In New Jersey, Zumper's November 29, 2026 figures put the average Newark one-bedroom at $1,699 and Jersey City at $2,685. ([Zumper Newark](https://www.zumper.com/rent-research/newark-nj), [Zumper Jersey City](https://www.zumper.com/rent-research/jersey-city-nj))
 
-In New Jersey, Newark one-bedrooms average about $1,665 (Apartments.com) and $1,670 (Zumper), with a median of $1,254 on Apartment List and one site at $2,205. Jersey City runs about $2,250 (Trulia) to $2,750 (Zumper). ([Apartments.com](https://www.apartments.com/rent-market-trends/newark-nj/), [Zumper](https://www.zumper.com/rent-research/national-rent-report), [Apartment List](https://www.apartmentlist.com/rent-report/nj/newark), [Trulia](https://www.trulia.com/average-rent-market-trends/jersey-city-nj/))
-
-That makes San José roughly $250–$760 a month cheaper than Newark and $1,250–$1,850 cheaper than Jersey City. These pairings are approximate, because the sources use different methods. Treat them as a starting point, then collect live listings. Lease terms, furnishings, and utilities change the real number.
+That makes San José about $700 a month cheaper than Newark and about $1,700 cheaper than Jersey City. The sources use different methods and dates, so treat the gap as a starting point and collect live listings.
 
 ## Groceries: Smaller Than the Rent Gap
 
-Groceries in San José are easy to overestimate. Expat.com puts a single adult's monthly basket at $265–$365, Wise at $352 per person, and Expat KnowHow at $229. Family-of-four figures are about $715–$1,020, so make sure a guide is quoting one person. ([Expat.com](https://www.expat.com/en/guide/central-america/costa-rica/san-jose/), [Wise](https://wise.com/us/cost-of-living/costa-rica/san-jose))
+Expat.com puts a single adult's monthly basket in San José at $265–$365, and Wise says $352 per person. Shopping at farmers' markets instead of premium supermarkets cuts the bill, while a list heavy on imported U.S. brands raises it. ([Expat.com](https://www.expat.com/en/guide/central-america/costa-rica/san-jose/), [Wise](https://wise.com/us/cost-of-living/costa-rica/san-jose))
 
-Expat.com also warns that imported goods carry heavy duties and 13% VAT. Shopping at farmers' markets (ferias) instead of premium supermarkets cuts the bill, while a shopping list heavy on U.S. brands will cost more.
-
-I couldn't find a comparable New Jersey grocery figure, so build your own basket in both places rather than trusting a headline number.
+I didn't find a comparable New Jersey grocery figure from a source I could verify today, so build your own basket in both places rather than trusting a headline number.
 
 ## Property Tax: The Biggest Gap
 
 For homeowners, this is the number that can reshape a retirement budget.
 
-New Jersey's effective property-tax rate is among the highest in the country. Estimates range from 1.77% (Kiplinger) to 1.88% on owner-occupied homes (Tax Foundation) and 2.23% (Rocket Mortgage). The statewide average bill was $10,340 in 2025, and a NorthJersey.com and The Record analysis of nine counties found bills rising about 5.3% in 2026. Relief programs exist, including ANCHOR payments of up to $1,750, though Kiplinger reports a proposed cut to Stay NJ. ([Kiplinger](https://www.kiplinger.com/state-by-state-guide-taxes/new-jersey), [USA Today Network](https://coltswire.usatoday.com/story/news/new-jersey/2026/11/25/nj-property-taxes-11k-2026-stay-nj-relief-cut/92932475007/))
+New Jersey's average residential property tax bill was $10,340 in 2025, according to the state's Division of Taxation data as reported by Fox29. ([Fox29](https://www.fox29.com/news/average-nj-property-tax-bill-tops-10k-thousands-of-homeowners-challenge-billions-in-assessed-value))
 
-Costa Rica charges a flat 0.25% a year on a property's registered municipal value, the same for foreigners and citizens. Higher-value homes can face an additional luxury-home tax. ([Wise: Costa Rica property tax](https://wise.com/us/blog/property-tax-costa-rica), [Bellevue](https://bellevue.cr/property-tax-in-costa-rica/))
+Costa Rica charges a flat 0.25% a year on a home's registered municipal value, the same for foreigners and citizens. Higher-value homes can face an added luxury-home tax of roughly 0.25%–0.55%. ([Wise](https://wise.com/us/blog/property-tax-costa-rica))
 
-On a hypothetical $400,000 home, New Jersey at 1.77%–2.23% would run roughly $7,100–$8,900 a year. Costa Rica at 0.25% would be about $1,000, if the home is registered at full value. That's my arithmetic, and the Costa Rican bill depends on the registered value, which can differ from the price you pay.
+On a hypothetical $400,000 home registered at full value, 0.25% is about $1,000 a year. That's my arithmetic, and the real Costa Rican bill depends on the registered value, which can differ from your purchase price. Ask a local attorney before you buy.
 
 ## Residency and Healthcare Come First
 
 Lower costs don't matter until you can legally stay.
 
-**Residency:** The Pensionado visa requires proof of a lifetime pension of at least $1,000 a month, and the Rentista visa requires $2,500 a month or a $60,000 deposit. Both lead to permanent residency after three years. Confirm whether your Social Security or pension qualifies with Costa Rica's immigration authority. ([Expat.com](https://www.expat.com/en/guide/central-america/costa-rica/san-jose/), [Visa Atlas](https://visaatlas.org/processing-times/costa-rica/pensionado))
+**Residency:** The Pensionado visa requires proof of a lifetime pension of at least $1,000 a month. The Rentista visa requires $2,500 a month for two years, or a $60,000 deposit. These figures come from Expat.com, not the immigration agency, so confirm them with Costa Rica's immigration authority before you apply. ([Expat.com](https://www.expat.com/en/guide/central-america/costa-rica/san-jose/))
 
-**Healthcare:** Residents must join CAJA. Expat.com puts contributions at 7–11% of declared income, while another guide describes a 6.86%–18.62% scale, so get the current figure for your income. Most retirees add private insurance, which Expat.com budgets at $100–$150 a month. Expat KnowHow estimates $350 for a 55-year-old and warns that premiums rise with age. Expect to pay more at 60 to 75.
+**Healthcare:** Residents join CAJA, which Expat.com puts at about 7–11% of declared income. Expat.com budgets private insurance for one person at $100–$150 a month; expect more at 60 to 75.
 
-**Medicare:** In most situations, Medicare won't pay for care outside the U.S. ([Medicare fact sheet](https://www.medicare.gov/publications/11037-medicare-coverage-outside-the-united-states.pdf))
+**Medicare at home:** If you keep Medicare, the 2026 standard Part B premium is $202.90 a month, the Part B deductible is $283 a year, and the Part A hospital deductible is $1,736 per benefit period. Staying home isn't free, but Medicare covers your care there. Abroad, it generally doesn't. ([Medicare](https://www.medicare.gov/basics/costs/medicare-costs))
 
 ## Practical Comparison
 
 ### One-bedroom rent
 
 **What the evidence says:**
-San José center averages run about $908–$998, with a range of roughly $660–$1,210. Newark runs about $1,250–$1,750, and Jersey City about $2,250–$2,750.
+Central San José averages about $998 (Wise) or $908 (Expat.com). Newark averages $1,699 and Jersey City $2,685 (Zumper).
 
 **What to check next:**
-Collect live long-term listings in the neighborhoods you'd actually choose, and keep furnished and unfurnished units separate.
+Collect live long-term listings in the neighborhoods you'd choose, and keep furnished and unfurnished units separate.
 
 ### Groceries
 
 **What the evidence says:**
-A single adult in San José spends about $230–$365 a month, according to three guides. Family figures run about $715–$1,020.
+A single adult in San José spends about $265–$365 a month, according to Expat.com and Wise.
 
 **What to check next:**
-Price the same dated basket in both places, including the imported brands you'd miss.
+Price the same dated basket in both places, including imported brands you'd miss.
 
 ### Property tax
 
 **What the evidence says:**
-New Jersey's effective rate is roughly 1.8%–2.2%, with a 2025 average bill of $10,340. Costa Rica charges 0.25% of registered value, with a possible luxury-home tax.
+New Jersey's 2025 average bill was $10,340. Costa Rica charges 0.25% of registered value, plus a possible luxury-home tax.
 
 **What to check next:**
-Pull the tax history for any New Jersey home you own or might buy, and ask a Costa Rican attorney how a specific home would be registered and taxed.
+Pull the tax bill for any New Jersey home you own, and ask a Costa Rican attorney how a specific home would be registered and taxed.
 
 ### Residency and healthcare
 
 **What the evidence says:**
-The Pensionado route requires $1,000 a month of lifetime pension income, and residents join CAJA at roughly 7–11% of declared income according to one guide. Private insurance adds to that.
+Pensionado needs $1,000 a month of lifetime pension income, and CAJA runs about 7–11% of declared income, plus private insurance.
 
 **What to check next:**
-Confirm your income qualifies, get the current CAJA contribution for your situation, and quote private insurance at your age.
+Confirm your income qualifies, get the current CAJA contribution for your case, and request an insurance quote at your age.
 
 ## The Trade-Off
 
-San José gives you lower rent, cheaper groceries, and a far lighter property-tax bill. In exchange, you take on a visa process, a second healthcare system, and the work of building a life in a new country. New Jersey's familiar systems, including Medicare, don't travel with you.
+San José gives you lower rent, cheaper groceries, and a far lighter property-tax bill. In exchange, you take on a visa process, a second healthcare system, and the work of building a new life. Medicare doesn't travel with you.
 
 **What you may gain:**
-- Rent of roughly $250–$1,850 a month less than Newark or Jersey City.
+- Rent about $700–$1,700 a month lower than Newark or Jersey City.
 - Groceries under $400 a month for one person.
-- A property-tax bill of about one-eighth of New Jersey's on a comparable home.
+- A property-tax bill that can be a small fraction of New Jersey's.
 
 **What you may give up:**
 - Medicare's role in your everyday care.
-- Easy access to family, doctors, and routines you already know.
-- Some of the savings to private health insurance, which rises with age.
+- Easy access to family, doctors, and routines you know.
+- Some savings to private health insurance, which rises with age.
 
 ![Costa Rica street life](https://images.unsplash.com/photo-1759934512883-e4403b0c02bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHxlfHNlYXJjaHwxfHxDb3N0YSUyMFJpY2ElMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTU5OTMzNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
@@ -124,14 +120,14 @@ San José gives you lower rent, cheaper groceries, and a far lighter property-ta
 
 Turn the ranges into your own numbers. Step 1 takes about an hour.
 
-1. Gather current one-bedroom listings in a named New Jersey neighborhood, noting whether utilities and furnishings are included.
-2. Pull the tax bill and assessed value for any New Jersey home you own or might buy, and check any relief you qualify for.
+1. Gather current one-bedroom listings in a named New Jersey neighborhood, noting whether utilities are included.
+2. Pull the tax bill and assessed value for any New Jersey home you own or might buy.
 3. Collect live rental quotes in San José Centro, Barrio Escalante, and a higher-priced area such as Escazú.
-4. Price the same grocery basket in both places, with the staples and brands you'd actually buy.
-5. Confirm whether your Social Security or pension meets the $1,000-a-month Pensionado requirement.
-6. Get written quotes for private health insurance at your age, and ask the CAJA what your contribution would be.
+4. Price the same grocery basket in both places, with the brands you'd actually buy.
+5. Confirm with the immigration authority whether your Social Security or pension meets the Pensionado requirement.
+6. Get written quotes for private health insurance at your age, and ask CAJA what your contribution would be.
 
-At the end, you'll have a real monthly number built around your own habits instead of a headline.
+At the end, you'll have a monthly number built around your own habits instead of a headline.
 
 ![Costa Rica neighborhood](https://images.unsplash.com/photo-1759544351075-caef300775df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHxlfHNlYXJjaHwyfHxDb3N0YSUyMFJpY2ElMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTU5OTMzNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
@@ -139,50 +135,42 @@ At the end, you'll have a real monthly number built around your own habits inste
 
 ### What does a one-bedroom apartment cost in New Jersey?
 
-Newark one-bedrooms average about $1,250–$1,750 depending on the source, with one site at $2,205. Jersey City runs about $2,250–$2,750. Check live listings, since rents shift monthly and vary by building. ([Apartments.com](https://www.apartments.com/rent-market-trends/newark-nj/), [Zumper](https://www.zumper.com/rent-research/national-rent-report))
+Zumper's November 29, 2026 figures put the average Newark one-bedroom at $1,699 and Jersey City at $2,685. Check live listings, since rents shift monthly and vary by building. ([zumper.com](https://www.zumper.com/rent-research/newark-nj))
 
 ### What does a one-bedroom apartment cost in central San José?
 
-Averages run about $908–$998 a month, with a range of roughly $660–$1,210. Outside the center, averages are about $630–$765, and premium Escazú and Santa Ana apartments run $1,200–$2,500. ([Wise](https://wise.com/us/cost-of-living/costa-rica/san-jose), [Expat.com](https://www.expat.com/en/guide/central-america/costa-rica/san-jose/))
+It averages about $998 a month on Wise, with a range of roughly $659–$1,209. Outside the center, averages are about $632–$700. ([wise.com](https://wise.com/us/cost-of-living/costa-rica/san-jose))
 
 ### How much is property tax in Costa Rica compared with New Jersey?
 
-Costa Rica charges a flat 0.25% of a property's registered municipal value, though higher-value homes can face a luxury-home tax. New Jersey's effective rate runs roughly 1.8%–2.2%, and the average bill was $10,340 in 2025. ([Wise: Costa Rica property tax](https://wise.com/us/blog/property-tax-costa-rica), [Kiplinger](https://www.kiplinger.com/state-by-state-guide-taxes/new-jersey))
+Costa Rica charges a flat 0.25% of a home's registered value, so about $1,000 a year on $400,000 registered at full value. New Jersey's average bill was $10,340 in 2025. ([fox29.com](https://www.fox29.com/news/average-nj-property-tax-bill-tops-10k-thousands-of-homeowners-challenge-billions-in-assessed-value))
 
-### Are New Jersey property taxes deductible?
+### What income do retirees need for Costa Rica residency?
 
-Only if you itemize. For 2026 the federal cap on the deduction for state and local taxes, including property tax, is $40,400 for most filers ($20,200 if married filing separately). It phases down for higher incomes. ([Schwab](https://www.schwab.com/learn/story/what-is-the-salt-deduction))
+The Pensionado route requires a lifetime pension of at least $1,000 a month, and Rentista requires $2,500 a month for two years or a $60,000 deposit. Confirm with Costa Rica's immigration authority before applying. ([expat.com](https://www.expat.com/en/guide/central-america/costa-rica/san-jose/))
 
-### What do retirees need to live in Costa Rica and get healthcare?
+### Does Medicare cover me in Costa Rica?
 
-The Pensionado route requires a lifetime pension of at least $1,000 a month, and the Rentista route requires $2,500 a month. Residents join the public CAJA system, and most add private insurance. Medicare generally doesn't pay for care abroad. ([Expat.com](https://www.expat.com/en/guide/central-america/costa-rica/san-jose/), [Medicare](https://www.medicare.gov/publications/11037-medicare-coverage-outside-the-united-states.pdf))
+Generally no: Original Medicare doesn't pay for routine care abroad, while at home the 2026 Part B deductible is $283 and the Part A deductible is $1,736. Residents join CAJA and many add private insurance. ([medicare.gov](https://www.medicare.gov/basics/costs/medicare-costs))
 
 ## Check Today's Information Before You Decide
 
 - [Wise: Cost of Living in San José](https://wise.com/us/cost-of-living/costa-rica/san-jose)
 - [Expat.com: Living in San José](https://www.expat.com/en/guide/central-america/costa-rica/san-jose/)
-- [NJ Division of Taxation: Statistical Information](https://www.nj.gov/treasury/taxation/lpt/statdata.shtml)
-- [Kiplinger: New Jersey Tax Guide](https://www.kiplinger.com/state-by-state-guide-taxes/new-jersey)
+- [Medicare costs](https://www.medicare.gov/basics/costs/medicare-costs)
 
 ## Sources & Verification
 
-- [Wise: Cost of Living in San José](https://wise.com/us/cost-of-living/costa-rica/san-jose) — 2026 San José rent, grocery, and monthly-budget averages.
-- [Expat.com: Living in San José](https://www.expat.com/en/guide/central-america/costa-rica/san-jose/) — updated July 2026; rent, grocery, budget, visa, and CAJA figures.
-- [Expat KnowHow: San José](https://www.expatknowhow.com/cities/san-jose-costa-rica) — Numbeo-based budget estimate; carries affiliate links.
-- [Apartments.com: Newark rent trends](https://www.apartments.com/rent-market-trends/newark-nj/) — November 2026 Newark one-bedroom average.
-- [Zumper National Rent Report](https://www.zumper.com/rent-research/national-rent-report) — October 2026 Newark and Jersey City one-bedroom rents.
-- [Apartment List: Newark](https://www.apartmentlist.com/rent-report/nj/newark) — November 2026 Newark median rents.
-- [Trulia: Jersey City rent](https://www.trulia.com/average-rent-market-trends/jersey-city-nj/) — November 2026 Jersey City average rent.
-- [Kiplinger: New Jersey Tax Guide](https://www.kiplinger.com/state-by-state-guide-taxes/new-jersey) — updated April 2026; effective property-tax rate, ANCHOR, and Stay NJ.
-- [USA Today Network: NJ property taxes](https://coltswire.usatoday.com/story/news/new-jersey/2026/11/25/nj-property-taxes-11k-2026-stay-nj-relief-cut/92932475007/) — 2025 average bill and 2026 increase.
-- [Wise: Costa Rica property tax](https://wise.com/us/blog/property-tax-costa-rica) — 0.25% flat rate and luxury-home tax.
-- [Bellevue: Property tax in Costa Rica](https://bellevue.cr/property-tax-in-costa-rica/) — Law No. 7509 rate and treatment of foreign owners.
-- [Schwab: SALT deduction](https://www.schwab.com/learn/story/what-is-the-salt-deduction) — 2026 federal cap.
-- [Visa Atlas: Pensionado](https://visaatlas.org/processing-times/costa-rica/pensionado) — pension requirement and fees.
-- [Medicare: Coverage Outside the United States](https://www.medicare.gov/publications/11037-medicare-coverage-outside-the-united-states.pdf) — official limits on coverage abroad.
-- [NJ Division of Taxation: Statistical Information](https://www.nj.gov/treasury/taxation/lpt/statdata.shtml) — official municipal tax-rate tables.
+- [Wise: Cost of Living in San José](https://wise.com/us/cost-of-living/costa-rica/san-jose) — 2026 San José rent, grocery, and budget averages.
+- [Expat.com: Living in San José](https://www.expat.com/en/guide/central-america/costa-rica/san-jose/) — updated July 24, 2026; rent, grocery, visa, CAJA, and insurance figures.
+- [Zumper: Newark rent](https://www.zumper.com/rent-research/newark-nj) — Newark one-bedroom average, updated November 29, 2026.
+- [Zumper: Jersey City rent](https://www.zumper.com/rent-research/jersey-city-nj) — Jersey City one-bedroom average, updated November 29, 2026.
+- [Fox29: NJ property tax bill](https://www.fox29.com/news/average-nj-property-tax-bill-tops-10k-thousands-of-homeowners-challenge-billions-in-assessed-value) — 2025 average bill, attributed to NJ Division of Taxation.
+- [Wise: Costa Rica property tax](https://wise.com/us/blog/property-tax-costa-rica) — 0.25% rate and luxury-home tax.
+- [Medicare: Costs](https://www.medicare.gov/basics/costs/medicare-costs) — 2026 Part A and Part B figures.
+- [State Department Travel Advisories feed](https://cadataapi.state.gov/api/TravelAdvisories) — Costa Rica Level 2, April 1, 2026.
 
-Information checked: November 29, 2026
+Information checked: November 30, 2026
 
 ## Related Golden Horizons Guides
 
@@ -199,6 +187,6 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY COSTS**
 
-San José can cost meaningfully less than New Jersey on rent, groceries, and especially property tax. A single retiree could plausibly save a few hundred to well over a thousand dollars a month on rent alone, and a homeowner could cut a $10,000 tax bill to a small fraction of that.
+San José can cost meaningfully less than New Jersey on rent and especially property tax. A single retiree could plausibly save $700 to $1,700 a month on rent alone, and a homeowner could cut a $10,000 tax bill to a small fraction of that.
 
 The savings only count once you confirm that your income qualifies for residency and that you've priced healthcare at your age. Start with live listings, a dated grocery basket, and a written insurance quote, then decide with your own numbers.
