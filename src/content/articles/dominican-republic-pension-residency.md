@@ -12,14 +12,14 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY RESIDENCY
 
-> **THE SHORT ANSWER:** Law 171-07 requires at least $1,500 a month in pension income from a foreign government, official body, or private company, plus $250 for each dependant. A couple needs $1,750, and a couple with one child needs $2,000. There is no minimum age. Salaries never count, and pensioners may take paid work, taxed like any employee's.
+> **THE SHORT ANSWER:** Law 171-07 requires at least $1,500 a month in pension income from a foreign government, official body, or private company, plus $250 for each dependant. A couple needs $1,750, and a couple with one child needs $2,000. There is no minimum age. The catch: salaries never count, and you need apostilled pension papers and a consular visa before you travel. Pensioners may take paid work, taxed like any employee's.
 
 ## Retirement Snapshot
 
 **Decision:** Whether your documented foreign pension covers everyone on the application.
 **Fit:** Retirees with a government or company pension who want an income test rather than a deposit or property minimum.
 **Warning:** Wages never count toward the minimum, and the paper trail takes planning: a consular visa, legalized certificates, and a Dominican bank account.
-**Residency:** The first permit lasts one year. Renewal brings a card valid for two years or a term the Directorate General of Migration (DGM) sets.
+**Residency:** The first permit lasts one year (Article 8 of the law). Renewal brings a card valid for two years or a term the Directorate General of Migration (DGM) sets.
 
 ## What Income Do I Need to Show?
 
@@ -39,12 +39,12 @@ If your income comes from investments rather than a pension, the rentista route 
 ## How Does the Process Work?
 
 1. **Get a residence (RS) visa** from a Dominican consulate in your home country. The consular fee is $200, and the visa is valid for one entry within 60 days. The consulate also asks for a medical certificate showing no contagious disease. A completed checklist does not guarantee approval.
-2. **Start the application on the DGM services portal.** An application left untouched for 90 days lapses automatically.
-3. **Enter the country and deposit your original documents** with the DGM within 30 days, or pay a penalty.
+2. **Start the application on the DGM services portal.** Ask the DGM how long an unfinished application stays open.
+3. **Enter the country and deposit your original documents** with the DGM within 30 days of arrival.
 4. **Wait for the decision.** The DGM lists 45 working days.
 5. **Receive a one-year permit.** Renew at the DGM foreign-investment window. For renewal, you must show you received your pension in the Dominican Republic for the same period as the previous residence. A renewed card is valid for two years or a period the DGM sets.
 
-The DGM charges a file deposit of RD$28,800, RD$3,500 for the card and ID certificate, and RD$6,300 for adult medical exams (RD$4,200 for children under 13). These are Dominican pesos, so convert at the current rate and add the consular fee when you budget.
+The DGM also charges file, card, and medical exam fees in Dominican pesos. Ask the DGM for its current fee schedule, convert at the current rate, and add the $200 consular fee when you budget.
 
 ## Which Documents Do I Need?
 
@@ -136,47 +136,48 @@ Ask the DGM which term it applies to retirees today.
 
 ### Can Social Security count as the pension?
 
-The law defines a pension as income from a foreign government, official body, or private company, and a U.S. Social Security retirement benefit fits that wording. The DGM does not name it, so confirm with the consulate which document it accepts. [Law 171-07](https://ws945695e.dgii.gov.do/legislacion/leyesTributarias/Documents/Leyes%20de%20Incentivos%20y%20Fomentos/171-07.pdf)
+The law counts pension income from a foreign government, official body, or private company, and a U.S. Social Security retirement benefit fits that wording at the $1,500 minimum. The law does not name Social Security, so ask the consulate which document it accepts. ([www.hacienda.gob.do](https://www.hacienda.gob.do/wp-content/uploads/2023/12/ley_no_171-07-1.pdf))
 
 ### How much does a couple need?
 
-A couple needs $1,750 a month: the main applicant's base pension plus $250 for the spouse. A couple with one child needs $2,000. [DGM pensioner residence page](https://migracion.gob.do/servicio/residencia-por-inversion-en-calidad-de-jubilado-o-pensionado-2/)
+A couple needs $1,750 a month: the $1,500 base pension plus $250 for the spouse, and a couple with one child needs $2,000. Each dependant adds $250 a month. ([ws945695e.dgii.gov.do](https://ws945695e.dgii.gov.do/legislacion/leyesTributarias/Documents/Leyes%20de%20Incentivos%20y%20Fomentos/171-07.pdf))
 
 ### Do I need health insurance?
 
-Neither the law nor the DGM's list requires health insurance. The DGM requires a guarantee policy from an authorized insurer, and the dependant list adds a repatriation policy. Ask what each covers and arrange medical coverage separately. [DGM pensioner residence page](https://migracion.gob.do/servicio/residencia-por-inversion-en-calidad-de-jubilado-o-pensionado-2/)
+The law lists no health insurance requirement, only the $1,500 pension and the documents behind it. Arrange medical coverage separately, and ask the consulate and a DGM-authorized insurer what any guarantee policy covers. ([docs.republica-dominicana.justia.com](https://docs.republica-dominicana.justia.com/nacionales/leyes/ley-171-07.pdf))
 
 ### Can I work in the Dominican Republic?
 
-Yes. Pensioners and rentistas covered by the law may take paid work, and their wages are taxed like those of any other employee. [Law 171-07](https://ws945695e.dgii.gov.do/legislacion/leyesTributarias/Documents/Leyes%20de%20Incentivos%20y%20Fomentos/171-07.pdf)
+Yes. Pensioners and rentistas under Law 171-07 may take paid work, and the wages are taxed like those of any national employee, while the $1,500 pension itself is exempt from income tax. ([drlawyer.com](https://drlawyer.com/espanol/leyes/ley-171-07-sobre-incentivos-especiales-a-los-pensionados-y-rentistas-de-fuente-extranjera/))
 
-### How long is the permit valid?
+### What does the consular visa cost?
 
-The first permit lasts one year. After renewal, the card is valid for two years or the period the DGM stipulates. [Law 171-07](https://ws945695e.dgii.gov.do/legislacion/leyesTributarias/Documents/Leyes%20de%20Incentivos%20y%20Fomentos/171-07.pdf)
+The residence (RS) visa costs $200 at a Dominican consulate and is valid for one entry within 60 days. After entry you have 30 days to present yourself to the DGM. ([allvisas.com](https://allvisas.com/countries/dominican-republic/drafts/retirement/visa-de-residencia-por-pension/))
 
 ## Check Today's Information Before You Decide
 
 - [DGM pensioner residence page](https://migracion.gob.do/servicio/residencia-por-inversion-en-calidad-de-jubilado-o-pensionado-2/)
 - [DGM services portal](https://personal.migracion.gob.do)
 - [Law 171-07](https://ws945695e.dgii.gov.do/legislacion/leyesTributarias/Documents/Leyes%20de%20Incentivos%20y%20Fomentos/171-07.pdf)
-- [Social Security Administration](https://www.ssa.gov/international/countrylist1.htm)
 
 ## Sources & Verification
 
-- [Law 171-07](https://ws945695e.dgii.gov.do/legislacion/leyesTributarias/Documents/Leyes%20de%20Incentivos%20y%20Fomentos/171-07.pdf) — income thresholds, dependants, renewal, tax exemption, benefits, work rule, and penalties.
-- [DGM pensioner residence page](https://migracion.gob.do/servicio/residencia-por-inversion-en-calidad-de-jubilado-o-pensionado-2/) — official document list, fees, one-year permit, and 45-working-day processing.
-- [DGM rentista residence page](https://migracion.gob.do/servicio/residencia-por-inversion-en-calidad-de-rentista/) — rentista income and proof requirements.
+- [Law 171-07, Hacienda copy](https://www.hacienda.gob.do/wp-content/uploads/2023/12/ley_no_171-07-1.pdf) — $1,500 pension minimum, $250 per dependant, no minimum age, one-year permit, two-year renewal card, income-tax exemption, paid-work rule.
+- [Law 171-07, DGII copy](https://ws945695e.dgii.gov.do/legislacion/leyesTributarias/Documents/Leyes%20de%20Incentivos%20y%20Fomentos/171-07.pdf) — same text, checked against the Hacienda copy.
+- [Law 171-07, Justia copy](https://docs.republica-dominicana.justia.com/nacionales/leyes/ley-171-07.pdf) — same text, no health insurance requirement.
+- [Guzmán Ariza law-firm reproduction](https://drlawyer.com/espanol/leyes/ley-171-07-sobre-incentivos-especiales-a-los-pensionados-y-rentistas-de-fuente-extranjera/) — Articles 3, 4, 8 and 15 confirmed.
 - [AllVisas](https://allvisas.com/countries/dominican-republic/drafts/retirement/visa-de-residencia-por-pension/) — RS visa fee and validity, quoting the Dominican foreign ministry.
-- [Social Security Administration](https://www.ssa.gov/international/countrylist1.htm) — payments to U.S. citizens abroad.
 
-Information checked: December 6, 2026
+The Dominican Migration Directorate (DGM) site blocked our automated check today, so we removed its peso fee figures. Confirm the current document list and fees with the DGM or the consulate.
+
+Information checked: December 7, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
