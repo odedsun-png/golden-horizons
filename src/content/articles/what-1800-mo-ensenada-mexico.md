@@ -1,164 +1,159 @@
 ---
-title: "What Rent Listings Show About Ensenada, Mexico"
+title: "What $1,800 a Month Buys in Ensenada, Mexico"
 category: Cost
 slug: what-1800-mo-ensenada-mexico
 date: 2026-12-20
 image: https://images.unsplash.com/photo-1656564020686-58fe69232c9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxFbnNlbmFkYSUyME1leGljbyUyMGNvYXN0fGVufDB8MHx8fDE3OTc4MDc0NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080
-description: "Two Ensenada rental listings offer useful clues, but missing everyday-cost data means a $1,800 retirement budget cannot yet be confirmed."
+description: "What $1,800 a month covers in Ensenada: about $935 of core spending and $865 left over, but Mexico's resident visa income test is about $4,163 a month."
 featured: false
 ---
 
-# What Rent Listings Show About Ensenada, Mexico
+# What $1,800 a Month Buys in Ensenada, Mexico
 
-**Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY COSTS
+**Golden Horizons Status:** 🟠 HIGH-HURDLE — TEST FIRST
 
-> **THE SHORT ANSWER:** A monthly budget of $1,800 is a useful starting point for investigating Ensenada, but it cannot be responsibly confirmed as a complete one-person retirement budget from the available figures. Two current one-bedroom asking listings provide a housing clue, while reliable itemized costs for groceries, utilities, transportation, healthcare, and other essentials remain incomplete.
-
-A $1,800 monthly budget converts to about MXN 36,167 at Banco de México’s December 18, 2026 reference rate. That sounds like a clean starting point—until you ask what daily life actually costs after the lease is signed.
-
-Two current listings offer a useful first look. One is a 45 m² one-bedroom in Ensenada Centro advertised at MXN 9,500 per month. The other is a furnished 30 m² one-bedroom in Ampliación Moderna at MXN 15,000, with water, electricity, gas, and internet included. The catch is that rent is only the beginning: food, healthcare, insurance, transportation, taxes, and the many small costs of setting up a life have not yet been priced well enough to turn this into a full retirement budget.
+> **THE SHORT ANSWER:** $1,800 a month covers everyday costs in Ensenada, with about $935 of core spending and $865 left over outside the center. The catch is residency: the Mexican consulate in Washington asks for about $4,163 a month in after-tax income for a temporary resident visa, so this income falls $2,363 short. Baja California is also Level 3, "Reconsider travel," on the State Department's list. Health coverage comes on top, and the price data rests on only 6 contributors.
 
 ## Retirement Snapshot
 
-**Primary decision:** Whether $1,800 per month can support a one-person long-term household in Ensenada.  
+**Primary decision:** Whether you can live in Ensenada on $1,800 a month, and whether you can legally stay long enough to try.  
+**Best fit:** A visitor who wants to test the town on short stays, or someone with income well above this budget.  
+**Biggest warning:** The resident visa income bar is more than double this budget.  
+**Residency:** The Mexican consulate in Washington sets its temporary resident visa income test in local currency, which converts to about $4,163 a month after taxes, or a bank balance near $69,378.  
+**Safety:** The U.S. State Department rates Mexico Level 2, "Exercise increased caution," in an advisory issued May 28, 2026. Baja California, the state that includes Ensenada, is Level 3, "Reconsider travel."  
+**Housing / daily life:** A one-bedroom averages $495 outside the center and $668 in it.  
+**Healthcare:** Original Medicare usually doesn't cover care in Mexico, so you would pay for private coverage or care yourself.  
 
-**Best fit:** A careful tester willing to collect current housing, grocery, utility, and healthcare quotes before making a long-term commitment.  
+## The $1,800 Monthly Test
 
-**Biggest warning:** Two asking rents are not a retirement budget. Health coverage, medical care, taxes, deposits, and everyday food costs still need their own current numbers.  
+Prices come from Numbeo's Ensenada page, based on 251 entries from only 6 contributors over 12 months, last updated December 14, 2026. That is a small sample, so treat every figure as a rough guide. They are converted at the Banco de México reference rate of 20.0927 per U.S. dollar on December 18, 2026.
 
-**Planning-budget lens:** Banco de México’s December 18 reference rate puts $1,800 at about MXN 36,167. Your actual exchange rate may be lower after customer spreads and fees.  
+**Headline budget:** $1,800 a month for one person  
+**1-bedroom long-term rent:** $495 outside the center, $668 in the center (averages, not quotes)  
+**Groceries / basic food:** $111 (a fixed monthly basket, so a floor)  
+**Utilities + internet + mobile:** $111 ($71.34 utilities for a 915-square-foot apartment, $22.37 internet, $17.24 mobile)  
+**Local transportation:** $38.82 for the monthly pass  
+**Dining / everyday extras:** $179 (assumption: 12 inexpensive restaurant meals at $12.94 and 8 cappuccinos at $2.99)  
+**Estimated core monthly spend:** $935 outside the center, $1,108 in the center  
+**Remaining buffer vs the $1,800 budget:** $865 outside the center, $692 in the center  
+**Income requirement:** About $4,163 a month after taxes for the temporary resident visa  
+**Data confidence:** LOW  
+**GH Budget Read:** COULD WORK  
 
-**Housing / daily life:** The available listings are two individual one-bedroom examples with different sizes, furnishing details, and lease terms—not a citywide rental survey.  
+The grocery basket is hypothetical: 8 liters of milk, 8 loaves of bread, 4 lb of rice, 24 eggs, 1 lb of cheese, 8 lb of chicken, 2 lb of beef, 6 lb each of apples, bananas, tomatoes, and potatoes, 4 lb of onions, and 4 heads of lettuce. It leaves out oil, coffee, fish, drinks, and snacks, so real grocery spending runs higher.
 
-**Safety:** The U.S. State Department says there are no additional U.S. employee travel restrictions for Ensenada, while listing restrictions for Mexicali Valley. Review the current advisory before travel; this is not a personal safety guarantee.
+Not in these totals: health coverage, taxes, flights, deposits, and moving costs. Keeping Medicare Part B adds $202.90 a month and leaves $662 outside the center. The buffer is unallocated, not spending money.
 
-## What Current Ensenada Rent Listings Show
+## How Your Money Compares to the US
 
-The first question is not “Can I find a low rent?” It is “What kind of lease can I actually live with?”
+**How your money compares to the US:** An outside-center one-bedroom in Ensenada averages $495, against $1,351 for the U.S. average on Numbeo, about 63% less. A central Ensenada rent of $668 compares with $1,715 in the U.S., about 61% less. A restaurant meal runs $12.94 against $20.00. Both pages are crowd-sourced, and the Ensenada sample is small, so treat this as direction, not a precise gap.
 
-In Ensenada Centro, a 45 m² one-bedroom is advertised at MXN 9,500 per month. The listing was updated September 29, 2026, but it does not establish whether the unit is furnished, what utilities are included, or the full lease conditions.
-
-Ampliación Moderna tells a different story. A furnished 30 m² one-bedroom is advertised at MXN 15,000 per month, with water, electricity, gas, and internet included. That bundled setup can make monthly planning simpler—but the listing also calls for a one-year contract and a guarantor. For a newcomer, those terms may matter as much as the rent itself.
-
-These are individual asking listings, not a reliable citywide range. They differ in size, location, furnishing, and what comes with the rent. Still, they point to the right next move: compare similar homes on similar terms. A furnished apartment with utilities included is not directly comparable to an unfurnished place where every bill arrives separately.
-
-## What the Available Cost Details Cannot Yet Establish
-
-Wise estimates one person’s Ensenada costs at $675 per month excluding rent, and $1,221 including its estimated average city-center one-bedroom rent. Those figures can help frame an initial search, but they do not show the item-by-item household budget you would need before relying on a fixed retirement income.
-
-The missing pieces are the ones that shape ordinary life. There is no reliable groceries-only monthly total here, no current set of local grocery prices, no comparable utility range for a smaller one-bedroom, no confirmed current monthly transit cost, and no monthly figure for healthcare or insurance.
-
-That means it would be premature to subtract rent from $1,800 and call whatever remains “extra.” Until food, transport, healthcare, insurance, taxes, residency-related costs, deposits, and exchange costs have current prices beside them, the remainder is simply unallocated.
-
-A 2025 Ensenada municipality family living-expense benchmark of MXN 29,495 per month is useful context for a reference family. It is not a one-person retiree budget, and it should not be treated as one.
+## A Typical Day in Ensenada
 
 **A Typical Day in Ensenada**
 
-Your Tuesday can begin with a cappuccino estimated at about $3.16, followed by a microbus ride reported at about $0.77 using the stated reference exchange rate. An inexpensive restaurant meal is estimated at about $12. Those three prices make a day feel more concrete, but they do not add up to a complete daily budget: the microbus report dates from January 2025, and the citywide meal and coffee estimates are not named-vendor prices.
+A cappuccino runs about $2.99, an inexpensive restaurant meal about $12.94, two bus rides about $1.50, and groceries about $3.70 a day over a month. That adds up to roughly $21 before rent and utilities. These are averages, not prices at a specific café.
 
-## Safety Context and What to Verify
+## Ensenada Residency, Healthcare, and Safety
 
-The U.S. State Department’s Mexico advisory page says there are no additional U.S. employee travel restrictions for Ensenada, Tijuana, or Rosarito. It also identifies restrictions in Mexicali Valley.
+**Residency.** The Mexican consulate in Washington publishes its income test in local currency. At 20.0927 per dollar, the visa needs about $4,163 a month after taxes for the previous 6 months. The savings route asks for a monthly balance of about $69,378 over 12 months. Your income falls about $2,363 short each month. Consulates set their own figures, so ask the one you would apply through.
 
-For your own plans, treat that as a prompt to stay current rather than a guarantee. Read the latest advisory before departure, then use a scouting stay to learn the practical things an online listing cannot answer: how the neighborhood feels at different times of day, whether the transit route works for you, and what local landlords expect from a long-term tenant.
+**Healthcare.** We found no sourced price for private health insurance in Ensenada, so get written quotes before you count on the buffer. [Original Medicare usually doesn't cover care outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.) In 2026, Part B costs $202.90 a month with a $283 yearly deductible, and the Part A deductible is $1,736 per hospital benefit period. Home may cost less than paying Part B and Mexican coverage at once, so price both.
+
+**Safety.** Mexico is Level 2 in the State Department's advisory data feed, issued May 28, 2026. Baja California is listed at Level 3, "Reconsider travel," on two travel sites that track the state levels, checked in October and November 2026. The travel.state.gov page blocks automated readers, so read the Baja California entry there before you book.
 
 ## Practical Comparison
 
-### Start with the lease, not the asking rent
+### Rent
+**What the evidence says:**  
+Outside the center, a one-bedroom averages $495, and in the center $668.  
+**What to check next:**  
+Collect three dated long-term listings in the neighborhoods you would consider, with deposit and lease terms.
 
-The Ensenada Centro and Ampliación Moderna listings are both one-bedroom examples, but they are not like-for-like. One is 45 m² with incomplete lease details in the available listing information. The other is a furnished 30 m² home with utilities and internet included, plus a one-year contract and guarantor requirement.
+### Everyday costs
+**What the evidence says:**  
+Utilities run about $71, internet $22, mobile $17, and the fixed grocery basket $111.  
+**What to check next:**  
+Ask landlords for recent utility bills and price a week of your own groceries.
 
-Before you compare prices, request written terms for equivalent units: lease length, deposit, furnishings, utility caps, included services, and guarantor requirements.
+### Healthcare
+**What the evidence says:**  
+Original Medicare usually doesn't cover care in Mexico, and we found no sourced insurance price.  
+**What to check next:**  
+Get written private-insurance quotes for your age and ask whether Medigap covers anything abroad.
 
-### Keep household budgets on the right scale
-
-Wise provides a one-person city estimate. The Anker Research Institute figure uses a reference-family basis. Neither stands in for the other.
-
-Build your own one-person worksheet with separate lines for housing, food, transportation, medical care, insurance, and the costs of maintaining a home. A budget becomes useful when you can see what each number is meant to cover.
-
-### Ask to see the bills
-
-The Ampliación Moderna listing includes water, electricity, gas, and internet in the rent. That is appealing, but it is a feature of one listing—not a standard Ensenada utility allowance.
-
-For any unit you are seriously considering, ask for recent electricity, water, gas, and internet bills. Clarify whether high-use charges or seasonal electricity costs are capped before you commit.
-
-### Test transit in real time
-
-Local reporting placed the general microbus fare at MXN 15.50 effective January 1, 2025. That is a useful clue, not a current fare schedule.
-
-Confirm today’s fare, routes, schedules, and any senior fare directly with the local operator or transit authority. Then take the route you would actually use for groceries, appointments, and everyday errands.
-
-### Treat exchange rates as moving parts
-
-Banco de México’s December 18 reference observation gives a clear way to frame $1,800 in pesos. It does not guarantee what your bank, card, or exchange provider will deliver.
-
-Compare your real conversion costs and keep a separate cushion for fees and currency movement. A good-looking rent can feel different once each dollar buys fewer pesos.
+### Residency and safety
+**What the evidence says:**  
+The visa income bar is more than double this budget, and Baja California is Level 3.  
+**What to check next:**  
+Ask the Mexican consulate you would use for its current income figure, and read the State Department's Baja California entry.
 
 ## The Trade-Off
 
-**What you may gain:**
-- A current Ampliación Moderna listing that bundles water, electricity, gas, and internet with rent.
-- A documented exchange-rate reference that gives a U.S.-dollar budget a clear planning anchor.
-- Two neighborhood-specific listings that make a scouting search more focused.
+**What you may gain:**  
+- Rent about 63% below the U.S. average outside the center.  
+- A $38.82 monthly transit pass and a $0.75 single ride.  
+- A buffer of about $865 before health coverage.  
 
-**What you may give up:**
-- The certainty of an itemized one-person monthly cost total.
-- A dependable groceries-only budget and comparable utility estimate.
-- Clear prices for healthcare, insurance, taxes, deposits, and other major costs before you arrive.
+**What you may give up:**  
+- A budget that clears the resident visa income test.  
+- Confidence in the price data, since 6 contributors is a small sample.  
+- A calmer safety rating, since Baja California is Level 3.  
 
 ![Ensenada, Mexico neighborhood](https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxFbnNlbmFkYSUyME1leGljbyUyMHN0cmVldCUyMGxpZmV8ZW58MHwwfHx8MTc5NzgwNzQ3N3ww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Use a short stay as a scouting visit, and check current U.S. entry and stay requirements before making travel plans.  
-2. Contact the Ensenada Centro and Ampliación Moderna listing contacts for updated written terms, availability, deposits, and guarantor requirements.  
-3. Compare furnished and unfurnished one-bedroom homes of similar size in the same areas. Do not use a short-term rental as a stand-in for a long lease.  
-4. Ask prospective landlords for recent electricity, water, gas, and internet bills, along with details on utility caps and high-use charges.  
-5. Verify current microbus fares, routes, schedules, and any senior fare with the relevant local operator or transit authority.  
-6. Build a groceries-only basket from current local store prices and request health-insurance and medical-care quotes appropriate to your age and legal status.  
+1. Collect three dated long-term rental listings outside the center and compare them with $495.
+2. Ask landlords for recent utility bills and confirm whether internet is included.
+3. Price a month of your own groceries from current store prices and compare it with $111.
+4. Ride the bus route you would use for groceries and appointments, and confirm the $0.75 fare and the $38.82 monthly pass.
+5. Ask the Mexican consulate you would use for its current income figure, and how long you can stay as a visitor.
+6. Get written health-insurance quotes for your age, and read the State Department's Baja California entry before you book.
 
 ![Ensenada, Mexico street scene](https://images.unsplash.com/photo-1512442827816-8e5a088619c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxFbnNlbmFkYSUyME1leGljbyUyMHN0cmVldCUyMGxpZmV8ZW58MHwwfHx8MTc5NzgwNzQ3N3ww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### Does $1,800 convert to a large enough amount for Ensenada?
+### How much is $1,800 in Mexican pesos?
 
-At Banco de México’s December 18, 2026 reference rate of MXN 20.0927 per U.S. dollar, $1,800 converts to about MXN 36,167 before customer fees or exchange spreads. That establishes a conversion, not whether a full retirement household can live on that amount. ([Banco de México](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do))
+At the Banco de México reference rate of 20.0927 per U.S. dollar on December 18, 2026, $1,800 converts to about 36,167. Banks and card providers apply their own rates, which are usually lower. ([banxico.org.mx](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do))
 
-### What rent listings were found in Ensenada?
+### What does a one-bedroom apartment cost in Ensenada?
 
-One 45 m², one-bedroom listing in Ensenada Centro was advertised at MXN 9,500 per month. A furnished 30 m² one-bedroom in Ampliación Moderna was advertised at MXN 15,000, with water, electricity, gas, and internet included; it also stated a one-year contract and guarantor requirement. These are individual asking listings, not a citywide rent range. ([Nocnok Inmuebles](https://inmuebles.nocnok.com/propiedad/departamento-en-renta/baja-california/ensenada/ensenada-centro-id-nn-hdf500); [Inmobiliaria.com](https://mexico.inmobiliaria.com/departamento-en-ensenada-1-dormitorio-30m2-1-bano-F4867930))
+Numbeo's December 2026 averages are about $495 outside the center and $668 in the center, based on 6 contributors. ([numbeo.com](https://www.numbeo.com/cost-of-living/in/Ensenada))
 
-### Does the available information establish a monthly grocery budget?
+### Does $1,800 meet Mexico's temporary resident visa income test?
 
-No. There is no sufficiently verified Ensenada groceries-only monthly total or set of current local grocery-item prices to use in a one-person budget. That gap is one reason a complete $1,800 test cannot be calculated. ([Wise’s Ensenada cost estimate](https://wise.com/us/cost-of-living/mexico/ensenada))
+No. The Mexican consulate in Washington's test converts to about $4,163 a month after taxes, so this income falls $2,363 short. ([consulmex.sre.gob.mx](https://consulmex.sre.gob.mx/washington/images/2026/visas/eng/Temporary_resident.pdf))
 
-### Can these figures prove that $1,800 covers retirement living costs?
+### Does Medicare cover me in Ensenada?
 
-No. Food, comparable utilities, transportation, healthcare, insurance, taxes, and other essentials still need current itemized prices before a one-person monthly total can be calculated. Wise estimates $675 per month for one person excluding rent, but it is not a transparent retiree-specific budget. ([Wise’s Ensenada cost estimate](https://wise.com/us/cost-of-living/mexico/ensenada))
+Usually not: Original Medicare doesn't cover care outside the U.S. apart from a few exceptions, while Part B still costs $202.90 a month in 2026. ([medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.))
 
-### What does the State Department information say about Ensenada?
+### Is Ensenada safe for retirees?
 
-The State Department’s Mexico advisory page says there are no additional U.S. employee travel restrictions for Ensenada, while noting restrictions in Mexicali Valley. Review the current advisory before departure; employee restrictions are not a personal safety guarantee. ([U.S. Department of State Mexico Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html))
+Mexico is Level 2 in the State Department's advisory issued May 28, 2026, while Baja California, which includes Ensenada, is listed at Level 3, so read the state entry before you book. ([travel.state.gov](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html))
 
 ## Check Today's Information Before You Decide
 
-- [Banco de México market exchange page](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do)
-- [Ensenada Ampliación Moderna rent listing](https://mexico.inmobiliaria.com/departamento-en-ensenada-1-dormitorio-30m2-1-bano-F4867930)
-- [U.S. State Department Mexico advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html)
-- [Wise Ensenada cost estimate](https://wise.com/us/cost-of-living/mexico/ensenada)
+- [U.S. State Department: Mexico advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html)
+- [Mexican consulate in Washington: temporary resident visa](https://consulmex.sre.gob.mx/washington/images/2026/visas/eng/Temporary_resident.pdf)
+- [Numbeo: Ensenada prices](https://www.numbeo.com/cost-of-living/in/Ensenada)
+- [Medicare.gov: what you pay in 2026](https://www.medicare.gov/basics/costs/medicare-costs)
 
 ## Sources & Verification
 
-- [Banco de México, SIE Mercado cambiario](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do) — December 18, 2026 FIX reference observation for the U.S. dollar and Mexican peso.
-- [Wise, Cost of Living in Ensenada](https://wise.com/us/cost-of-living/mexico/ensenada) — 2026 third-party city estimates for one-person costs, rent, utilities, and selected daily purchases.
-- [Inmobiliaria.com, Ampliación Moderna apartment listing](https://mexico.inmobiliaria.com/departamento-en-ensenada-1-dormitorio-30m2-1-bano-F4867930) — furnished one-bedroom asking listing and stated bundled utilities, internet, and lease conditions.
-- [Nocnok Inmuebles, Ensenada Centro apartment listing](https://inmuebles.nocnok.com/propiedad/departamento-en-renta/baja-california/ensenada/ensenada-centro-id-nn-hdf500) — one-bedroom asking listing in Ensenada Centro.
-- [Anker Research Institute, Living Wage Update Report, Baja California, Mexico](https://static1.squarespace.com/static/63e128dff6c16159094155ea/t/68b730ab7a6bf15bec253f18/1756836011495/2025%2BUpdate%2BReport_Mexico_Baja%2BCalifornia.pdf) — 2025 reference-family living-expense benchmark for Ensenada municipality.
-- [U.S. Department of State, Mexico Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html) — regional U.S. employee travel-restriction information for Baja California.
-- [Esquina 32, Ensenada transit-fare report](https://esquina32.info/anuncian-aumento-de-tarifa-para-el-transporte-publico/) — January 1, 2025 report on local microbus fares.
+- [Numbeo Ensenada](https://www.numbeo.com/cost-of-living/in/Ensenada) — rent, utilities, internet, mobile, transit, food, and restaurant prices in pesos, 251 entries from 6 contributors, last updated December 14, 2026.
+- [Numbeo United States](https://www.numbeo.com/cost-of-living/country_result.jsp?country=United+States) — U.S. average rent and restaurant prices, updated December 21, 2026.
+- [Banco de México](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do) — FIX rate of 20.0927 per U.S. dollar on December 18, 2026.
+- [Mexican consulate in Washington: temporary resident](https://consulmex.sre.gob.mx/washington/images/2026/visas/eng/Temporary_resident.pdf) — 83,640 pesos monthly income and 1,394,000 pesos balance, converted at the Banco de México rate.
+- [U.S. State Department: Mexico](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html) — Level 2 advisory issued May 28, 2026, via the department's advisory data feed; Baja California Level 3 per secondary state tables.
+- [Travel80: Is Mexico safe](https://travel80.com/is-mexico-safe) — Baja California at Level 3, as of October 29, 2026 (secondary).
+- [Medicare.gov: Medicare costs](https://www.medicare.gov/basics/costs/medicare-costs) — 2026 Part B premium and deductible, Part A deductible.
+- [Medicare.gov: travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — coverage outside the U.S.
 
-Information date: December 20, 2026
+Information checked: December 21, 2026
 
 ## Related Golden Horizons Guides
 
@@ -173,8 +168,6 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 ## Final Verdict
 
-**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY COSTS**
+**Golden Horizons Verdict: 🟠 HIGH-HURDLE — TEST FIRST**
 
-Ensenada gives you enough to begin a serious search, not enough to declare a finished budget. The furnished, utility-included Ampliación Moderna listing may appeal to someone who values a predictable lease, while the Ensenada Centro example shows why it pays to compare the details behind a lower asking price.
-
-This place fits the retiree who is willing to test the routine before making a promise to it: shop for groceries, ride the routes you would use, ask to see utility bills, and get health and insurance quotes in writing. If you need a fully mapped monthly total before you travel, Ensenada has not yet supplied it. But if you can spend a month learning what your own ordinary Tuesday costs, the answer will be far more useful than any headline.
+Ensenada's everyday costs fit this budget, with about $865 to spare outside the center before health coverage. The harder question is residency, since the consulate's income test sits about $2,363 above this income. Confirm the figure with your consulate, get written insurance quotes, and read the State Department's Baja California entry before you plan around the rent.
