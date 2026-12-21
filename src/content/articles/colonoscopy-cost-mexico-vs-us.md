@@ -1,168 +1,133 @@
 ---
-title: "What Mexico City Providers List for Colonoscopy—and How U.S. Costs Compare"
+title: "Colonoscopy in Mexico City: $373 to $498 Listed, Plus What Medicare Charges at Home"
 category: Healthcare
 slug: colonoscopy-cost-mexico-vs-us
 date: 2026-12-20
 image: https://images.unsplash.com/photo-1647637323618-bb042d0f562a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNZXhpY28lMjBsYW5kc2NhcGV8ZW58MHwwfHx8MTc5Nzc5ODQ4MHww&ixlib=rb-4.1.0&q=80&w=1080
-description: "Mexico City colonoscopy listings run about $373–$498, but package details and U.S. comparisons require careful checking."
+description: "Mexico City colonoscopy listings run $373 to $498. In the U.S., Medicare screening costs $0 if the provider accepts assignment."
 featured: false
 ---
 
-# What Mexico City Providers List for Colonoscopy—and How U.S. Costs Compare
+# Colonoscopy in Mexico City: $373 to $498 Listed, Plus What Medicare Charges at Home
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
 
-> **THE SHORT ANSWER:** Three Mexico City providers list colonoscopy prices from about $373 to $498, using the December 18, 2026 reference exchange rate. Those are not interchangeable all-in quotes: sedation, biopsy, VAT, pathology, and follow-up terms vary. U.S. figures measure different things, including historical cash estimates and Medicare-specific patient costs, so a precise Mexico-versus-U.S. savings claim would be misleading.
-
-A colonoscopy price can look wonderfully simple—until you ask what happens if tissue needs to be removed, who handles pathology, and how your results get back to your regular clinician. In Mexico City, three private-provider listings begin at MXN 7,500 and reach MXN 10,000. That is a useful starting point. It is not yet a complete care plan.
-
-The question is not simply whether Mexico is less expensive. It is whether the price in front of you covers the same procedure, setting, sedation, testing, and follow-up as the U.S. option you are weighing.
+> **THE SHORT ANSWER:** Three Mexico City providers list a colonoscopy at $373, $473 and $498, converted at the Banco de México rate of December 18, 2026. U.S. cash estimates run $1,064 to $1,513 by state, but they leave out anesthesia. The catch is that the packages differ, and Medicare pays $0 for a covered screening at home, so for most readers 65 and older, home is cheaper.
 
 ## Retirement Snapshot
 
-**Primary decision:** Whether a Mexico City colonoscopy listing represents the same procedure, setting, and services as a U.S. estimate or Medicare benefit.  
+**Primary decision:** Whether a Mexico City listing covers the same procedure as your quote at home, once biopsy, pathology and follow-up are counted.
+**Best fit:** Retirees paying cash, with no Medicare, who will collect itemized written quotes first.
+**Biggest warning:** Medicare usually doesn't cover health care outside the U.S., so you pay most costs yourself.
+**Healthcare:** The listed prices are for the procedure. Biopsy, tissue removal and VAT can be extra.
+**Safety:** The State Department rates Mexico Level 2, Exercise Increased Caution, updated May 28, 2026. We could not confirm a separate Mexico City rating.
 
-**Best fit:** Readers willing to request itemized written quotes and coordinate follow-up care before considering treatment abroad.  
+## What Mexico City Providers List
 
-**Biggest warning:** A low published procedure price may exclude biopsy, pathology, therapeutic treatment, taxes, preparation, travel, or follow-up.  
+All three prices convert at 20.0927 per dollar, the Banco de México reference rate for December 18, 2026. Your bank or card may use a different rate.
 
-**Healthcare:** Medicare’s U.S. screening rules do not establish payment for a planned colonoscopy in Mexico.  
+- **Centro de Diagnóstico Endoscópico:** $373 for a diagnostic colonoscopy. Sedation is included. Biopsy is not. The page says the price is cash only, before VAT, and may change. It lists sites in Lindavista and Río San Joaquín.
+- **Endodiagnóstica:** $473. Its home page shows the price and no list of inclusions.
+- **Dr. José Alvaro Burgos:** $498. The page says it "includes everything," which it describes as an evaluation visit, a review of your questions and a review of your studies. It lists offices at Hospital San Ángel Inn Universidad and Hospital MAC Santa Fe.
 
-**Safety:** The U.S. Department of State’s Mexico advisory is Level 2, “Exercise increased caution,” with risks varying by state and within states. Review the state-specific information as part of your travel planning.  
+None of the pages is dated. Treat each number as a starting point for a written quote.
 
-## What Mexico City’s Posted Prices Actually Include
+## What a Colonoscopy Costs at Home
 
-The three Mexico City listings run from MXN 7,500 to MXN 10,000—approximately **$373 to $498** at Banco de México’s December 18, 2026 FIX reference rate of MXN 20.0927 per U.S. dollar. Your card issuer, bank, or cash-exchange provider may use a different rate, and fees or exchange spreads can change the final amount.
+Sidecar Health, a cash-price estimator, shows historical average prices for a diagnostic colonoscopy of $1,064 in Iowa and $1,513 in Alaska. The page is undated, and the prices leave out anesthesia, imaging and doctor-visit fees. So the gap with Mexico City is smaller than it looks.
 
-At **Centro de Diagnóstico Endoscópico**, a diagnostic colonoscopy is listed at MXN 7,500, or about $373. The page says sedoanalgesia is included and biopsy is not. It also says the price is for cash payment before VAT, may change, and does not include therapeutic procedures.
+With Medicare, a screening colonoscopy costs you $0 if your provider accepts assignment, and the Part B deductible of $283 for 2026 doesn't apply. If a polyp or other tissue is removed, you pay 15% of the Medicare-approved amount for the provider, plus 15% to the facility in an outpatient hospital or surgery center. We could not read Medicare's price lookup for the dollar amounts, so ask your provider for an estimate.
 
-That level of detail matters. Sedation may be part of the visit, while a biopsy or therapeutic work can alter the bill—and those are not minor distinctions when you are trying to compare one procedure with another.
-
-**Endodiagnóstica** lists a colonoscopy at MXN 9,500, about $473 at the same reference rate. Its visible listing does not say whether sedation, biopsy, pathology, or follow-up are included. Treat that number as an opening question, not a final total.
-
-A Mexico City page for **Dr. José Alvaro Burgos** lists a MXN 10,000 colonoscopy, or about $498. The package names a pre-procedure evaluation, discussion of questions and alternatives, and review of studies. The page does not establish that every possible anesthesia, pathology, or follow-up charge is included.
-
-That is the central lesson in these three listings: the price is real, but the packages are not identical. In a medical decision, the details around the procedure can matter as much as the procedure itself.
-
-## Why a U.S. Comparison Is More Complicated Than It Looks
-
-The United States does not offer one universal colonoscopy price. Your procedure type, facility setting, insurance status, provider billing, and whether tissue is removed can all affect the final amount.
-
-Sidecar Health publishes estimated historical average cash prices for diagnostic colonoscopy by state. Those figures can give you a broad sense of U.S. cash pricing, but they exclude anesthesia, imaging, and other doctor-visit fees. They are not current quotes from named facilities, and they are not full-package totals.
-
-Medicare offers a different comparison altogether. For 2026, its Procedure Price Lookup shows national average patient costs for code 45380—colonoscopy with biopsy—of **$166** at an ambulatory surgical center and **$279** at a hospital outpatient department. The figures include facility and doctor fees, although Medicare notes that additional costs may apply. They are Medicare payment and copayment benchmarks, not uninsured cash prices for all Americans.
-
-For eligible beneficiaries, Medicare Part B covers screening colonoscopies under its stated rules. A covered screening test can cost you nothing when the provider accepts assignment. If a polyp or other tissue is removed, however, Medicare says 15% coinsurance for provider and facility services may apply in the circumstances it describes.
-
-A screening exam, a diagnostic procedure, and a colonoscopy involving biopsy may sound similar in everyday conversation. Financially, they are not automatically the same thing. And Medicare coverage in the United States should not be treated as payment for planned care in Mexico.
-
-## Before You Book, Get the Quote That Matters
-
-A posted price can start the conversation. A written, itemized quote is what lets you make a sensible decision.
-
-Ask each provider one direct question: “What is included in the total price for my specific colonoscopy?” The answer should state whether the procedure is screening or diagnostic and identify the physician, facility, sedation or anesthesia, preparation, biopsy, pathology, VAT, therapeutic-polyp treatment, and follow-up costs.
-
-Ask, too, how results and pathology reports will be sent to your U.S. clinician. A procedure is only one part of care; clear follow-up is the part you will still be thinking about after you return home.
-
-For a U.S. comparison, ask your provider or facility for an itemized estimate for the same procedure scope and setting. If you use Medicare, confirm the expected coding, provider assignment, facility type, and what might happen financially if tissue is removed.
-
-Travel needs its own planning. The State Department advises travelers to exercise increased caution in Mexico and provides regional information. Review the current advisory, then make sure your travel and recovery arrangements suit your own circumstances.
+Medicare usually doesn't cover care outside the U.S. For a Medicare patient with a covered screening, a $373 to $498 trip costs more than staying home, before flights and lodging.
 
 ## Practical Comparison
 
-### Procedure and package scope
+### What the price includes
+**What the evidence says:**
+Only one of the three listings states what it includes: sedation yes, biopsy no, at $373.
+**What to check next:**
+Ask each provider for a written total that names sedation, biopsy, pathology and VAT.
 
-**What the evidence says:**  
-Mexico City listings differ in what they disclose about sedation, biopsy, VAT, and therapeutic treatment. U.S. cash estimates may exclude anesthesia, imaging, and doctor-visit fees.
+### Compare the same care
+**What the evidence says:**
+U.S. cash averages of $1,064 to $1,513 exclude anesthesia, and Medicare screening costs $0 with assignment.
+**What to check next:**
+Ask a U.S. facility for an itemized cash price for the same procedure and setting.
 
-**What to check next:**  
-Request a written itemization covering physician, facility, sedation or anesthesia, preparation, biopsy, pathology, and follow-up.
+### Your coverage
+**What the evidence says:**
+Medicare usually doesn't cover care abroad, and polyp removal brings 15% coinsurance at home.
+**What to check next:**
+Call your Medigap or Medicare Advantage plan and ask what it pays at home and abroad.
 
-### Payment basis
-
-**What the evidence says:**  
-Mexico figures are provider-listed prices, Sidecar Health uses historical average cash estimates, and Medicare reports beneficiary costs under Medicare payment rules.
-
-**What to check next:**  
-Compare the same procedure type, setting, and payment basis. A listed provider price, a historical state average, and a Medicare patient amount are not interchangeable.
-
-### Medicare coverage
-
-**What the evidence says:**  
-Medicare Part B screening coverage depends on eligibility, screening circumstances, provider assignment, and whether tissue is removed. Its U.S. coverage rules do not establish payment for planned treatment in Mexico.
-
-**What to check next:**  
-Confirm your procedure coding and possible cost-sharing with Medicare and the U.S. provider before relying on coverage assumptions.
-
-### Exchange rate
-
-**What the evidence says:**  
-Banco de México’s FIX reference rate was MXN 20.0927 per U.S. dollar on December 18, 2026. It converts the reviewed MXN 7,500–10,000 listings to roughly $373–$498.
-
-**What to check next:**  
-Check your payment provider’s actual exchange rate and fees before paying a deposit or bill.
+### Results and follow-up
+**What the evidence says:**
+The pages we read don't say who handles complications or pathology reports.
+**What to check next:**
+Ask how reports reach your doctor at home and who you call after you fly back.
 
 ## The Trade-Off
 
-The appeal is easy to understand: three Mexico City providers publish prices that give you something concrete to discuss, and one listing clearly states that sedoanalgesia is included while biopsy is not.
+**What you may gain:**
+- A listed price you can ask about in writing.
+- A bundled sedation price at the cheapest clinic.
+- A way to skip a U.S. deductible if you have no Medicare.
 
-The catch is equally clear. The available prices do not create a like-for-like, all-in comparison with a U.S. self-pay package. Travel, pathology, therapeutic treatment, and follow-up can sit outside the first number you see. The lower listing may still be useful—but only after you know what it covers.
+**What you may give up:**
+- Medicare's $0 screening at home.
+- Clear pricing for biopsy and polyp removal.
+- Easy follow-up with the doctor who knows your history.
 
 ![Mexico City healthcare neighborhood scene](https://images.unsplash.com/photo-1585464231875-d9ef1f5ad396?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxNZXhpY28lMjBDaXR5JTIwTWV4aWNvfGVufDB8MHx8fDE3OTc3OTg0ODF8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Ask each Mexico City provider for a current written quote stating whether your procedure is screening or diagnostic.
-2. Request an itemized list of physician, facility, sedation or anesthesia, preparation, biopsy, pathology, and therapeutic-polyp charges.
-3. Confirm whether VAT applies and which payment methods are accepted. Centro de Diagnóstico Endoscópico describes its listed price as cash, before VAT, and subject to change.
-4. Ask a U.S. provider or facility for an itemized estimate for the same procedure scope and setting rather than comparing a single headline number.
-5. If you are enrolled in Medicare, verify the coding, provider assignment, setting, and possible polyp-removal cost with Medicare and the provider.
-6. Ask who handles complications and follow-up, and how procedure results or pathology will be delivered to your U.S. clinician.
-7. Compare the actual card or bank exchange rate and fees with Banco de México’s December 18 reference rate before payment.
+1. Email Centro de Diagnóstico Endoscópico and ask which of its two sites does the $373 colonoscopy, and what a biopsy costs.
+2. Ask Endodiagnóstica whether its $473 price includes sedation, biopsy and pathology.
+3. Ask Dr. Burgos what "includes everything" covers and whether the $498 covers the hospital fee at San Ángel Inn Universidad or MAC Santa Fe.
+4. Ask your doctor at home for an itemized cash price and, if you have Medicare, your cost if a polyp is removed.
+5. Call your Medigap or Medicare Advantage plan and ask what it pays for planned care abroad.
+6. Compare your card's exchange rate and fees with 20.0927 before you pay.
 
 ![Mexico City healthcare daily life scene](https://images.unsplash.com/photo-1547686669-9a8cb1a22d91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNZXhpY28lMjBDaXR5JTIwTWV4aWNvfGVufDB8MHx8fDE3OTc3OTg0ODF8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### What do Mexico City providers list for a colonoscopy?
+### How much does a colonoscopy cost in Mexico City?
 
-Three reviewed Mexico City listings show MXN 7,500, MXN 9,500, and MXN 10,000—about $373, $473, and $498 at the December 18, 2026 reference rate. They are provider listings rather than guaranteed patient-specific totals, and the disclosed inclusions differ. ([Centro de Diagnóstico Endoscópico](https://endoscopiacde.com/); [Endodiagnóstica](https://endodiagnostica.com.mx/))
+Three listings show $373, $473 and $498 at the December 18, 2026 Banco de México rate, and the inclusions differ ([endoscopiacde.com](https://endoscopiacde.com/))
 
-### Does the MXN 7,500 listing include sedation and biopsy?
+### How much does a colonoscopy cost in the United States?
 
-Centro de Diagnóstico Endoscópico says sedoanalgesia is included and biopsy is excluded. Its page also says the listed cash price is before VAT, subject to change, and that therapeutic procedures cost extra. ([Centro de Diagnóstico Endoscópico](https://endoscopiacde.com/))
+Sidecar Health's historical cash averages for a diagnostic colonoscopy run from $1,064 in Iowa to $1,513 in Alaska, excluding anesthesia ([cost.sidecarhealth.com](https://cost.sidecarhealth.com/c/diagnostic-colonoscopy-cost))
 
-### What is a U.S. colonoscopy likely to cost?
+### Does Medicare pay for a colonoscopy in Mexico?
 
-There is no universal U.S. self-pay figure here that matches the Mexico City listings service for service. Sidecar Health’s state estimates are historical cash-price averages with exclusions, while Medicare’s figures apply to defined services and Medicare payment rules. ([Sidecar Health](https://cost.sidecarhealth.com/c/diagnostic-colonoscopy-cost); [Medicare Procedure Price Lookup](https://www.medicare.gov/procedure-price-lookup/cost/45380/))
+No, Medicare usually doesn't cover care outside the U.S., and you pay most costs, against $0 for a covered screening at home with assignment ([medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.))
 
-### Will Medicare pay for a colonoscopy in Mexico?
+### What is the Medicare Part B deductible in 2026?
 
-Medicare’s coverage page does not establish payment for a planned colonoscopy in Mexico. It describes coverage and cost-sharing for eligible beneficiaries receiving covered services under its rules in the United States, so check your specific circumstances before assuming coverage abroad. ([Medicare](https://www.medicare.gov/coverage/colonoscopies))
+It is $283, and it doesn't apply to a covered screening colonoscopy, while the Part A inpatient deductible is $1,736 ([cms.gov](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles))
 
-### What should I confirm before comparing or booking?
+### What exchange rate converts the Mexico City prices?
 
-Ask for a written quote that identifies screening versus diagnostic status, facility and physician fees, sedation or anesthesia, biopsy, pathology, VAT, preparation, and follow-up. The reviewed listings do not consistently establish all of those costs. Also ask how results and any pathology reports will be provided to your U.S. clinician. ([Centro de Diagnóstico Endoscópico](https://endoscopiacde.com/); [Endodiagnóstica](https://endodiagnostica.com.mx/))
+Banco de México's reference rate for December 18, 2026 was 20.0927 to the dollar, which gives $373 to $498 ([banxico.org.mx](https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html?fecha=14-12-2026))
 
-## Check Today’s Information Before You Decide
+## Check Today's Information Before You Decide
 
-- [Centro de Diagnóstico Endoscópico](https://endoscopiacde.com/)
-- [Sidecar Health diagnostic colonoscopy cost estimates](https://cost.sidecarhealth.com/c/diagnostic-colonoscopy-cost)
-- [Medicare colonoscopy coverage](https://www.medicare.gov/coverage/colonoscopies)
-- [Medicare Procedure Price Lookup: colonoscopy with biopsy](https://www.medicare.gov/procedure-price-lookup/cost/45380/)
-- [Banco de México FIX exchange-rate observation](https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html?fecha=14-12-2026)
-- [U.S. Department of State Mexico travel advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html)
+Prices and advisory levels change. Before you book, get a dated written quote and read the State Department's Mexico advisory. We could not open travel.state.gov, so the Level 2 rating and May 28, 2026 date come from the State Department's data feed, and we found no confirmed Mexico City rating.
 
 ## Sources & Verification
 
-- [Centro de Diagnóstico Endoscópico](https://endoscopiacde.com/) — Mexico City diagnostic-colonoscopy listing, including stated sedoanalgesia, biopsy, VAT, cash-payment, and therapeutic-procedure terms.
-- [Endodiagnóstica](https://endodiagnostica.com.mx/) — Mexico City colonoscopy listing of MXN 9,500.
-- [Dr. José Alvaro Burgos](https://dralvaroburgos.com/especialista-en-colonoscopia) — Mexico City colonoscopy listing of MXN 10,000 and stated evaluation-related inclusions.
-- [Medicare Procedure Price Lookup](https://www.medicare.gov/procedure-price-lookup/cost/45380/) — 2026 national average patient costs for colonoscopy with biopsy in specified Medicare settings.
-- [Medicare](https://www.medicare.gov/coverage/colonoscopies) — Part B screening-colonoscopy coverage and cost-sharing information.
-- [Banco de México](https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html?fecha=14-12-2026) — December 18, 2026 FIX reference rate used for the stated USD approximations.
+- [Centro de Diagnóstico Endoscópico](https://endoscopiacde.com/): $373 listing and terms (undated).
+- [Endodiagnóstica](https://endodiagnostica.com.mx/) and [Dr. José Alvaro Burgos](https://dralvaroburgos.com/especialista-en-colonoscopia): $473 and $498 listings (undated).
+- [Banco de México](https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html?fecha=14-12-2026): 20.0927 rate for December 18, 2026.
+- [Sidecar Health](https://cost.sidecarhealth.com/c/diagnostic-colonoscopy-cost): U.S. state cash averages (undated).
+- [Medicare.gov colonoscopies](https://www.medicare.gov/coverage/colonoscopies) and [Medicare.gov travel](https://www.medicare.gov/coverage/travel-outside-the-u.s.): screening cost, polyp coinsurance, coverage outside the U.S.
+- [CMS](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles): 2026 Part B deductible of $283 and Part A deductible of $1,736.
+- [State Department data feed](https://cadataapi.state.gov/api/TravelAdvisories): Mexico Level 2, updated May 28, 2026.
 
-Information checked: December 20, 2026
+Information checked: December 21, 2026
 
 ## Related Golden Horizons Guides
 
@@ -177,8 +142,6 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 ## Final Verdict
 
+A Mexico City colonoscopy lists for $373 to $498, but only one listing says what it includes, and a Medicare screening at home costs $0. Get written, itemized quotes and compare the same procedure before you consider flying out.
+
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY HEALTHCARE**
-
-Mexico City’s published colonoscopy listings are useful because they give you real figures to bring into a conversation. But the meaningful comparison is not “Mexico costs this and the U.S. costs that.” It is whether two quotes cover the same procedure, setting, sedation, tissue testing, and follow-up.
-
-This route suits the patient who is comfortable asking careful questions, obtaining written answers, and arranging a clear handoff to care at home. If you want a simple all-in promise, these listings cannot provide one. If you are willing to compare the complete plan—not just the first attractive number—you will be in a far better position to decide.
