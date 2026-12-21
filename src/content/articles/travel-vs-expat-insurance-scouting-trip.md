@@ -4,7 +4,7 @@ category: Healthcare
 slug: travel-vs-expat-insurance-scouting-trip
 date: 2026-12-20
 image: https://images.unsplash.com/photo-1508963493744-76fce69379c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxzdW5ueSUyMHJldGlyZW1lbnQlMjBsaWZlc3R5bGV8ZW58MHwwfHx8MTc5Nzc5NzcxOXww&ixlib=rb-4.1.0&q=80&w=1080
-description: "For a scouting trip abroad, compare travel medical and evacuation coverage with expat-plan eligibility before buying."
+description: "Medicare pays nothing abroad in most cases, and Medigap caps at $50,000. For a scouting trip, buy travel medical cover, not an expat plan."
 featured: false
 ---
 
@@ -12,160 +12,147 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
 
-> **THE SHORT ANSWER:** For a temporary scouting trip, start by investigating travel medical insurance that covers the full trip, emergency treatment, and medical evacuation. Expat health insurance may fit only if you are genuinely relocating and meet that plan’s age, residence, and underwriting requirements. Medicare usually does not cover care abroad, apart from rare exceptions, so check your existing coverage before you leave.
+> **THE SHORT ANSWER:** For a scouting trip, buy travel medical insurance with evacuation cover, not an expat plan. ACS Expat, one expat policy, is aimed at people under 65 who are moving abroad. Medicare usually pays nothing abroad, and Medigap pays 80% of emergency care after a $250 deductible, up to $50,000 for life. The catch is that "travel insurance" can mean cancellation cover only, so read the medical and evacuation terms.
 
 ## Retirement Snapshot
 
-A scouting trip can feel like the first chapter of a move abroad. You may be looking at apartments, testing daily routines, and asking whether a place could become home. But for insurance, the distinction matters: are you visiting, or have you actually begun to relocate?
+**Primary decision:** Whether you are visiting or relocating, because that decides which policy type can cover you.
+**Best fit:** Retirees on a trip of a few weeks who want emergency care and evacuation for exact dates and countries.
+**Biggest warning:** Original Medicare usually doesn't cover care outside the U.S., so you pay the full cost in most cases.
+**Healthcare:** Private hospitals such as Clínica Bíblica and Hospital CIMA in Costa Rica run 24-hour emergency departments and take international insurance.
+**Cost:** At home in 2026, the Medicare Part A deductible is $1,736 and the Part B deductible is $283.
 
-**Primary decision:** Choose coverage based on whether this is a temporary visit or an actual move abroad.  
-**Best fit:** A traveler comparing trip-specific medical and evacuation coverage for the exact destination and dates.  
-**Biggest warning:** A policy called “travel insurance” may focus on cancellation rather than foreign medical bills.  
-**Residency:** Expat plans can have residence and eligibility conditions that do not suit a visitor.  
-**Healthcare:** Original Medicare usually does not cover healthcare outside the United States, subject to rare exceptions.  
+## What Travel Medical Insurance Covers on a Scouting Trip
 
-## What travel medical insurance may cover on a scouting trip
+Start with the risk that matters most: an emergency while you are away. Medicare says travel insurance "doesn't necessarily include health coverage," so read the conditions and restrictions before you buy.
 
-A scouting trip is still a trip, even if your days are filled with practical questions: Could I manage here without a car? Where would I buy groceries? What would happen if I needed urgent care before I had decided to move?
+Trip-cancellation cover pays you back if you cancel. It does not pay a foreign hospital. Medical cover and evacuation cover are separate items, so confirm each one is in the policy.
 
-For a temporary overseas stay, begin with the immediate risk: emergency care while you are away. The U.S. Department of State advises Americans traveling abroad to consider travel medical insurance and medical evacuation coverage. Medical evacuation may be a separate purchase or an add-on, so do not assume it appears automatically because a plan uses the word “travel.”
+CBS News reports that Squaremouth suggests $50,000 in emergency medical cover and $100,000 in medical evacuation cover for international trips. CNBC lists one plan, Travelex Ultimate, that can cover up to $250,000 of medical expenses per traveler. Treat these as examples of what to ask for, not as a price quote.
 
-That distinction is easy to miss when you are comparing policies online. Trip-cancellation coverage, for example, usually does not pay medical costs incurred abroad. A useful policy comparison starts with the details that apply to your own plans:
-
-- Every country on your itinerary, including side trips
-- The full departure-to-return period, including possible extensions
+Compare each policy on these points:
+- Every country on your route, including side trips
+- Your full departure and return dates, including an extension
 - Emergency treatment and medical transport
-- Current or pre-existing medical conditions
-- Planned activities and exclusions
-- Deductibles, claims procedures, direct-payment arrangements, and the 24-hour assistance contact
+- Pre-existing conditions
+- Deductible, claims process and the 24-hour assistance number
 
-The product label matters less than the policy wording. Before you buy, make sure the insurer confirms that your actual dates, destination, medical situation, and travel plans fit the coverage you are considering.
+## When Expat Health Insurance Fits, and When It Doesn't
 
-## When expat health insurance may fit—and why eligibility and terms matter
+An expat plan is built for living abroad, not visiting. ACS Expat describes itself as aimed at people under 65 who are moving abroad. Premiums depend on your age, country of residence, family situation and level of cover.
 
-Expat health insurance may belong to the next chapter: living abroad rather than visiting to decide whether you want to live there.
+You can still look at expat plans if you are close to moving. Ask whether cover can start before you have residency, and what age limit applies to you.
 
-One insurer example, ACS Expat, describes its product as intended for people under 65 who are moving abroad for an extended period. Its pricing depends on age, residence country, family circumstances, and the level of coverage selected. That makes it a very different conversation from arranging cover for a short scouting stay.
+Pre-existing conditions are the sharpest question. ACS says it does not cover illnesses and accidents that predate the policy, unless you declared them and the insurer expressly accepted them. A condition you list on the form is not a condition that is covered. Ask for the decision in writing.
 
-Eligibility can change sharply from one plan to another. LUMA Expat Essential, for example, lists qualifying residence in certain Southeast Asian countries for at least 185 days a year, an age ceiling of 70, medical underwriting, and a medical checkup requirement beginning at age 60. Those are terms for that specific product, not rules for all international insurance. Still, they show why you should ask about eligibility before treating an expat policy as a simple upgrade from travel coverage.
+## What Medicare and Medigap Pay Abroad
 
-Pre-existing conditions deserve the most direct question of all. ACS says pre-existing illnesses and accidents are generally excluded unless they are declared and expressly accepted. A condition disclosed on an application is not necessarily a condition covered by the policy. Ask for a written decision on each relevant condition, and keep that response with your policy documents.
+Medicare says it usually doesn't cover health care outside the U.S., with limited exceptions. If your case doesn't fit an exception, you pay the full cost to the provider.
 
-## Medicare and other existing coverage abroad
+Most Medigap plans (C, D, E, F, G, H, I, J, M and N) pay 80% of billed charges for certain emergency care abroad, after a $250 deductible for the year. The lifetime limit is $50,000. Cover applies only if the care begins in the first 60 days of your trip.
 
-Medicare can be the quiet complication in an otherwise well-planned trip. Original Medicare usually does not cover healthcare outside the United States, although Medicare lists rare exceptions. In most situations abroad, Medicare says travelers pay the costs themselves.
+Medicare Advantage plans may cover additional services abroad, but the terms vary. Ask your plan before you fly.
 
-Some Medigap policies may cover emergency care abroad. That does not mean your own policy will pay, and Medicare Advantage plans and private policies have their own terms. Before you book, ask your current insurer for written confirmation of emergency and routine-care coverage for your destination and travel dates.
-
-The U.S. government does not provide insurance or pay medical bills for Americans abroad. A written answer from your insurer is far more useful than an assumption made before departure.
+Medicare drug plans don't cover prescriptions you buy outside the U.S. Bring enough of your medicines for the whole trip.
 
 ## Practical Comparison
 
-### Trip purpose and status
+### Trip purpose
 
-**What the evidence says:**  
-Travel medical coverage is built around travel, while the expat products reviewed describe coverage for people relocating or living abroad. A scouting visit does not automatically meet an expat plan’s eligibility rules.
+**What the evidence says:**
+Travel medical cover is for visitors, and ACS Expat is aimed at people under 65 who are moving abroad.
+**What to check next:**
+Tell each insurer your plan in one sentence, such as "28 days of apartment hunting, then home." Ask if you qualify.
 
-**What to check next:**  
-Describe your trip plainly: temporary scouting visit, immediate move, or something in between. Then ask each insurer whether that status qualifies.
+### Medical and evacuation cover
 
-### Trip duration
+**What the evidence says:**
+Medical and evacuation benefits are separate, and Medicare says travel insurance may not include health coverage.
+**What to check next:**
+Ask for the medical limit, the evacuation limit and who arranges the flight. Compare them with the Squaremouth figures above.
 
-**What the evidence says:**  
-The State Department advises travelers to check that coverage lasts for the full trip. There is no universal maximum length for a scouting trip across policies.
+### Your U.S. coverage
 
-**What to check next:**  
-Get written confirmation that your exact departure and return dates, including any extension, are covered.
+**What the evidence says:**
+Medigap pays 80% after a $250 deductible, with a $50,000 lifetime cap.
+**What to check next:**
+Call your Medigap company and ask for your plan letter's foreign emergency benefit in writing.
 
-### Medical and evacuation benefits
+### Hospital payment abroad
 
-**What the evidence says:**  
-Travel medical and evacuation coverage are distinct protections, and evacuation may be a separate purchase or add-on. Benefits differ by policy.
-
-**What to check next:**  
-Compare emergency-treatment terms, the evacuation destination, assistance availability, exclusions, deductibles, and payment procedures.
-
-### Existing U.S. coverage
-
-**What the evidence says:**  
-Original Medicare usually does not cover care outside the United States except in rare circumstances. Some Medigap policies may provide foreign emergency coverage.
-
-**What to check next:**  
-Review your Medicare, Medigap, Medicare Advantage, or private-plan documents for the destination and dates of your trip.
-
-### Age, residence, and underwriting
-
-**What the evidence says:**  
-The expat products reviewed have different eligibility frameworks, including age, residence, and medical-underwriting conditions.
-
-**What to check next:**  
-Request written quotes and underwriting decisions based on your age, health history, destination, and intended residence status.
+**What the evidence says:**
+Clínica Bíblica says it handles authorizations for national and international insurers. Hospital CIMA says its team is trained for international patients.
+**What to check next:**
+Email the emergency department of each hospital near your base. Ask if they bill your insurer directly or want payment first.
 
 ## The Trade-Off
 
-Travel medical coverage may give you emergency medical and evacuation benefits during a temporary visit. That can be the practical fit when you are still testing a possible new life abroad rather than beginning one.
+**What you may gain:**
+- Emergency and evacuation cover for the exact dates of your trip.
+- No need to qualify for a plan built for movers under 65.
+- A low-commitment test of a place before you move.
 
-An expat policy may offer longer-term health coverage if you are relocating and meet that plan’s requirements. But that is a meaningful “if.” Travel policies may not cover routine care or every pre-existing condition, and trip-cancellation benefits are not the same as medical coverage. Expat products, meanwhile, may be unavailable to visitors or may require specific age, residence, and underwriting qualifications.
-
-The right question is not which label sounds more comprehensive. It is whether the policy will cover you for the life you are actually living on this trip.
+**What you may give up:**
+- Routine care and pre-existing conditions, which travel plans may exclude.
+- Cover that lasts past your trip, which only an expat plan can offer.
+- Medicare payments, which stop at the border in most cases.
 
 ![Travel Insurance or Expat Health Insurance for a Scouting Trip? daily life](https://images.unsplash.com/photo-1530521954074-e64f6810b32d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHx0cmF2ZWwlMjBpbnN1cmFuY2UlMjBoZWFsdGhjYXJlfGVufDB8MHx8fDE3OTc4MDE3NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Define the trip in plain language: a temporary scouting visit, an actual move, or something in between. List every travel date and country.
-2. Ask your current U.S. insurer—and Medicare, Medigap, or Medicare Advantage plan if applicable—for written confirmation of overseas emergency and routine-care coverage.
-3. Request travel-medical quotes using your actual age, destination, dates, and disclosed health conditions.
-4. Compare policy documents for emergency treatment, evacuation, trip-duration limits, exclusions, deductibles, and claims procedures.
-5. If you are considering a genuine move, request an expat-plan quote and ask whether coverage can begin before residence is established.
-6. Ask each insurer to state in writing whether relevant pre-existing conditions are covered, excluded, or accepted with restrictions—and confirm the 24-hour assistance contact and evacuation destination.
-
-A 30-day planning period does not itself authorize a 30-day stay or establish eligibility for a particular insurance policy.
+1. Write your trip in one sentence: countries, dates and whether you might stay.
+2. Call your Medigap or Medicare Advantage plan and ask what it pays for emergency care abroad.
+3. Get three travel medical quotes using your real age, dates and health conditions.
+4. Check each quote for medical limit, evacuation limit, exclusions and the 24-hour phone number.
+5. Ask one expat insurer for a written answer on your age and pre-existing conditions.
+6. Ask a private hospital near your base, such as Clínica Bíblica or Hospital CIMA, if it bills your insurer directly.
 
 ![Travel Insurance or Expat Health Insurance for a Scouting Trip? street scene](https://images.unsplash.com/photo-1718128120413-783e25de9a3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHx0cmF2ZWwlMjBpbnN1cmFuY2UlMjBoZWFsdGhjYXJlfGVufDB8MHx8fDE3OTc4MDE3NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### For a short scouting visit, which insurance should I investigate first?
+### Will Medicare pay for care on my scouting trip?
 
-Investigate travel medical coverage for the exact trip and consider medical evacuation coverage. The suitable policy depends on the destination, trip length, health conditions, and benefits you select. The U.S. Department of State recommends considering both medical and evacuation protection for travel abroad. ([State Department guidance](https://travel.state.gov/en/international-travel/planning/guidance/insurance.html))
+Usually no: Medicare says it generally doesn't cover care outside the U.S., and 2026 Part A and Part B deductibles of $1,736 and $283 apply only at home ([cms.gov](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles))
 
-### Does travel insurance always pay medical bills abroad?
+### How much does Medigap pay abroad?
 
-No. Travel insurance can include several different protections, and trip-cancellation coverage usually does not pay foreign medical bills. Check the policy’s medical benefits, exclusions, evacuation terms, and trip-length limit. ([State Department guidance](https://travel.state.gov/en/international-travel/planning/guidance/insurance.html))
+Most Medigap plans pay 80% of billed emergency charges after a $250 yearly deductible, up to a $50,000 lifetime limit ([medicare.gov](https://www.medicare.gov/media/4541))
 
-### Will Medicare pay for care during my scouting trip?
+### How much medical cover should I buy for a trip abroad?
 
-Original Medicare usually does not cover healthcare outside the United States, although Medicare lists rare exceptions. Some Medigap policies may cover emergency care abroad, so review the terms of your specific coverage before traveling. ([Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s/))
+Squaremouth suggests $50,000 in emergency medical cover and $100,000 in evacuation cover for international trips ([cbsnews.com](https://www.cbsnews.com/news/why-you-need-to-get-medical-insurance-when-traveling-abroad))
 
-### Is expat health insurance automatically suitable for a scouting trip?
+### Can I buy an expat plan for a short scouting trip?
 
-No. The ACS product reviewed is aimed at people under 65 moving abroad for an extended period, not necessarily temporary visitors. Other expat products can have their own age, residence, and underwriting conditions. ([ACS Expat](https://www.acs-ami.com/en/expat-health-insurance/acs-expat/))
+Probably not: ACS Expat is aimed at people under 65 who are moving abroad for an extended period ([acs-ami.com](https://www.acs-ami.com/en/expat-health-insurance/acs-expat/))
 
-### What should I check if I have a pre-existing condition?
+### How high can travel medical limits go?
 
-Disclose the condition and obtain the insurer’s written decision before relying on the policy. ACS says pre-existing illnesses and accidents are generally excluded unless declared and expressly accepted, though terms vary by insurer and product. ([ACS Expat](https://www.acs-ami.com/en/expat-health-insurance/acs-expat/))
+One plan, Travelex Ultimate, covers up to $250,000 of medical expenses per traveler, and IMG offers up to $8 million in lifetime cover on its global plan ([cnbc.com](https://www.cnbc.com/select/how-travel-insurance-can-help-americans-abroad/))
 
-## Check Today’s Information Before You Decide
+## Check Today's Information Before You Decide
 
-- [Medicare.gov: Travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s/)
-- [U.S. Department of State: Travel Insurance](https://travel.state.gov/en/international-travel/planning/guidance/insurance.html)
-- [ACS Expat: International Health Insurance](https://www.acs-ami.com/en/expat-health-insurance/acs-expat/)
-- [LUMA: Expat Essential](https://www.lumahealth.com/health-insurance-plans/expat-essential/)
+Plans, limits and prices change. Before you buy, get a dated written quote and the full policy wording. Ask your Medigap company for your plan's foreign emergency rules. We could not read the State Department's travel insurance page, so it is not cited here.
 
 ## Sources & Verification
 
-- [U.S. Department of State: Travel Insurance](https://travel.state.gov/en/international-travel/planning/guidance/insurance.html) — travel medical, evacuation, trip-cancellation distinctions, and policy checks for Americans traveling abroad.
-- [Medicare.gov: Travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s/) — Medicare’s usual limits on foreign healthcare coverage, rare exceptions, and Medigap emergency-care note.
-- [ACS Expat: International Health Insurance](https://www.acs-ami.com/en/expat-health-insurance/acs-expat/) — product audience, individualized pricing factors, and pre-existing-condition terms for one expat policy.
-- [LUMA: Expat Essential](https://www.lumahealth.com/health-insurance-plans/expat-essential/) — product-specific residence, age, medical-checkup, and underwriting conditions.
+- [Medicare.gov fact sheet: Medicare Coverage Outside the United States](https://www.medicare.gov/media/4541): Medigap foreign emergency rules and limits.
+- [Medicare.gov: Travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.): Medicare's usual limits abroad.
+- [CMS: 2026 Medicare Parts A and B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles): $1,736 and $283 deductibles.
+- [ACS Expat](https://www.acs-ami.com/en/expat-health-insurance/acs-expat/): audience and pre-existing condition terms.
+- [CBS News](https://www.cbsnews.com/news/why-you-need-to-get-medical-insurance-when-traveling-abroad): Squaremouth suggested limits.
+- [CNBC](https://www.cnbc.com/select/how-travel-insurance-can-help-americans-abroad/): example plan limits.
+- [Clínica Bíblica](https://www.clinicabiblica.com/en/services/24-7-services/emergency): 24-hour emergency and insurance handling.
+- [Hospital CIMA](https://www.hospitalcima.com/en/): international patient services.
 
-Information checked: December 20, 2026
+Information checked: December 21, 2026
 
 ## Related Golden Horizons Guides
 
 - [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
 - [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
 - [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
 
@@ -175,6 +162,6 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 ## Final Verdict
 
-**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY HEALTHCARE**
+For a scouting trip, travel medical insurance with evacuation cover is the place to start, and an expat plan can wait until you are moving. Check what your Medigap plan pays, get written answers on pre-existing conditions, and confirm the policy covers your exact dates.
 
-For a temporary scouting trip, travel medical and evacuation coverage is an appropriate place to begin investigating. An expat policy may enter the picture only when the trip becomes a genuine relocation and you meet its specific requirements. If your plans are still exploratory, test the destination with coverage meant for a traveler—and read every policy detail as carefully as you would a lease.
+**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY HEALTHCARE**
