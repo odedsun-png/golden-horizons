@@ -3,8 +3,8 @@ title: "What a Few Common Generic Drugs Cost at One Mexican Pharmacy"
 category: Healthcare
 slug: prescription-drug-prices-mexico-vs-us
 date: 2026-12-20
-image: https://images.unsplash.com/photo-1668844524956-3f11b984bfbf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNZXhpY28lMjBjb2FzdHxlbnwwfDB8fHwxNzk3Nzk3MzI2fDA&ixlib=rb-4.1.0&q=80&w=1080
-description: "A careful look at selected Mexican online drug listings, why they cannot answer a broad U.S.-Mexico price question, and what to verify."
+image: "https://images.unsplash.com/photo-1668844524956-3f11b984bfbf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNZXhpY28lMjBjb2FzdHxlbnwwfDB8fHwxNzk3Nzk3MzI2fDA&ixlib=rb-4.1.0&q=80&w=1080"
+description: "Four common generics priced per tablet at one Mexican pharmacy chain against U.S. discount-coupon prices, plus the import, prescription, and brand checks."
 featured: false
 ---
 
@@ -12,159 +12,142 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
 
-A prescription can look remarkably inexpensive on a screen—until you notice that the package is different, the price is online-only, or your U.S. comparison uses a coupon for three times as many tablets. That is the real story behind the listings below.
-
-> **THE SHORT ANSWER:** Selected Farmacias del Ahorro online listings show low-looking prices for a few generic medicines, but they do not support a 10-drug Mexico-versus-U.S. comparison. The listings are online-only offers from one seller, may vary by availability and branch, and must be matched by drug, dose, quantity, and price basis before they mean much for your prescription costs.
+> **THE SHORT ANSWER:** For common generics, Mexico isn't automatically cheaper. Per tablet, U.S. discount-coupon prices beat one Mexican chain's online prices on metformin, atorvastatin, and losartan, and only levothyroxine was cheaper in Mexico. The listings are online-only, one chain's offers, and the U.S. figures are coupon averages, so match your exact drug, dose, and quantity before relying on either.
 
 ## Retirement Snapshot
 
-**Primary decision:** Whether an online Mexican pharmacy listing offers a meaningful saving for your exact prescription.  
-**Best fit:** Readers comparing one specific medicine after matching the active ingredient, strength, formulation, quantity, and payment basis.  
-**Biggest warning:** An online offer from one Mexican seller is not a branch quote, a national average, or proof of what you would pay in the United States.  
-**Healthcare:** Pharmacy prices do not include clinician visits, tests, insurance, delivery, travel, or advice about whether a medicine is appropriate for you.  
+**Primary decision:** Whether a Mexican pharmacy price beats your U.S. price for your exact prescription.  
+**Best fit:** Readers comparing one medicine at a time, with strength, quantity, and payment basis matched.  
+**Biggest warning:** Generics are already cheap in the U.S. with coupons, so the savings from Mexico can be zero or negative.  
+**Healthcare:** Pharmacy prices exclude clinician visits, tests, insurance, delivery, and travel.  
 
-## What Selected Mexican Online Listings Show
+## What the Matched Prices Show
 
-Farmacias del Ahorro’s listings are a useful starting point, not a finished answer. The chain describes these as online-tool prices, and says availability can vary and branch pricing may differ by geographic zone. A price that looks appealing at home still needs to survive the practical test: Is your exact product available, at that price, where you plan to buy it?
+Farmacias del Ahorro's own-brand listings are online-only prices that include tax, with availability and branch prices that may differ. Converted at Banco de México's December 18, 2026 rate of MXN 20.0927 per dollar, they compare with GoodRx's coupon prices as follows:
 
-Using Banco de México’s December 18, 2026 reference rate of MXN 20.0927 per USD 1, the listed prices work out to approximately:
+| Drug | Mexico (online) | Per tablet | U.S. (GoodRx coupon) | Per tablet |
+|---|---|---|---|---|
+| Metformin 1,000 mg | 40 tablets, $5.77 | $0.144 | 180 tablets, $13.53 | $0.075 |
+| Atorvastatin 20 mg | 30 tablets, $13.29 | $0.443 | 90 tablets, $10.29 | $0.114 |
+| Losartan 50 mg | 30 tablets, $9.61 | $0.320 | 30 tablets, $7.30 | $0.243 |
+| Levothyroxine 100 mcg | 100 tablets, $6.07 | $0.061 | 90 tablets, $10.00 | $0.111 |
 
-- **Metformin, 1,000 mg, 40 tablets:** about **$5.77**
-- **Atorvastatin, 20 mg, 30 tablets, own-brand:** about **$13.29**
-- **Losartan, 50 mg, 30 tablets:** about **$9.61**
-- **Levothyroxine, 100 mcg, 100 tablets:** about **$6.07**
+For a month of once-daily dosing, that works out to about $13.29 against $3.43 for atorvastatin, $9.61 against $7.30 for losartan, and $1.82 against $3.33 for levothyroxine. For metformin at two tablets a day, a 60-tablet month is about $8.66 in Mexico against $4.51 in the U.S. Atorvastatin is the clearest case: Mexico's 60-tablet box ($18.07, or $0.301 a tablet) is still about 2.6 times the U.S. coupon price per tablet.
 
-These are approximate USD equivalents based on an official reference rate, not a customer exchange rate. They do not include exchange fees or spreads.
+The U.S. figures are GoodRx averages, not quotes from a specific pharmacy, and they don't reflect insurance copays. The coupon pages were last updated between December 9 and December 20, 2026.
 
-The most revealing contrast is within one medicine. Farmacias del Ahorro listed its own-brand atorvastatin, 20 mg and 30 tablets, at about **$13.29**; branded Lipitor in the same strength and quantity was listed at about **$74.41**. That gap shows how much brand and package choice can affect a displayed price. It does not tell you which product is suitable for you, whether the products are interchangeable for your treatment, or what a U.S. pharmacy would charge.
+## Brand Versus Generic
 
-The lesson is simple: before comparing countries, compare the medicine itself—tablet for tablet, dose for dose, and price type for price type.
+The widest gap on the Mexican chain's own site is within one medicine. Lipitor 20 mg, 30 tablets, was listed at MXN 1,495, about $74.41, while the chain's own-brand atorvastatin at the same strength and count was about $13.29, roughly one-fifth the price. That shows how much brand choice affects a price. It doesn't tell you whether the products are interchangeable for your treatment.
 
-## Why U.S. and Mexico Prices Need Exact Matching
+## Prescription, Import, and Quality Checks
 
-The comparison becomes slippery when the details stop lining up. A 30-tablet package and a 90-tablet package may carry the same drug name and strength, but they are not the same purchase.
+- **Prescription field.** The four generic listings show "requires prescription: no," but that is a seller-page field, not a general legal answer.
+- **Importing to the U.S.** The FDA says importing drugs for personal use is illegal in most circumstances. It may use discretion, generally for up to a three-month supply with an affirmation of personal use and either a U.S. doctor's details or proof of continuing treatment started abroad.
+- **Insurance.** Medicare and Medicaid don't pay for care or bills abroad, so a Mexican purchase would be cash.
+- **Thyroid medicine.** Changing a levothyroxine brand or manufacturer is something to discuss with your prescriber first.
 
-GoodRx displayed a **$10.29** coupon price for atorvastatin 20 mg, 90 tablets, last updated December 16, 2026. At first glance, that can seem to undercut the Mexican own-brand listing. But the U.S. example covers three times as many tablets, uses a coupon, and is not a quote from a particular pharmacy. GoodRx notes that its retail figures are averages rather than prices at a specific location.
-
-For a comparison that can actually guide a decision, line up:
-
-- The same active ingredient and formulation
-- The same strength
-- The same tablet count, or the same documented treatment duration
-- The same brand or manufacturer category, where relevant
-- The same date and pharmacy location
-- The same payment basis: cash, coupon, insured copay, or online offer
-
-That may sound meticulous. It is also the difference between a useful price check and a misleading bargain.
-
-## Prescription and Travel Checks Before You Act
-
-A product page can show what a seller listed online. It cannot tell you whether the medicine is right for you, whether a substitution is appropriate, whether your prescription will be accepted, or whether you can carry a particular quantity across a border.
-
-Before changing a medicine, dose, formulation, or pharmacy, speak with the clinician who prescribes it and with a pharmacist. Before travel, check current rules for the specific drug and quantity with the relevant U.S. and Mexican authorities.
+Before changing a medicine, dose, or pharmacy, speak with the clinician who prescribes it and with a pharmacist.
 
 ## Practical Comparison
 
-### Match the strength and quantity first
+### Match strength and quantity first
+**What the evidence says:**  
+Mexican boxes hold 30, 40, or 100 tablets, and the U.S. coupon quantities are 30, 90, or 180.  
+**What to check next:**  
+Compare price per tablet or per month of your actual dose.
 
-The Mexican listings specify strengths and tablet counts. The cited U.S. atorvastatin example is for 90 tablets, while the Mexican own-brand package contains 30.
+### Treat the price basis as part of the price
+**What the evidence says:**  
+The Mexican figures are online offers, and the U.S. figures are coupon averages.  
+**What to check next:**  
+Record cash, coupon, insured copay, or online-only beside each quote, with the date and location.
 
-Write down your prescribed strength, formulation, and quantity before requesting prices. If package sizes differ, ask for the same treatment duration rather than relying on the sticker price alone.
+### Confirm availability and delivery
+**What the evidence says:**  
+Prices and stock may differ by branch and zone.  
+**What to check next:**  
+Confirm the checkout price and delivery terms for your address before relying on a listing.
 
-### Treat brand and formulation as part of the price
-
-Farmacias del Ahorro lists both own-brand atorvastatin and branded Lipitor at sharply different online prices. That is a reminder to match the active ingredient, formulation, and brand or manufacturer category before drawing conclusions.
-
-Ask your prescribing clinician whether a change in brand, manufacturer, or formulation is appropriate for your treatment.
-
-### Know what kind of price you are seeing
-
-The Mexican figures are online seller offers. The GoodRx figure is a coupon price, while its retail figures are averages rather than a quote from a particular pharmacy.
-
-Keep a short note beside every price: cash, coupon, insured copay, or online-only. Add the date and the pharmacy location. That small habit can prevent a very expensive misunderstanding.
-
-### Confirm availability where you will buy
-
-Farmacias del Ahorro says online prices may differ from branch prices and products are subject to availability. GoodRx also cautions that its displayed retail figures do not represent a specific pharmacy location.
-
-Confirm stock and the checkout price at the actual pharmacy before you rely on a listing for an ongoing medication.
-
-### Keep treatment and travel questions separate from price
-
-A product listing does not determine whether a medication suits your health needs, whether a prescription will be required in your circumstances, or whether a supply can cross a border.
-
-Talk through continuity of treatment with your clinician and pharmacist. Then check current requirements for your specific medicine and quantity before you travel.
+### Keep treatment and travel questions separate
+**What the evidence says:**  
+Import rules limit what you can bring back, and Medicare won't pay abroad.  
+**What to check next:**  
+Ask your clinician and pharmacist about refills and continuity before you travel.
 
 ## The Trade-Off
 
-The appeal is easy to understand: a few current online listings give you real strengths, package sizes, and prices to begin with. They also show that own-brand and branded versions of the same medicine can sit far apart on the same seller’s website.
+**What you may gain:**  
+- A possible saving on a drug where the U.S. coupon price is higher, such as levothyroxine here.  
+- Options for tablets you can buy without insurance.  
+- A way to compare brand and own-brand prices.  
 
-What you do not get is a dependable answer about savings across 10 prescriptions—or across Mexico and the United States. Branch prices, stock, coupon terms, insurance costs, and travel eligibility can all change the result. The screen price is the opening question, not the conclusion.
+**What you may give up:**  
+- A lower price on most common generics, which are cheap with U.S. coupons.  
+- Insurance coverage for the purchase.  
+- Easy importation of what you buy.  
 
 ![Mexico pharmacy daily life](https://images.unsplash.com/photo-1772065730565-7897438f232f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxNZXhpY28lMjBwaGFybWFjeSUyMHN0cmVldHxlbnwwfDB8fHwxNzk3Nzk3MzI3fDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Make a list of every prescribed active ingredient, strength, formulation, and quantity you use.
-2. Ask your prescribing clinician whether any generic, brand, or formulation substitution would be appropriate for you.
-3. Check the Farmacias del Ahorro listing and checkout price for your exact presentation, remembering that its online prices may differ from branch prices.
-4. Ask both a Mexican pharmacy and a U.S. pharmacy for dated prices on the same strength and quantity.
-5. Mark each quote clearly as cash, coupon, insured copay, or online-only so you do not compare unlike prices.
-6. Confirm that the product is in stock and ask whether the pharmacy requires a prescription; do not treat a seller-page field as a general legal answer.
-7. Before travel, ask your U.S. prescriber and pharmacist about refill timing, storage, continuity of treatment, and the specific medication you plan to carry.
-8. Check current U.S. and Mexican rules for the exact drug and quantity before carrying medication across the border.
+1. List every medicine you take with its active ingredient, strength, formulation, and monthly quantity.
+2. Ask your prescriber whether any brand, manufacturer, or formulation change would be appropriate.
+3. Get a dated U.S. cash, coupon, and insured-copay quote for each medicine.
+4. Check the Mexican listing and checkout price for the exact presentation, including delivery to your address.
+5. Convert each price to a cost per tablet or per month of your dose, and compare like with like.
+6. Confirm stock and prescription rules at the pharmacy where you would buy.
+7. Before travel, ask your prescriber and pharmacist about refills and continuity.
+8. Check the FDA's personal-importation rules and Mexico's rules for your drug and quantity.
 
 ![Mexico pharmacy street scene](https://images.unsplash.com/photo-1785294476332-642cbb69e90d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwzfHxjb2FzdHxlbnwwfDB8fHwxNzk3Nzk3MzI4fDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### Are 10 common prescriptions cheaper in Mexico?
+### Are common prescriptions cheaper in Mexico?
 
-Do not assume so from these examples. Only a few online Mexican listings from one seller are included here, without a matched 10-drug set of U.S. prices using the same quantities and payment terms. ([Farmacias del Ahorro product information](https://www.fahorro.com/informacion-productos-contenidos); [GoodRx atorvastatin](https://www.goodrx.com/atorvastatin?dosage=20mg&form=tablet&quantity=90))
+Not on these four generics. Per tablet, U.S. coupon prices were lower for metformin, atorvastatin, and losartan, and only levothyroxine was cheaper in Mexico. [GoodRx: atorvastatin](https://www.goodrx.com/atorvastatin?dosage=20mg&form=tablet&quantity=90)
 
 ### What did the Mexican pharmacy list metformin for?
 
-Farmacias del Ahorro listed metformin 1,000 mg, 40 tablets, at approximately $5.77 using the December 18, 2026 Banco de México reference rate. The offer is online-only, and availability and branch pricing may vary. ([Farmacias del Ahorro metformin listing](https://www.fahorro.com/metformina-1000-mg-40-tabletas-marca-del-ahorro.html); [Banco de México FIX table](https://www.banxico.org.mx/SieInternet/consultarCuadroAnalitico?idCuadro=CA126&locale=es&sector=-1))
+Metformin 1,000 mg, 40 tablets, was MXN 116, about $5.77 at the December 18 reference rate. It is an online-only price, and availability may vary. [Farmacias del Ahorro: metformin](https://www.fahorro.com/metformina-1000-mg-40-tabletas-marca-del-ahorro.html)
 
-### Does the U.S. atorvastatin price compare directly with the Mexican one?
+### How does the U.S. atorvastatin price compare?
 
-No. The GoodRx example was atorvastatin 20 mg in a 90-tablet quantity, while the Mexican own-brand listing was for 30 tablets. The U.S. figure was also a coupon price, not an insured copay or a directly matched pharmacy quote. ([GoodRx atorvastatin](https://www.goodrx.com/atorvastatin?dosage=20mg&form=tablet&quantity=90); [Farmacias del Ahorro atorvastatin listing](https://www.fahorro.com/atorvastatina-20-mg-oral-30-tabletas-marca-del-ahorro.html))
+GoodRx's coupon price is $10.29 for 90 tablets of 20 mg, about $0.114 a tablet, against about $0.443 for the Mexican 30-tablet own-brand box. It is a coupon average, not a pharmacy quote. [Farmacias del Ahorro: atorvastatin](https://www.fahorro.com/atorvastatina-20-mg-oral-30-tabletas-marca-del-ahorro.html)
 
-### Does a low pharmacy listing mean a prescription is medically suitable?
+### Can I bring medicine from Mexico into the U.S.?
 
-No. A listed product and price do not assess your health, diagnosis, treatment plan, or whether a different manufacturer or formulation is suitable. Speak with the clinician who prescribes the medicine before making changes. ([Farmacias del Ahorro product information](https://www.fahorro.com/informacion-productos-contenidos))
+The FDA says importing drugs for personal use is illegal in most circumstances. It may exercise discretion, generally for up to a three-month supply with documentation. [FDA: personal importation](https://www.fda.gov/industry/import-basics/personal-importation)
 
-### Does a price listing show that a U.S. retiree can obtain or bring the drug?
+### Does a low listing mean the medicine suits me?
 
-No. A listing does not settle prescription rules, import conditions, insurance coverage, or Medicare payment. Confirm the exact medication, quantity, and circumstances with your clinician, pharmacist, and relevant authorities before travel.
+No. A price doesn't assess your diagnosis, treatment plan, or whether a different manufacturer or formulation is suitable. Speak with your prescriber first. [Farmacias del Ahorro: product information](https://www.fahorro.com/informacion-productos-contenidos)
 
 ## Check Today's Information Before You Decide
 
-- [Farmacias del Ahorro product and pricing information](https://www.fahorro.com/informacion-productos-contenidos)
-- [Farmacias del Ahorro atorvastatin 20 mg, 30 tablets](https://www.fahorro.com/atorvastatina-20-mg-oral-30-tabletas-marca-del-ahorro.html)
-- [GoodRx atorvastatin price page](https://www.goodrx.com/atorvastatin?dosage=20mg&form=tablet&quantity=90)
-- [Banco de México FIX exchange-rate table](https://www.banxico.org.mx/SieInternet/consultarCuadroAnalitico?idCuadro=CA126&locale=es&sector=-1)
-- [U.S. Department of State Mexico Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html)
+- [Farmacias del Ahorro: product and pricing information](https://www.fahorro.com/informacion-productos-contenidos)
+- [GoodRx: atorvastatin](https://www.goodrx.com/atorvastatin?dosage=20mg&form=tablet&quantity=90)
+- [Banco de México: exchange rates](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=en)
+- [FDA: personal importation](https://www.fda.gov/industry/import-basics/personal-importation)
+- [U.S. Department of State: Mexico advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html)
 
 ## Sources & Verification
 
-- [Farmacias del Ahorro, metformin 1,000 mg, 40 tablets](https://www.fahorro.com/metformina-1000-mg-40-tabletas-marca-del-ahorro.html) — supports the online listing for metformin and its availability and online-price limitations.
-- [Farmacias del Ahorro, atorvastatin 20 mg, 30 tablets](https://www.fahorro.com/atorvastatina-20-mg-oral-30-tabletas-marca-del-ahorro.html) — supports the own-brand atorvastatin online listing.
-- [Farmacias del Ahorro, losartan 50 mg, 30 tablets](https://www.fahorro.com/losartan-50-mg-oral-30-tabs-marca-del-ahorro.html) — supports the online losartan listing.
-- [Farmacias del Ahorro, levothyroxine 100 mcg, 100 tablets](https://www.fahorro.com/levotiroxina-100-mcg-oral-100-tabletas-marca-del-ahorro.html) — supports the online levothyroxine listing.
-- [Farmacias del Ahorro, Lipitor 20 mg, 30 tablets](https://www.fahorro.com/lipitor-20-mg-con-30-tabs.html) — supports the branded Lipitor online listing.
-- [Farmacias del Ahorro, product and pricing information](https://www.fahorro.com/informacion-productos-contenidos) — supports the online-only pricing, geographic variation, and availability limitations.
-- [GoodRx, atorvastatin price page](https://www.goodrx.com/atorvastatin?dosage=20mg&form=tablet&quantity=90) — supports the cited U.S. coupon example and its price-basis limitations.
-- [Banco de México, SIE exchange-rate table](https://www.banxico.org.mx/SieInternet/consultarCuadroAnalitico?idCuadro=CA126&locale=es&sector=-1) — supports the December 18, 2026 FIX reference rate used for approximate USD equivalents.
+- [Farmacias del Ahorro: metformin](https://www.fahorro.com/metformina-1000-mg-40-tabletas-marca-del-ahorro.html), [atorvastatin](https://www.fahorro.com/atorvastatina-20-mg-oral-30-tabletas-marca-del-ahorro.html), [losartan](https://www.fahorro.com/losartan-50-mg-oral-30-tabs-marca-del-ahorro.html), [levothyroxine](https://www.fahorro.com/levotiroxina-100-mcg-oral-100-tabletas-marca-del-ahorro.html), and [Lipitor](https://www.fahorro.com/lipitor-20-mg-con-30-tabs.html) — online-only prices and the prescription field.
+- [Farmacias del Ahorro: product information](https://www.fahorro.com/informacion-productos-contenidos) — prices include tax and branch prices may differ.
+- [GoodRx: atorvastatin](https://www.goodrx.com/atorvastatin?dosage=20mg&form=tablet&quantity=90), [metformin](https://www.goodrx.com/metformin), [losartan](https://www.goodrx.com/losartan?dosage=50mg&form=tablet&quantity=30), and [levothyroxine](https://www.goodrx.com/levothyroxine) — U.S. coupon prices (updated December 9 to 20, 2026).
+- [Banco de México: exchange rates](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=en) — FIX of 20.0927 on December 18, 2026.
+- [FDA: personal importation](https://www.fda.gov/industry/import-basics/personal-importation) — the rules for bringing drugs into the U.S.
 
 Information checked: December 20, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
@@ -174,4 +157,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY HEALTHCARE**
 
-The selected Mexican online listings are a sensible starting point when you are checking one prescription at a time, particularly when an own-brand option is available. But a low number on a screen is only the first line of the calculation. Match the medicine exactly, confirm the actual purchase terms, and let continuity of treatment—not the apparent bargain—guide the decision.
+A Mexican pharmacy price is worth checking, but for common generics it isn't a reliable saving, because U.S. discount-coupon prices are already low. Compare per tablet, match the dose and quantity, and let continuity of treatment, not the apparent bargain, guide the decision.
