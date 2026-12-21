@@ -125,7 +125,7 @@ Prices and advisory levels change. Before you book, get a dated written quote an
 - [Sidecar Health](https://cost.sidecarhealth.com/c/diagnostic-colonoscopy-cost): U.S. state cash averages (undated).
 - [Medicare.gov colonoscopies](https://www.medicare.gov/coverage/colonoscopies) and [Medicare.gov travel](https://www.medicare.gov/coverage/travel-outside-the-u.s.): screening cost, polyp coinsurance, coverage outside the U.S.
 - [CMS](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles): 2026 Part B deductible of $283 and Part A deductible of $1,736.
-- [State Department data feed](https://cadataapi.state.gov/api/TravelAdvisories): Mexico Level 2, updated May 28, 2026.
+- State Department advisory data feed: Mexico Level 2, updated May 28, 2026 (cadataapi.state.gov/api/TravelAdvisories).
 
 Information checked: December 21, 2026
 
