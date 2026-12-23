@@ -3,8 +3,8 @@ title: "What Rent Listings Show About Progreso, Mexico"
 category: Cost
 slug: what-1900-mo-progreso-mexico
 date: 2026-12-20
-image: https://images.unsplash.com/photo-1707738610342-accbdd20fbcf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxQcm9ncmVzbyUyME1leGljbyUyMGNvYXN0fGVufDB8MHx8fDE3OTc3OTc5MDl8MA&ixlib=rb-4.1.0&q=80&w=1080
-description: "Progreso rent listings offer a useful starting point, but missing food, utility, and transport costs prevent a full $1,900 test."
+image: "https://images.unsplash.com/photo-1707738610342-accbdd20fbcf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxQcm9ncmVzbyUyME1leGljbyUyMGNvYXN0fGVufDB8MHx8fDE3OTc3OTc5MDl8MA&ixlib=rb-4.1.0&q=80&w=1080"
+description: "What $1,900 a month buys a retiree in Progreso, Mexico: one-bedroom rent, everyday costs, a typical day, and why the residency income test is the real hurdle."
 featured: false
 ---
 
@@ -12,166 +12,168 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY COSTS
 
-> **THE SHORT ANSWER:** Progreso’s December 2026 rental listings put the median advertised one-bedroom at about $747 per month using a December 18 central-bank reference rate. That is a useful housing clue, not a complete answer to whether $1,900 works: reliable local monthly figures for groceries, utilities, and transportation are still missing.
+> **THE SHORT ANSWER:** On $1,900 a month, a single retiree's everyday costs in Progreso come to roughly $1,190 to $1,610, leaving about $290 to $710. Rent starts near $747 for a one-bedroom at the December 18 rate. The catch is paperwork: Mexico's temporary-residency income test is far above $1,900, so this is a long-stay visitor budget, not a residency plan.
 
 ## Retirement Snapshot
 
-A one-bedroom apartment is where a Progreso budget begins—and where the available numbers stop. The December 2026 listing sample offers a real starting point for housing, but it cannot tell you what a full month of groceries, electricity, internet, transportation, and ordinary life will cost.
+**Primary decision:** Whether you're comfortable living on a visitor's permission, since $1,900 doesn't meet Mexico's residency income test.  
+**Best fit:** A retiree who wants a Gulf-coast town 30 to 60 minutes from Mérida's hospitals and shops and will compare real leases first.  
+**Biggest warning:** Landlords often want proof of income at about three times the rent, and temporary residency needs far more than $1,900 a month.  
+**Planning-budget lens:** $1,900 is about MXN 38,176 at Banco de México's December 18, 2026 rate of 20.0927 pesos per dollar.  
+**Housing / daily life:** The median one-bedroom ask is MXN 15,000, about $747, and the two-bedroom median is MXN 21,000, about $1,045.  
+**Estimated core monthly spend:** About $1,193 in the base case and about $1,608 in the higher case.  
+**Remaining buffer vs the $1,900 budget:** About $707 in the base case and about $292 in the higher case.  
+**How your money compares to the US:** A $747 one-bedroom is $461 to $779 below a typical U.S. one-bedroom.  
+**Income requirement:** About MXN 79,771 a month for temporary residency, roughly $4,400 to $4,600 on consulate sheets.  
+**Safety:** Mexico is Level 2 overall, and Yucatán is Level 1.
 
-**Primary decision:** Is the housing picture solid enough to justify a personal, on-the-ground test of a $1,900 monthly plan?  
-**Best fit:** Someone comfortable treating advertised rent as a lead, then building a real budget from current lease terms, bills, and shopping receipts.  
-**Biggest warning:** There are no dependable local monthly totals for groceries, utilities, internet, or transportation. Any claimed leftover amount would be guesswork.  
-**Planning-budget lens:** The advertised one-bedroom median is approximately $747 monthly at the December 18, 2026 reference rate. Exchange fees and card or transfer spreads are not included.  
-**Housing / daily life:** The sample covers 17 one-bedroom advertisements, not signed leases.  
-**Safety:** The U.S. State Department’s May 29, 2026 advisory lists Yucatán at Level 1, while Mexico overall is Level 2. That is state-level guidance, not a Progreso-specific guarantee.
+## The Road to the Coast
 
-**Estimated core monthly spend:** Not verified; groceries, utilities, internet, transportation, and other core categories do not have dependable local monthly figures.  
-**Remaining buffer vs the $1,900 budget:** Not verified; no complete monthly total can be calculated.  
-**How your money compares to the US:** No U.S. comparison is included.  
-**Income requirement:** Not applicable to this cost question; a monthly spending budget does not establish immigration eligibility.
+Progreso sits on the Gulf, a town of about 66,000 people, with the Mérida airport about 40 km away in a straight line. The shoreline runs through Progreso de Castro Centro, Chelem, Chuburna Puerto, and Chicxulub Puerto, each with its own price tag. Guides describe it as a hot, low-lying coast, with Mérida's hospitals and shops 30 to 60 minutes inland. That makes it a place to rent for a season before you commit to a year.
 
-## The Rent Number Is Useful—If You Treat It as a Starting Point
+## The $1,900 Monthly Test
 
-The most useful Progreso number is not a complete retirement budget. It is a housing clue: Aptologia’s December 2026 sample of 17 one-bedroom rental ads reported a median monthly asking rent equivalent to about **$747** at the December 18 Banco de México reference rate.
+Prices come from Aptologia's December 2026 rental listings (updated December 22) and Numbeo's Mérida page (December 2026). Mérida is the nearest city with a full price page, so non-rent costs are a stand-in. Everything is converted at 20.0927 pesos per dollar.
 
-That deserves attention, but also restraint. These are advertisements, not completed leases, and they do not provide a one-bedroom breakdown by neighborhood. Progreso de Castro Centro and Chicxulub Puerto both appear in the listing data, yet neither comes with a verified one-bedroom figure that lets you compare the areas cleanly.
+**Headline budget:** $1,900 a month (about MXN 38,176)  
+**1-bedroom long-term rent:** $747 (MXN 15,000 median), $1,045 for a two-bedroom (MXN 21,000 median)  
+**Groceries / basic food:** $122 in the base case (MXN 2,444, a fixed basket and a floor), $182 in the higher case  
+**Utilities + internet + mobile:** $134 in the base case ($92 utilities for 85 square meters, $27 internet, $15 mobile), $191 in the higher case with air conditioning  
+**Local transportation:** $24 (assumption: 40 local rides at MXN 12)  
+**Dining / everyday extras:** $166 (assumption: 12 casual meals at MXN 224.50 and 8 cappuccinos at MXN 79)  
+**Estimated core monthly spend:** $1,193 base case, $1,608 higher case  
+**Remaining buffer versus the headline budget:** $707 base case, $292 higher case  
+**Income requirement:** About $4,400 to $4,600 a month for temporary residency  
+**Evidence confidence:** LOW  
+**GH Budget Read:** COULD WORK  
 
-One older listing shows why the fine print matters. A furnished two-bedroom apartment was advertised in May 2026 at roughly **$1,045 per month**, with water, internet, and maintenance included. It is now marked rented, so it is neither a current offer nor a one-bedroom benchmark. Still, it points to the question that matters most when you inquire about a home: what comes with the rent besides the walls?
+The basket is hypothetical but identical to the one in our other comparisons: 8 liters of milk, 8 loaves of bread, 2 kg of rice, 24 eggs, 0.5 kg of cheese, 4 kg of chicken, 1 kg of beef, 3 kg each of apples, bananas, tomatoes, and potatoes, 2 kg of onions, and 4 heads of lettuce. It leaves out oil, coffee, fish, drinks, and snacks. For scale, a guide citing INEGI puts a basic food basket for one person at about MXN 2,590 in September 2026, close to this floor. The higher case uses the two-bedroom rent, the top of Numbeo's utilities range (MXN 3,000), and groceries multiplied by 1.5.
 
-Ask for fresh written offers. Confirm the lease term, furnishings, deposits, and every included bill. The rental figure may fit your plan; the terms decide whether it actually does.
+Another guide prices one adult in Progreso at a restaurant-oriented lifestyle, with a MXN 18,000 house on a one-year lease, at about $1,592, close to the higher case. Cars, private insurance, and tax aren't included.
 
-## Why $1,900 Still Cannot Be Called a Complete Progreso Budget
+## How Your Money Compares to the US
 
-Rent is only one part of the picture.
+**How your money compares to the US:** A $747 one-bedroom is $461 to $779 below the U.S. one-bedroom median of $1,208 (Apartment List, November 2026) to $1,526 (Zumper, November 2026). That is about 38% to 51% lower. The indexes measure differently, so treat this as direction, not a precise gap.
 
-There is no dependable Progreso-specific monthly estimate for groceries. There is also no comparable monthly range for utilities and internet, or a verified local transportation fare or pass. Without those pieces, there is no additive total to put against a $1,900 budget and no honest way to call anything left over a cushion.
+## A Typical Day in Progreso
 
-The missing costs are also the ones that change most from one household to another. Electricity depends on the property and air-conditioning use. Water, internet, and maintenance may be included in one lease and billed separately in another. Transportation needs depend on where you live and how you handle everyday errands.
+Picture a Tuesday: a casual lunch at MXN 224.50, a cappuccino at MXN 79, two local rides at MXN 12, and about MXN 81 of groceries. That adds up to about $20 before rent and utilities. The prices are Mérida averages, not quotes from a Progreso café, so Progreso's own prices may differ.
 
-Health insurance and care, taxes, flights, deposits, furnishings, emergency savings, residency expenses, and exchange-rate variation remain outside this cost picture as well. A budget needs more than an appealing rent number; it needs the unglamorous costs that show up every month.
+## What the Rent Listings Show
 
-## A Coffee Stop Offers a Small Glimpse of Daily Prices
+- **MXN 15,000 (about $747):** The one-bedroom median across about 17 ads. Half of one-bedroom ads fall between MXN 9,375 and 18,000, or about $467 to $896. One example is a 76-square-meter one-bedroom in 23 de Noviembre at MXN 15,000.
+- **MXN 21,000 (about $1,045):** The median for 75 two-bedroom ads, with half between MXN 17,500 and 28,000.
+- **By neighborhood, all home types:** Progreso de Castro Centro MXN 22,000, Chelem MXN 23,000, Ismael García MXN 27,500, and Chicxulub Puerto MXN 30,000.
+- **Nearby houses:** Houses in Chelem and Chicxulub Puerto start around MXN 13,800 to 17,000 in Aptologia's nearby-ads list.
 
-A few direct menu prices make Progreso feel less abstract, though they do not add up to a food budget. At Café Croissant on the Malecón Internacional, coffee is listed from about **$2.24** and a croissant at about **$1.99**, using the December 18 reference rate. At Paraíso Café on Calle 27, an Americano is listed at about **$1.49** and bottled water at about **$0.75**.
+Aptologia counts 236 live ads with an overall median of MXN 28,000, mostly houses. Asking prices aren't signed leases, and furnished units run more per square meter. It also says many landlords ask for income of about three times the rent, which for MXN 15,000 is about MXN 45,000, or $2,240 a month.
 
-**A Typical Day in Progreso**
+## Residency, Healthcare, and Safety
 
-Your café stop might begin with coffee from about $2.24 and a croissant around $1.99 at Café Croissant. Paraíso Café lists an Americano at about $1.49 and bottled water at about $0.75. Bought together, those four listed items come to about **$6.47**.
+**Residency.** Temporary residency needs monthly income above 680 UMA, MXN 79,771, over six months, or savings of 11,460 UMA, MXN 1,344,373, over twelve. Consulates convert these to dollars on their own sheets, and guides cite $4,510 to $4,630 for income and about $76,000 to $78,000 for savings. At today's rate, the peso amounts are about $3,970 and $66,900. Guides differ on the formula, so confirm the current figure with the consulate. Either way, $1,900 doesn't meet it, so plan around a visitor's permission and confirm its length at the border.
 
-That is not a daily food budget, much less a monthly one. It is simply a small, direct look at a few everyday menu prices—more useful than a vague promise that a place is inexpensive.
+**Healthcare.** Medicare doesn't cover care in Mexico, and private insurance isn't priced here. Mérida is the nearest hub for hospitals.
 
-For travel planning, the U.S. State Department’s advisory issued May 29, 2026 gives Mexico an overall Level 2 designation and lists Yucatán at Level 1, with no specific restrictions for U.S. government employees in the state. Check the current advisory before travel. Statewide guidance cannot answer every question about a particular block, neighborhood, or moment.
+**Safety.** The State Department's May 29, 2026 advisory rates Mexico Level 2 and Yucatán Level 1, with no specific travel restrictions for U.S. government employees in the state. That is state-level guidance, so check your neighborhood in person.
 
 ## Practical Comparison
 
 ### One-bedroom rent
+**What the evidence says:**
+The median ask is MXN 15,000, about $747, from about 17 ads, and two-bedrooms run MXN 21,000.
+**What to check next:**
+Get written offers with lease term, furnishing, deposit, and included bills.
 
-**What the evidence says:**  
-A December 2026 sample of 17 Progreso one-bedroom ads reported a median asking rent of about $747 monthly at the December 18 reference rate. It is a listing-market snapshot, not a signed-lease average.
+### Everyday costs
+**What the evidence says:**
+Utilities run about $92, internet $27, and the fixed grocery basket about $122, using Mérida prices.
+**What to check next:**
+Ask for recent electricity bills, since air conditioning can double them, and price your own groceries.
 
-**What to check next:**  
-Request current written offers and confirm the lease term, furnishings, deposits, and bills included.
+### Residency and landlords
+**What the evidence says:**
+Temporary residency needs about $4,400 to $4,600 a month, and landlords may ask for three times the rent.
+**What to check next:**
+Ask the consulate for its current figure and ask landlords what proof they accept.
 
-### Food
-
-**What the evidence says:**  
-A dependable local groceries-only monthly figure is not available, so food cannot be added to a reliable $1,900 plan.
-
-**What to check next:**  
-Price a consistent grocery basket in person or through current retailer listings during an exploratory stay.
-
-### Utilities and internet
-
-**What the evidence says:**  
-One now-rented two-bedroom listing included water and internet, but that individual arrangement does not establish typical Progreso household costs.
-
-**What to check next:**  
-Ask for recent electricity and water bills for the exact property, including the billing period and air-conditioning use.
-
-### Transportation
-
-**What the evidence says:**  
-No verified fare or monthly-pass figure is available for a Progreso transportation budget.
-
-**What to check next:**  
-Test the routes, fares, and practical availability for the trips between a possible home and everyday errands.
-
-### Currency
-
-**What the evidence says:**  
-Banco de México’s December 18, 2026 FIX rate provides a reference for translating dollar budgets, but it is not a consumer exchange quote.
-
-**What to check next:**  
-Compare the actual conversion cost from your bank, card, or transfer service before treating any reference-rate calculation as spendable cash.
+### Healthcare and safety
+**What the evidence says:**
+Medicare doesn't pay in Mexico, and Yucatán is Level 1.
+**What to check next:**
+Get a private-insurance quote and read the current advisory before you travel.
 
 ## The Trade-Off
 
 **What you may gain:**
-- A dated snapshot of advertised Progreso one-bedroom rents.
-- A few direct local café prices and an official currency reference for early planning.
+- Rent 38% to 51% below a typical U.S. one-bedroom.
+- A Gulf-coast town close to Mérida's services.
+- Everyday costs well inside $1,900.
 
 **What you may give up:**
-- A dependable yes-or-no answer about whether $1,900 covers a complete month.
-- A reliable monthly estimate for groceries, utilities, internet, and transportation.
-
-The rent number may be enough to spark a scouting trip. It is not enough to replace one.
+- Residency eligibility, since $1,900 is far below the income test.
+- Easy lease approval if landlords want three times the rent.
+- A priced healthcare plan.
 
 ![Progreso Mexico street scene](https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxQcm9ncmVzbyUyME1leGljbyUyMHN0cmVldCUyMGxpZmV8ZW58MHwwfHx8MTc5Nzc5NzkxMHww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-- Use the December 2026 listing sample only as a starting point, then request fresh written rental offers.
-- Ask whether a one-bedroom rental includes water, internet, maintenance, or electricity; do not assume one property’s inclusions apply to another.
-- Track a month of grocery purchases using current Progreso shop prices, keeping the basket consistent from week to week.
-- Request recent electricity and water bills for any home under consideration, including the billing period and air-conditioning use.
-- Check transportation routes and fares for the real trips between the prospective home, shops, medical needs, and social life.
-- Before travel, consult the current U.S. State Department Mexico advisory and its Yucatán entry.
+1. Collect three dated one-bedroom listings in Progreso de Castro Centro, Chelem, and Chicxulub Puerto, with lease term, furnishing, and fees.
+2. Ask landlords what income proof they require and whether they accept foreign income.
+3. Get recent electricity and water bills, and ask how air conditioning affects them.
+4. Price a month of your own groceries and compare it with $122 and $182.
+5. Ask the Mexican consulate for its current temporary-residency income figure, and confirm the length of a visitor permission at the border.
+6. Get a private-insurance quote, and read the State Department advisory before you travel.
 
 ![Progreso Mexico daily life](https://images.unsplash.com/photo-1512442827816-8e5a088619c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxQcm9ncmVzbyUyME1leGljbyUyMHN0cmVldCUyMGxpZmV8ZW58MHwwfHx8MTc5Nzc5NzkxMHww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### Does $1,900 convert to enough for a Progreso monthly budget?
+### Does $1,900 a month cover Progreso?
 
-At the December 18, 2026 reference rate, $1,900 converts to about MXN 38,176, but the available local figures do not show whether that covers a full month. Housing has a useful listing benchmark; groceries, utilities, transportation, and other major expenses do not yet have dependable local monthly figures. (Source: [Banco de México](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do))
+On everyday costs, yes: about $1,193 in the base case and about $1,608 with a two-bedroom, leaving $292 to $707. Healthcare, a car, and tax aren't included. [Aptologia](https://www.aptologia.com/mx/renta/progreso)
 
-### What is the reported one-bedroom rent figure in Progreso?
+### What is the one-bedroom rent in Progreso?
 
-Aptologia’s December 2026 sample of 17 one-bedroom listings reports a median asking rent equivalent to about $747 monthly at the December 18 reference rate. It is an advertised-rent statistic, not a promise of availability or a completed-lease average. (Source: [Aptologia Progreso rentals](https://www.aptologia.com/mx/renta/progreso))
+The median ask is MXN 15,000 a month across about 17 ads, about $747 at the December 18 reference rate. It is an advertised price, not a signed lease. [Aptologia](https://www.aptologia.com/mx/renta/progreso)
 
-### Are groceries included in the rent listings?
+### Does $1,900 qualify for Mexican residency?
 
-No. The rent listings do not establish a groceries-only monthly budget, and no comparable local grocery basket is available here. Include actual grocery shopping in any exploratory stay. (Source: [Aptologia Progreso rentals](https://www.aptologia.com/mx/renta/progreso))
+No. Temporary residency needs monthly income above 680 UMA, MXN 79,771, which consulates convert to about $4,400 to $4,600. [Baja Bound](https://www.bajabound.com/travel-guide/mexican-residency)
 
-### Are utilities and internet included in a monthly Progreso calculation?
+### What is $1,900 in pesos?
 
-No full monthly calculation can be made. One previously advertised two-bedroom rental included water and internet, but it is marked rented and does not establish typical costs for other homes. (Source: [Mayan World Real Estate listing](https://www.mayanworldrealestate.com.mx/propiedades/detalles/89.html))
+About MXN 38,176 at Banco de México's December 18, 2026 FIX of 20.0927. Your bank or card will apply its own rate. [Banco de México](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=en)
 
-### What does the U.S. State Department say about Yucatán?
+### What does the State Department say about Yucatán?
 
-The Department’s Mexico advisory, issued May 29, 2026, lists Mexico overall at Level 2 and Yucatán at Level 1. It also states that there are no specific travel restrictions for U.S. government employees in Yucatán, but that is state-level guidance rather than a city-level guarantee. (Source: [U.S. Department of State Mexico Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html))
+Mexico is Level 2 (issued May 29, 2026), and Yucatán is Level 1, with no specific restrictions for U.S. government employees there. [U.S. Department of State](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html)
 
-## Check Today’s Information Before You Decide
+## Check Today's Information Before You Decide
 
-- [Banco de México exchange-rate page](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do)
-- [Aptologia Progreso rentals](https://www.aptologia.com/mx/renta/progreso)
-- [U.S. State Department Mexico advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html)
-- [Café Croissant](https://www.labocania.com/cafe-croissant)
+- [Aptologia: Progreso rentals](https://www.aptologia.com/mx/renta/progreso)
+- [Banco de México: exchange rates](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=en)
+- [Numbeo: Mérida](https://es.numbeo.com/coste-de-vida/ciudad/Merida)
+- [U.S. Department of State: Mexico advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html)
 
 ## Sources & Verification
 
-- [Banco de México, SIE Mercado cambiario](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do) — December 18, 2026 FIX reference rate used for the article’s dollar-equivalent planning figures.
-- [Aptologia, Progreso rental listings](https://www.aptologia.com/mx/renta/progreso) — December 2026 sample of 17 one-bedroom rental advertisements and their median asking rent.
-- [Mayan World Real Estate listing](https://www.mayanworldrealestate.com.mx/propiedades/detalles/89.html) — May 2026 furnished two-bedroom listing that included water, internet, and maintenance; the property is marked rented.
-- [Café Croissant](https://www.labocania.com/cafe-croissant) — Progreso location and listed coffee and croissant prices.
-- [U.S. Department of State, Mexico Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html) — Mexico-wide and Yucatán-specific travel guidance.
+- [Aptologia: Progreso rentals](https://www.aptologia.com/mx/renta/progreso) — one- and two-bedroom medians, neighborhoods, and the landlord income rule (updated December 22, 2026).
+- [Numbeo: Mérida](https://es.numbeo.com/coste-de-vida/ciudad/Merida) — utilities, internet, mobile, food, and meals used as stand-ins (December 2026).
+- [Banco de México: exchange rates](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=en) — FIX of 20.0927 on December 18, 2026.
+- [Baja Bound: Mexican residency](https://www.bajabound.com/travel-guide/mexican-residency) and [Hans Goldstein](https://hansgoldstein.com/moving-abroad/mexico-temporary-residency-income-requirement/) — the 680 UMA income test and consulate dollar sheets (secondary).
+- [Settle in Latin America: Progreso](https://settleinlatinamerica.com/mexico/progreso/cost-of-living) and [Yucatán Realty](https://yucatanrealty.net/living-in-yucatan/living-in-progreso) — cross-check budgets, the INEGI food basket, and nearby services (secondary).
+- [U.S. Department of State: Mexico advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html) — Level 2 for Mexico and Level 1 for Yucatán.
+- [Apartment List](https://www.apartmentlist.com/research/national-rent-data) and [Zumper](https://www.zumper.com/rent-research/national-rent-report) — U.S. one-bedroom medians, November 2026.
+
+Information checked: December 22, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
@@ -181,4 +183,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY COSTS**
 
-Progreso offers a rent figure worth following up on, not a finished $1,900 retirement budget. It suits the person willing to ask for current lease terms, read recent utility bills, and track the cost of an ordinary month before committing. If you want a place where the numbers are already tidy and complete, this is not that story yet. If you are open to testing the reality yourself, the first useful question is simple: what would your own Tuesday cost here?
+Progreso's costs fit comfortably inside $1,900 on paper, with about $290 to $710 to spare. The harder questions are whether landlords will accept your income and how long you can stay without meeting Mexico's residency test. Rent here for a season, price your own groceries and insurance, and get the consulate's current figure before you plan a year.
