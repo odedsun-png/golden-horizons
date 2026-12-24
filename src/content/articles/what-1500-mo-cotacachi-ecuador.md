@@ -1,160 +1,175 @@
 ---
-title: "A Cotacachi Rental Listing Offers One Clue to Monthly Costs"
+title: "What Rent and Everyday Prices Look Like in Cotacachi"
 category: Cost
 slug: what-1500-mo-cotacachi-ecuador
 date: 2026-12-24
-image: https://images.unsplash.com/photo-1677008291711-888120034ac8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxDb3RhY2FjaGklMjBFY3VhZG9yJTIwbGFuZHNjYXBlfGVufDB8MHx8fDE3OTgxMTQzNTF8MA&ixlib=rb-4.1.0&q=80&w=1080
-description: "One Cotacachi rental listing offers a useful housing clue, but not enough local prices to test a full $1,500 monthly budget."
+image: "https://images.unsplash.com/photo-1677008291711-888120034ac8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxDb3RhY2FjaGklMjBFY3VhZG9yJTIwbGFuZHNjYXBlfGVufDB8MHx8fDE3OTgxMTQzNTF8MA&ixlib=rb-4.1.0&q=80&w=1080"
+description: "Cotacachi costs run about $570 to $1,200 a month with health insurance, and $1,500 sits right at Ecuador's retiree-visa income line."
 featured: false
 ---
 
-# A Cotacachi Rental Listing Offers One Clue to Monthly Costs
+# What Rent and Everyday Prices Look Like in Cotacachi
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY COSTS
 
-A furnished one-bedroom in urban Cotacachi is advertised at $320 a month, with water and internet included. For anyone wondering whether a $1,500 monthly retirement budget might stretch here, that is an encouraging number—and a reminder not to stop the math too soon.
+> **THE SHORT ANSWER:** On crowd-sourced prices, a month in Cotacachi costs roughly $570 to $1,200 including health insurance, leaving about $300 to $930 of a $1,500 budget. $1,500 also sits right on Ecuador's retiree-visa income line: $1,446 a month for 2026, and $1,500 expected from January 1, 2027, which leaves no margin. The numbers work on paper, but they're estimates to test, not a finished budget.
 
-Rent is the first big question, but it is never the whole life. Food, electricity, transportation, healthcare, deposits, and the small costs that make up an ordinary month still need a place in the plan. This listing gives you a real lead. It does not yet give you a complete answer.
-
-> **THE SHORT ANSWER:** One active Cotacachi listing asks $320 a month for a furnished one-bedroom apartment with water and internet included. That is a promising housing clue, but it cannot answer whether $1,500 covers a complete month. Reliable local prices for groceries, electricity, transportation, healthcare, and other essentials are still needed before treating that budget as workable.
+A one-bedroom reported at $150 to $250 outside Cotacachi's center makes a $1,500 plan look comfortable. Then the questions arrive: what does the landlord include, what will groceries really cost, and what will health insurance take out of a fixed pension?
 
 ## Retirement Snapshot
 
-**Primary decision:** Whether one low asking rent can support confidence in a $1,500 monthly Cotacachi budget.  
-**Best fit:** Readers willing to gather current receipts and written rental terms before relying on a monthly target.  
-**Biggest warning:** One apartment listing does not price food, electricity, transportation, healthcare, taxes, deposits, or other major costs.  
-**Housing / daily life:** One furnished 60 m², one-bedroom, one-bathroom apartment listing in urban Cotacachi includes water and internet and is advertised near 10 de Agosto.  
-**Safety:** The U.S. State Department lists Ecuador at Level 2, “Exercise increased caution,” in an advisory dated August 18, 2026. Its country guidance is not a Cotacachi-specific rating.
+**Primary decision:** Whether Cotacachi's prices and Ecuador's residency rules fit your income and health needs.  
+**Best fit:** Someone who will compare listings in person, keep receipts, and price health insurance before committing.  
+**Biggest warning:** Health insurance can take $50 to $264 a month, and Ecuador's public system charges a share of declared income.  
+**Budget lens:** Ecuador uses the U.S. dollar, so no exchange rate is involved. Prices are crowd-sourced city estimates, not leases.  
+**Safety:** Ecuador is Level 2 on the State Department's advisory, but a Do Not Travel area along the Colombian border extends east to Carchi province, just north of Cotacachi's province.
 
-## One Rental Lead Is a Start, Not a Monthly Budget
+## What Rent Looks Like
 
-The active MLS-Ecuador listing is specific enough to be useful: a furnished, one-bedroom, one-bathroom, 60 m² apartment in urban Cotacachi, advertised for $320 per month.
+Numbeo's October 2026 estimates put a one-bedroom at $250 to $300 in the center and $150 to $250 outside it. Those are crowd-sourced, not signed leases.
 
-It is also about a five-minute walk from 10 de Agosto, according to the listing. Water and internet are included, which matters because those services should not be counted again when you assess this particular apartment.
+Listings run higher than those averages. Realtor.com's Cotacachi page shows 13 results, mostly two- and three-bedroom apartments and houses, from $400 to $1,200 a month. Many are furnished, such as an 86 m² three-bedroom at $400 and an open-plan apartment at $600, and at least one is marked rented. Expect expat-oriented listings to cost more than the city average.
 
-That is the appealing part. The caution comes right behind it: this is one asking listing, not a signed lease, a guarantee of availability, or a citywide rental range. Electricity is not specified. Neither are groceries, transportation, medical care, insurance, household supplies, deposits, flights, taxes, or residence-related expenses.
+## Building a Budget From the Prices
 
-Ecuador uses the U.S. dollar as legal tender, so the $1,500 in the headline needs no currency conversion for local spending. One moving part disappears. The larger question—what a full month actually costs—remains.
+Numbeo's utilities run $30 to $40 a month for an 85 m² apartment, internet $22 to $36, and a mobile plan with 10 GB or more about $12.70. A monthly transit pass is listed at $15, though a single ride is $0.43, and a cheap restaurant meal is $3.50 to $4.
 
-**A Typical Day in Cotacachi**
+For groceries, a hypothetical weekly basket at Numbeo prices comes to about $48.49. It includes 4 liters of milk, 2 loaves of bread, 1 kg of rice, a dozen eggs, 1.5 kg of chicken, 1 kg of beef, half a kilo of local cheese, half a kilo of onions, and 1 kg each of tomatoes, potatoes, bananas, oranges, and apples. That's about $210 a month, and it leaves out oil, coffee, fish, and cleaning supplies.
 
-A typical day cannot be priced from the local information available here. The $1,500 monthly target and the $320 apartment asking rent may get your attention, but they do not add up to a daily spending plan. The listing includes water and internet, and it places the apartment near 10 de Agosto; it does not put verified prices on groceries, electricity, transportation, or dinner.
+| Item | Lower case | Higher case |
+|---|---|---|
+| Rent | $188 (outside center, Numbeo) | $600 (furnished listing) |
+| Utilities | $35 | $35 |
+| Internet | $27 | $27 |
+| Mobile | $13 | $13 |
+| Transit pass | $15 | $15 |
+| Groceries (hypothetical) | $210 | $210 |
+| Eating out (8 meals at $4) | $32 | $32 |
+| Health insurance | $50 (basic private plan) | $264 (IESS on $1,500 declared) |
+| **Total** | **$569** | **$1,195** |
+| Left of $1,500 | $931 | $305 |
 
-Treat the apartment as a housing lead worth pursuing, not as a shortcut to the cost of everyday life.
+That remainder has to cover medical bills beyond your plan, taxes, flights, deposits, furnishing, and emergencies.
 
-## Why the Rest of the Budget Still Matters
+## Health Insurance and Care
 
-A monthly budget works only when its parts can be added. Here, the available information supports one rental lead but not a dependable Cotacachi total for groceries, electricity, local transportation, dining, healthcare, or the other recurring costs that make a move feel comfortable rather than precarious.
+The visa requires health insurance valid for its duration, and a foreign policy must state that it covers Ecuador. After you hold a cédula, you can also join IESS, Ecuador's public system, by voluntary affiliation. It costs 17.6% of declared income, with a 2026 minimum of $84.83, rising to $88 on the 2027 base of $500. If you declare a $1,500 pension, though, the charge would be $264, so declare carefully and ask what base applies to you.
 
-That means there is no responsible way to calculate a remainder from the headline budget. Subtracting rent and calling the rest “spending money” would leave too many essential questions unanswered.
+Guides report basic Ecuadorian private plans at $50 to $150 a month and mid-range plans at $150 to $300. Sources disagree on whether IESS is mandatory for visa holders, so confirm that when you apply. One guide says Cotacachi has a small public clinic and no major hospital, with the nearest ones in Ibarra or Quito. Medicare doesn't cover care in Ecuador.
 
-The practical next step is pleasantly unglamorous: ask for written terms. Find out whether a place is furnished, how long the lease runs, what deposit is required, and exactly which services are included. Keep grocery receipts separate from restaurant spending. Ask about electricity rather than assuming it is folded into rent.
+## Residency
 
-Those details may not be the romantic part of scouting a new home. They are the part that tells you whether the life works after the first month.
+The retiree visa requires an official document showing a monthly pension from abroad of at least three unified basic salaries. That's $1,446 for 2026, with the salary at $482. The Ministry of Labor says the salary rises to $500 in 2027, which would make the line $1,500. The ministerial agreement formalizing it hadn't been published as of mid-December, so confirm the figure when you apply.
 
-## Ecuador’s Travel Advisory: Read It for the Routes You’ll Use
-
-The U.S. State Department lists Ecuador at Level 2, “Exercise increased caution,” in an advisory dated August 18, 2026. The advisory also identifies particular regional areas with higher restrictions.
-
-Cotacachi is not named among those listed regional exceptions. Still, a country advisory is not a town-level safety rating. Before travel, review the current advisory and consider the exact places and routes you expect to use.
+A $1,500 pension clears the 2026 line by $54 but matches the 2027 line exactly. You need $250 more a month for each dependent, so a couple needs $1,696 in 2026. Income that isn't a foreign pension, such as lease or investment income, falls under the rentista category, which uses the same three-salary test.
 
 ## Practical Comparison
 
 ### Rent
+**What the evidence says:**
+Numbeo estimates $150 to $300, while visible listings run $400 to $1,200.
+**What to check next:**
+Ask for lease length, deposits, furnishing, utilities, and internet in writing.
 
-**What the evidence says:**  
-One furnished Cotacachi one-bedroom listing asks $320 monthly and states that water and internet are included. It is a single asking listing, not a market range.
+### Groceries
+**What the evidence says:**
+A hypothetical basket at Numbeo prices is about $210 a month.
+**What to check next:**
+Keep receipts for several weeks and replace the hypothetical basket with your own.
 
-**What to check next:**  
-Compare current furnished and unfurnished offers, then request written terms covering monthly rent, lease length, deposit, and included services.
+### Residency
+**What the evidence says:**
+The retiree visa needs $1,446 a month for 2026 and an expected $1,500 from 2027, plus $250 per dependent.
+**What to check next:**
+Confirm the current amount and documents with an Ecuadorian consulate.
 
-### Full monthly essentials
+### Health insurance
+**What the evidence says:**
+Plans run $50 to $300 a month, and IESS is 17.6% of declared income.
+**What to check next:**
+Get written quotes, and ask which income base IESS would use.
 
-**What the evidence says:**  
-A reproducible local total is not available because groceries, electricity, transportation, dining, and other recurring costs are not priced here.
-
-**What to check next:**  
-Collect dated local prices for the same household and monthly basis before deciding whether $1,500 fits your circumstances.
-
-### Currency
-
-**What the evidence says:**  
-Ecuador’s legal tender is the U.S. dollar, so a $1,500 planning amount does not require an exchange-rate conversion for local spending.
-
-**What to check next:**  
-Confirm payment terms and any fees connected with your own banking arrangements.
-
-### Safety guidance
-
-**What the evidence says:**  
-Ecuador is listed at Level 2 in the U.S. State Department advisory, which also names regional exceptions. It is country guidance rather than a Cotacachi rating.
-
-**What to check next:**  
-Review the live advisory and consider local conditions before travel.
+### Safety
+**What the evidence says:**
+Ecuador is Level 2, with a Do Not Travel area extending to Carchi province.
+**What to check next:**
+Read the full advisory and avoid travel between provinces after dark.
 
 ## The Trade-Off
 
-The appeal is clear: you have one current example of a furnished Cotacachi one-bedroom with water and internet included in the advertised rent.
+**What you may gain:**
+- Roughly $300 to $930 of a $1,500 budget left after core costs and insurance.
+- A pension income near the visa line.
+- Ordinary prices low enough to test cheaply.
 
-What you do not yet have is the information needed to call $1,500 a complete monthly plan. Food, electricity, transportation, healthcare, insurance, and other essentials still need to be priced for your own stay and spending habits.
+**What you may give up:**
+- Margin on the visa if the income requirement rises.
+- Quick access to major hospitals, which are in Ibarra or Quito.
+- Simplicity near the northern border, where the advisory is stricter.
 
-That makes Cotacachi a place to test carefully—not a place to budget from a single attractive listing.
-
-![Cotacachi Ecuador neighborhood scene](https://images.unsplash.com/photo-1719451014896-56b92a5e7df6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHx1c2VhcmNofDJ8fEVjdWFkb3IlMjBsYW5kc2NhcGV8ZW58MHwwfHx8MTc5ODExNDM1Mnww&ixlib=rb-4.1.0&q=80&w=1080)
+![Cotacachi neighborhood scene](https://images.unsplash.com/photo-1719451014896-56b92a5e7df6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxFY3VhZG9yJTIwbGFuZHNjYXBlfGVufDB8MHx8fDE3OTgxMTQzNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Compare current furnished and unfurnished rental offers in Cotacachi. Ask for written monthly prices, lease lengths, deposits, and included services.
-2. Ask an owner or agent to itemize electricity separately. The cited listing includes water and internet but does not state an electricity cost.
-3. Keep grocery receipts for a month, and separate food shopping from restaurant spending.
-4. Track local transportation fares and restaurant receipts rather than relying on unsupported averages.
-5. Check applicable entry and residence rules with the relevant official authority before planning a longer stay; a 30-day test is not legal authorization to remain.
-6. Review the current U.S. State Department advisory before travel, including its regional exceptions.
+1. Use a short, cancellable stay, and don't assume its price will match a long lease.
+2. Compare rentals in person, asking about lease length, deposits, furnishings, utilities, and internet.
+3. Save grocery receipts for several weeks and replace the hypothetical basket.
+4. Ask landlords for recent utility bills.
+5. Ride the transit routes you'd use, and ask whether monthly passes exist.
+6. Check the current retiree-visa amount and documents with an Ecuadorian consulate.
+7. Get written health-insurance quotes that confirm coverage in Ecuador, and ask which income base IESS would use.
+8. Review the State Department advisory before booking.
 
-![Cotacachi Ecuador daily life](https://images.unsplash.com/photo-1616547141892-44cb8f6a87e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwzfHxFY3VhZG9yJTIwbGFuZHNjYXBlfGVufDB8MHx8fDE3OTgxMTQzNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080)
+![Cotacachi cityscape](https://images.unsplash.com/photo-1616547141892-44cb8f6a87e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwzfHxFY3VhZG9yJTIwbGFuZHNjYXBlfGVufDB8MHx8fDE3OTgxMTQzNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### Is $1,500 a month enough to live in Cotacachi?
+### Does $1,500 a month cover a retiree's expenses in Cotacachi?
 
-A complete answer cannot be calculated from the available local prices. One apartment listing is available, but dependable monthly figures for food, electricity, transportation, healthcare, and other essentials are needed before judging whether $1,500 is enough. (MLS-Ecuador listing)
+On crowd-sourced prices, rent, daily costs, and health insurance come to roughly $570 to $1,200, leaving about $300 to $930. Those are estimates, not a verified budget. [Numbeo](https://es.numbeo.com/coste-de-vida/ciudad/Cotacachi)
 
-### What rent figure is available for Cotacachi?
+### What does a one-bedroom cost in Cotacachi?
 
-One active listing asks $320 per month for a furnished one-bedroom, one-bathroom apartment measuring 60 m². The listing states that water and internet are included, but it is one asking listing rather than a citywide average. ([MLS-Ecuador listing](https://mls-ecuador.com/en/recent-listings/rl2200121))
+Numbeo's October 2026 estimates are $250 to $300 in the center and $150 to $250 outside it. Visible listings run $400 to $1,200, mostly for larger units. [Realtor.com](https://www.realtor.com/international/ec/cotacachi-imbabura-province/rent/)
 
-### Does Ecuador use the U.S. dollar?
+### Does $1,500 qualify for Ecuador's retiree visa?
 
-Yes. Ecuador’s monetary authority states that the U.S. dollar is legal tender, and transactions are expressed in U.S. dollars. That means the $1,500 planning figure does not need an exchange-rate conversion for Ecuador. ([Junta de Política y Regulación Monetaria](https://www.bce.fin.ec/storage/JPRM/resoluciones/JPRM-2023-015-M.pdf#page=3))
+For 2026 the requirement is a foreign pension of at least $1,446 a month, plus $250 per dependent. The salary rises to $500 in 2027, which would make it $1,500. [Ecuador Foreign Ministry](https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado), [Ministry of Labor](https://www.trabajo.gob.ec/el-gobierno-de-daniel-noboa-acoge-el-pedido-de-los-trabajadores-el-salario-basico-subira-a-usd-500/)
 
-### Are groceries and transportation included in the rental listing?
+### Is health insurance required?
 
-No such inclusions are stated. The listing specifies water and internet, but it does not say that groceries, transportation, or electricity are included. ([MLS-Ecuador listing](https://mls-ecuador.com/en/recent-listings/rl2200121))
+Yes. The visa needs health insurance valid for the visa's duration, and a foreign policy must cover Ecuador. [Ecuador Foreign Ministry](https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado)
 
-### What is the current U.S. travel advisory for Ecuador?
+### What should an American traveler know about safety in Ecuador?
 
-The U.S. State Department lists Ecuador at Level 2, “Exercise increased caution,” in an advisory dated August 18, 2026. The advisory includes named regional exceptions, but it is not a Cotacachi-specific safety rating. ([U.S. Department of State](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html))
+The State Department rates Ecuador Level 2, issued August 18, 2026, and lists some areas, including one reaching Carchi province, at higher levels. [U.S. Department of State](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html)
 
-## Check Today’s Information Before You Decide
+## Check Today's Information Before You Decide
 
-- [MLS-Ecuador Cotacachi rental listing](https://mls-ecuador.com/en/recent-listings/rl2200121)
-- [Ecuador legal-tender rule](https://www.bce.fin.ec/storage/JPRM/resoluciones/JPRM-2023-015-M.pdf#page=3)
-- [U.S. Department of State Ecuador Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html)
+- [Numbeo: Cotacachi cost of living](https://es.numbeo.com/coste-de-vida/ciudad/Cotacachi)
+- [Realtor.com International: Cotacachi rentals](https://www.realtor.com/international/ec/cotacachi-imbabura-province/rent/)
+- [Ecuador Foreign Ministry: retiree visa](https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado)
+- [Ministry of Labor: 2027 basic salary](https://www.trabajo.gob.ec/el-gobierno-de-daniel-noboa-acoge-el-pedido-de-los-trabajadores-el-salario-basico-subira-a-usd-500/)
+- [U.S. Department of State: Ecuador advisory](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html)
 
 ## Sources & Verification
 
-- [Junta de Política y Regulación Monetaria, Ecuador](https://www.bce.fin.ec/storage/JPRM/resoluciones/JPRM-2023-015-M.pdf#page=3) — supports the Ecuador-wide rule that the U.S. dollar is legal tender.
-- [MLS-Ecuador, “1 Bedroom Furnished Ground Floor Apartment Close to Downtown - Pedro Moncayo”](https://mls-ecuador.com/en/recent-listings/rl2200121) — supports the $320 monthly asking rent, furnished status, stated water and internet inclusion, and proximity to 10 de Agosto.
-- [U.S. Department of State, Ecuador Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html) — supports Ecuador’s Level 2 advisory and its named regional exceptions.
-
 Information checked: December 24, 2026
+
+- [Numbeo](https://es.numbeo.com/coste-de-vida/ciudad/Cotacachi) — crowd-sourced October 2026 prices.
+- [Realtor.com International](https://www.realtor.com/international/ec/cotacachi-imbabura-province/rent/) — current Cotacachi rental listings.
+- [Ecuador Foreign Ministry](https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado) — retiree visa pension and insurance requirements.
+- [Ministry of Labor](https://www.trabajo.gob.ec/el-gobierno-de-daniel-noboa-acoge-el-pedido-de-los-trabajadores-el-salario-basico-subira-a-usd-500/) — the 2027 salary increase to $500.
+- [Retire Cheaper](https://retirecheaper.com/ecuador-retirement-visa-requirements/) — the 2026 dollar amounts (secondary).
+- [Grace & Nelson](https://myecuadorvisa.com/blog/iess-vs-private-health-insurance-ecuador/) and [Southbound Cover](https://southboundcover.com/iess-for-foreigners-how-ecuadors-public-health-insurance-works-for-expats/) — IESS and private insurance costs (secondary).
+- [U.S. Department of State](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html) — Ecuador's Level 2 advisory.
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
@@ -164,4 +179,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY COSTS**
 
-Cotacachi offers one useful housing clue: a furnished one-bedroom asking $320 monthly, with water and internet included. But a retirement budget is more than rent, and the available local figures do not yet show what $1,500 covers after food, electricity, transportation, healthcare, and other essentials. Use the listing as a reason to investigate—not as the final answer.
+Cotacachi is worth investigating if low rent and modest prices are part of your plan, and $1,500 lines up with the retiree-visa income floor. It suits someone who will test the apartment, the grocery basket, and the insurance quotes before committing. Spend a month living an ordinary one before you decide.
