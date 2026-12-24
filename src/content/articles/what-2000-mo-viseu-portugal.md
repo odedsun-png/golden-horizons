@@ -3,8 +3,8 @@ title: "What Rent Listings Show About Living in Viseu, Portugal"
 category: Cost
 slug: what-2000-mo-viseu-portugal
 date: 2026-12-24
-image: https://images.unsplash.com/photo-1661290189893-5ee5a41d33aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxWaXNldSUyMFBvcnR1Z2FsJTIwbGFuZHNjYXBlfGVufDB8MHx8fDE3OTgxMTY5MTd8MA&ixlib=rb-4.1.0&q=80&w=1080
-description: "A careful look at Viseu rent listings, local cost clues, and what still needs pricing before planning a $2,000 monthly move."
+image: "https://images.unsplash.com/photo-1661290189893-5ee5a41d33aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxWaXNldSUyMFBvcnR1Z2FsJTIwbGFuZHNjYXBlfGVufDB8MHx8fDE3OTgxMTY5MTd8MA&ixlib=rb-4.1.0&q=80&w=1080"
+description: "Viseu costs run about €1,160 to €1,550 a month with health insurance, and $2,000 sits well above Portugal's D7 visa income line."
 featured: false
 ---
 
@@ -12,118 +12,112 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY COSTS
 
-A displayed one-bedroom asking rent of €650 can make a $2,000 monthly plan look promising at first glance. But rent is only the first question. Before you can call Viseu affordable for your own retirement, you need to know what the apartment includes, what groceries cost for the way you eat, what utilities run in that home, and how much healthcare and everyday life will add.
+> **THE SHORT ANSWER:** A $2,000 monthly budget converts to about €1,873 at the European Central Bank's December 23, 2026 reference rate. On crowd-sourced prices, core costs plus private health insurance in Viseu run roughly €1,160 to €1,550 ($1,240 to $1,650), leaving about €330 to €710 for taxes, medical bills, and surprises. $2,000 also clears the D7 visa income line of €920 a month for 2026, with €970 approved for 2027.
 
-> **THE SHORT ANSWER:** A $2,000 monthly budget converted to approximately €1,873.39 at the European Central Bank’s December 23, 2026 reference rate, before transaction fees. That is a useful planning starting point, but it does not prove that the budget covers life in Viseu. Current rental listings offer a clue, while food, utilities, transport, healthcare, and other recurring costs need current quotes.
+A one-bedroom around €550 to €680 makes a $2,000 plan look comfortable. Then the questions arrive: what do utilities really run, what will health insurance take, and how will Portugal tax your pension?
 
 ## Retirement Snapshot
 
-**Primary decision:** Can a solo retiree build a complete, sustainable Viseu budget around $2,000 a month?  
-**Best fit:** A careful planner willing to collect current rent, utility, food, and transport quotes before committing.  
-**Biggest warning:** Available local figures do not support a reliable all-in monthly budget for one person.  
-**Planning-budget lens:** $2,000 equals approximately €1,873.39 at the ECB reference rate observed December 23, 2026; bank and card costs are separate.  
-**Housing / daily life:** Current one-bedroom listings provide a useful starting point, but asking rents are not the same as signed leases or a citywide average.
+**Primary decision:** Whether a solo retiree can build a sustainable Viseu budget around $2,000 a month.  
+**Best fit:** A careful planner who will collect current rent, utility, food, insurance, and tax quotes before committing.  
+**Biggest warning:** Portugal's flat 10% pension tax rate is closed to new arrivals, so pension income is taxed at progressive rates.  
+**Budget lens:** $2,000 equals about €1,873 at $1.0678 per euro on December 23. Bank and card costs are separate.  
+**Safety:** The State Department rates Portugal Level 1, "Exercise normal precautions."
 
-## What Viseu Rent Listings Show
+## What Viseu Rents Look Like
 
-The practical place to begin is not with a broad claim about Portugal. It is with the apartment you might actually rent.
+Numbeo's December 2026 Viseu page puts a one-bedroom at €681 in the center, in a range of €600 to €832, and €547 outside it, in a range of €390 to €700. That's from a small group of contributors, and asking rents aren't signed leases.
 
-An Idealista search for one-bedroom apartments in Viseu showed 15 listings when reviewed. One displayed asking rent was €650 per month. That is a useful lead—not a typical rent, a signed-lease figure, or a promise that a similar apartment will still be available when you are ready to move.
+Furnishing, lease length, included utilities, parking, and condition can all move the number. Keep short-stay rates separate from annual-lease pricing.
 
-The listings referenced Centro, Zona Histórica, and Gumirães–Santa Eugénia. Those names give you a sensible way to organize a search. They do not yet provide dependable neighborhood rent ranges. Furnishing, lease length, included utilities, parking, and a unit’s condition can all change what looks like a manageable rent on the first page.
+## Building a Budget From the Prices
 
-That distinction matters. A listing can tell you where to start asking questions; it cannot answer what your full monthly life will cost.
+Numbeo lists basic utilities for an 85 m² apartment at about €149 a month, in a range of €120 to €210, and broadband at about €28. A cheap restaurant meal is €9.50, milk €1.00, and bread €1.26. Universidade Católica's student guide says supermarket spending is about €200 a month and a bus ticket costs about €1.60. A national average puts a monthly pass near €40.
 
-## Why Available Figures Cannot Settle a Full Monthly Budget
+Guides put private health insurance for people 65 and older at €150 to €250 a month for a basic plan and €300 or more for a comprehensive one.
 
-The currency math is straightforward. At the ECB’s December 23, 2026 reference rate of €1 to $1.0678, $2,000 converts to approximately €1,873.39.
+| Item | Lower case | Higher case |
+|---|---|---|
+| Rent | €547 (outside center) | €681 (center) |
+| Utilities | €120 | €149 |
+| Internet | €28 | €28 |
+| Groceries | €200 (student guide) | €250 (national estimate) |
+| Transit | €40 (monthly pass) | €64 (40 single tickets) |
+| Eating out (8 meals at €9.50) | €76 | €76 |
+| Health insurance (65+) | €150 (basic) | €300 (comprehensive) |
+| **Total** | **€1,161** ($1,240) | **€1,548** ($1,653) |
+| Left of €1,873 | €712 ($760) | €325 ($347) |
 
-But conversion is not affordability.
+That remainder has to cover Portuguese tax, medical bills beyond your plan, flights, deposits, furnishing, and emergencies. The grocery estimates are rough, because the student figure isn't a retiree basket.
 
-A real retirement budget needs more than a housing listing. You need a groceries-only estimate that reflects how you shop, utility and internet bills for a comparable home, transportation costs tied to the ticket or pass you can actually use, and room for healthcare, insurance, travel, taxes, deposits, furnishings, and emergencies.
+## Residency and Health Care
 
-Universidade Católica Portuguesa provides approximate Viseu figures intended for students, including supermarket spending, a shared-flat room, a restaurant lunch, and a bus ticket. They offer a starting point for questions to ask. They are not a documented budget for a retired adult renting a one-bedroom apartment. A shared room is not a one-bedroom lease, and an approximate supermarket figure is not the same thing as a repeatable grocery basket.
+Portugal's D7 passive-income visa ties its income test to the minimum wage. For a single applicant it's €920 a month for 2026, plus about a year of that income, or €11,040, in savings. A partner adds 50% and each child 30%, so a couple needs €1,380.
 
-So the honest answer remains narrow: $2,000 is an amount worth testing in Viseu, but it is not yet a confirmed all-in retirement budget.
+Portugal's Council of Ministers approved a €970 minimum wage from January 1, 2027, but it hadn't been published as law when checked on December 23. If it applies, a single applicant needs €970 a month and €11,640 in savings, and a couple needs €1,455. $2,000 clears every one of those lines.
 
-## Ordinary Local Costs Still Need Your Own Quotes
+Non-EU applicants generally need private insurance before applying for residency. Once you're a legal resident and register with the National Health Service, you can use the public system, and people over 65 are exempt from most co-pays. Medicare doesn't cover care in Portugal.
 
-The local numbers available so far are useful fragments, not a finished monthly plan.
+## Taxes
 
-MobiViseuDãoLafões publishes ticket and pass categories, with tariffs noted as effective July 1, 2025. Before you assign transportation a place in your budget, check the current fare, pass terms, and eligibility rules that apply to your age and status.
-
-**A Typical Day in Viseu**
-
-Your ordinary weekday may include a bus ride, a lunch out, a supermarket stop, and the quiet costs waiting at home: electricity, water, heating, internet, and rent. The university’s student-oriented information cites an approximate €1.60 bus ticket, an approximate €6.50 lunch, and approximate monthly supermarket spending of €200. Those figures can help shape your questions, but they cannot stand in for your own retirement budget.
-
-Use a 30-day stay to build the version that matters: receipts from the stores you would use, the transit option you qualify for, and bills from apartments like the one you would rent.
-
-Keep the large unpriced items in plain sight. Health insurance, medical care, taxes, flights, residency expenses, move-in deposits, furnishings, emergency savings, and currency fluctuations are not included in the available local cost anchors.
+Portugal's Non-Habitual Resident regime, which taxed foreign pensions at a flat 10%, closed to new applicants on January 1, 2024, and its successor doesn't cover pensions. A new retiree who becomes a Portuguese tax resident pays progressive rates, up to 48%, on pensions, IRA withdrawals, and 401(k) distributions. The U.S.-Portugal treaty lets the United States tax Social Security, and Portugal may also tax it, giving a credit for U.S. tax paid. U.S. citizens also keep filing U.S. returns on worldwide income. Get a cross-border tax estimate before you commit.
 
 ## Practical Comparison
 
-### Housing: Start With the Listing, Then Read the Lease
+### Housing
+**What the evidence says:**
+Numbeo puts one-bedrooms at €547 outside the center and €681 in it.
+**What to check next:**
+Ask for lease length, furnishing, deposit, and included utilities in writing.
 
-**What the evidence says:**  
-Viseu has current one-bedroom rental listings, including a displayed asking listing, but the available sample does not establish a representative market range or signed-rent average.
+### Food
+**What the evidence says:**
+A student guide gives about €200 a month at the supermarket.
+**What to check next:**
+Build your own grocery basket and save dated receipts.
 
-**What to check next:**  
-Track listings in Centro and Zona Histórica, noting furnishing, lease duration, and whether utilities are included.
+### Health insurance
+**What the evidence says:**
+Guides put private cover for people 65 and older at €150 to €300 or more a month.
+**What to check next:**
+Get written quotes, including pre-existing-condition terms.
 
-### Food: A Student Estimate Is Not Your Grocery Plan
+### Taxes
+**What the evidence says:**
+Pensions are taxed at progressive rates up to 48%, with credits for U.S. tax.
+**What to check next:**
+Get a cross-border estimate from an adviser who handles U.S.-Portugal returns.
 
-**What the evidence says:**  
-A university page provides an approximate supermarket figure for students, not a transparent groceries-only budget for a retired adult living alone.
-
-**What to check next:**  
-Build a consistent one-person grocery basket from local stores and save dated receipts.
-
-### Utilities and Internet: Ask for the Bills
-
-**What the evidence says:**  
-No suitable current estimate was available for a defined Viseu dwelling with clear utility and internet inclusions.
-
-**What to check next:**  
-Ask prospective landlords for recent electricity, water, heating, and internet bills for the apartment under consideration.
-
-### Transportation: Confirm the Fare That Applies to You
-
-**What the evidence says:**  
-MobiViseuDãoLafões publishes official fare and pass categories, but a current monthly cost applicable to this budget was not established.
-
-**What to check next:**  
-Confirm the fare, pass type, and eligibility that apply directly with the transit operator.
-
-### Currency: Leave Room for the Real Transaction Cost
-
-**What the evidence says:**  
-The ECB reference rate supports a dated dollar-to-euro conversion, but it is not a customer transaction rate.
-
-**What to check next:**  
-Check your bank, card, or transfer provider’s spread and fees separately from the official reference rate.
+### Residency and currency
+**What the evidence says:**
+The D7 needs €920 a month in 2026, and the ECB rate is $1.0678 per euro.
+**What to check next:**
+Confirm the 2027 amount, and check your bank's actual rate and fees.
 
 ## The Trade-Off
 
 **What you may gain:**
-- A dated official dollar-to-euro reference point for planning.
-- A real-time glimpse of Viseu one-bedroom rental asking listings.
+- A core budget of roughly €1,160 to €1,550 including insurance, leaving €330 to €710 of a $2,000 budget.
+- Income well above the D7 line.
+- A mid-sized city where the apartment can be tested before you commit.
 
 **What you may give up:**
-- A dependable answer to whether $2,000 covers all recurring expenses.
-- Clear pricing for groceries, utilities, internet, healthcare, and other significant costs.
-
-The appeal is that Viseu can be investigated apartment by apartment rather than through sweeping cost-of-living claims. The trade-off is that the most important parts of your budget still need to be priced in person.
+- A verified groceries figure, since the best estimate is for students.
+- Tax certainty, since progressive rates apply to pensions.
+- Exchange-rate stability: the euro has cost fewer dollars lately, which helps you, but the rate can reverse.
 
 ![Viseu, Portugal street scene](https://images.unsplash.com/photo-1737224433309-bcc9dc30cf61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxWaXNldSUyMFBvcnR1Z2FsJTIwc3RyZWV0JTIwbGlmZXxlbnwwfDB8fHwxNzk4MTE2OTE4fDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Follow current one-bedroom listings in Centro and Zona Histórica. Record furnishing, lease length, and utility inclusions; listings are asking prices, not signed rents.
-2. Request long-term quotes for comparable furnished and unfurnished apartments. Keep short-stay rates separate from annual-lease pricing.
-3. Create a dated groceries-only receipt basket from local stores rather than relying on student-oriented estimates.
-4. Ask landlords for recent electricity, water, heating, and internet bills for comparable homes.
-5. Review the MobiViseuDãoLafões tariff page and confirm the ticket or pass that applies to your age and status.
-6. Recalculate your dollar-to-euro planning amount using a current official reference rate, then separately price your bank or card fees. A short exploratory visit does not establish long-term residence eligibility; check applicable entry and residence rules before relying on a stay plan.
+1. Follow current one-bedroom listings in Centro and the historic zone, noting furnishing, lease length, and utility inclusions.
+2. Request long-term quotes for comparable furnished and unfurnished apartments, keeping short-stay rates separate.
+3. Build a groceries-only receipt basket from local stores.
+4. Ask landlords for recent electricity, water, heating, and internet bills.
+5. Review the MobiViseuDãoLafões tariff page and confirm the ticket or pass for your age.
+6. Check the D7 income and savings amounts with a Portuguese consulate, and get written health-insurance quotes.
+7. Get a cross-border tax estimate for your pension and Social Security.
+8. Recalculate your dollar-to-euro amount at a current rate, and price your bank or card fees separately.
 
 ![Viseu, Portugal neighborhood](https://images.unsplash.com/photo-1667527427147-7c364ec1892e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxWaXNldSUyMFBvcnR1Z2FsJTIwc3RyZWV0JTIwbGlmZXxlbnwwfDB8fHwxNzk4MTE2OTE4fDA&ixlib=rb-4.1.0&q=80&w=1080)
 
@@ -131,48 +125,51 @@ The appeal is that Viseu can be investigated apartment by apartment rather than 
 
 ### Does $2,000 equal about €1,873 in Viseu?
 
-At the European Central Bank’s December 23, 2026 reference rate, $2,000 equals approximately €1,873.39 before card, bank, or transfer-provider spreads and fees. The conversion does not establish whether that amount covers monthly living costs. ([European Central Bank reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.html))
+At the ECB's December 23, 2026 reference rate of $1.0678 per euro, $2,000 is about €1,873 before spreads and fees. [European Central Bank](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.html)
 
-### Is the displayed Viseu one-bedroom rent typical?
+### What does a one-bedroom cost in Viseu?
 
-No. It is an asking price from a rental-search result, not a citywide average or a verified signed lease. Availability, condition, furnishings, and lease terms can all change the number materially. ([Idealista Viseu one-bedroom rental search](https://www.idealista.pt/en/arrendar-casas/viseu/viseu/com-t1%2Capenas-apartamentos/))
+Numbeo's December 2026 estimates are €681 in the center and €547 outside it, from a small group of contributors. [Numbeo](https://www.numbeo.com/cost-of-living/in/Viseu)
 
-### Are groceries a fixed monthly amount for a retiree in Viseu?
+### Does $2,000 qualify for Portugal's D7 visa?
 
-No reliable retiree groceries-only total was established. Universidade Católica Portuguesa provides approximate student-oriented supermarket information, but it does not document a retiree basket or a clear groceries-only method. Price a consistent personal basket before treating food as a settled budget line. ([Universidade Católica Portuguesa, Living in Viseu](https://www.ucp.pt/aboutcatolica-campiviseu/living-viseu))
+Yes. The D7 needs €920 a month for 2026, with €970 approved for 2027, and about a year of that income in savings. [Portugal visa guide](https://mypaperwork.ai/blog/portugal-d7-visa-passive-income-savings-2026-2027)
 
-### Can I use a quoted bus price as my monthly transport budget?
+### How are U.S. pensions taxed in Portugal?
 
-Not yet. The official MobiViseuDãoLafões tariff page lists fare and pass categories, but the applicable current adult or senior cost for this plan needs confirmation. Check the operator’s current terms and eligibility rules before assigning a monthly transport figure. ([MobiViseuDãoLafões tariffs](https://mobiviseudaolafoes.pt/Tariff))
+At progressive rates up to 48%, since the flat 10% regime closed to new applicants on January 1, 2024. Social Security can be taxed by both countries, with a credit for U.S. tax. [Dixcart](https://www.dixcart.com/articles/retiring-to-portugal/)
 
-### Does the available information prove that $2,000 is enough for Viseu?
+### Does the available information prove $2,000 is enough?
 
-No. Rent, groceries, utilities, internet, transportation, healthcare, and other recurring expenses do not yet add up to a reproducible total. Treat $2,000 as a planning amount to test, not a confirmed all-in retirement budget. ([Idealista Viseu one-bedroom rental search](https://www.idealista.pt/en/arrendar-casas/viseu/viseu/com-t1%2Capenas-apartamentos/))
+It points that way: core costs and insurance are about €1,160 to €1,550. Taxes and medical bills still need quotes. [Numbeo](https://www.numbeo.com/cost-of-living/in/Viseu)
 
 ## Check Today's Information Before You Decide
 
 - [European Central Bank euro reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.html)
-- [Idealista Viseu one-bedroom rental search](https://www.idealista.pt/en/arrendar-casas/viseu/viseu/com-t1%2Capenas-apartamentos/)
+- [Numbeo: Cost of Living in Viseu](https://www.numbeo.com/cost-of-living/in/Viseu)
 - [MobiViseuDãoLafões tariffs](https://mobiviseudaolafoes.pt/Tariff)
-- [Universidade Católica Portuguesa living information for Viseu](https://www.ucp.pt/aboutcatolica-campiviseu/living-viseu)
+- [Universidade Católica Portuguesa: Living in Viseu](https://www.ucp.pt/aboutcatolica-campiviseu/living-viseu)
 - [U.S. Department of State Portugal Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/portugal.html)
 
 ## Sources & Verification
 
-- [European Central Bank, Euro foreign exchange reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.html) — supports the December 23, 2026 EUR/USD reference rate and the approximate conversion of $2,000.
-- [Idealista Viseu one-bedroom rental search](https://www.idealista.pt/en/arrendar-casas/viseu/viseu/com-t1%2Capenas-apartamentos/) — supports the existence of current Viseu one-bedroom asking listings and named listing areas.
-- [Universidade Católica Portuguesa, Living in Viseu](https://www.ucp.pt/aboutcatolica-campiviseu/living-viseu) — supports approximate student-oriented local spending references, not a retiree budget.
-- [MobiViseuDãoLafões, Tariff](https://mobiviseudaolafoes.pt/Tariff) — supports the availability of official ticket and pass categories and the tariff effective-date note.
-- [U.S. Department of State, Portugal Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/portugal.html) — supports Portugal’s Level 1 advisory and its caution regarding petty theft.
-
 Information checked: December 24, 2026
+
+- [European Central Bank](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html) — the USD reference rates for November and December 2026.
+- [Numbeo](https://www.numbeo.com/cost-of-living/in/Viseu) — crowd-sourced Viseu prices (small sample).
+- [Universidade Católica Portuguesa](https://www.ucp.pt/aboutcatolica-campiviseu/living-viseu) — student-oriented cost estimates.
+- [MobiViseuDãoLafões](https://mobiviseudaolafoes.pt/Tariff) — official fare and pass categories.
+- [MyPaperwork](https://mypaperwork.ai/blog/portugal-d7-visa-passive-income-savings-2026-2027) and [Ultimate Portugal](https://ultimateportugal.com/guides/d7-visa-portugal) — D7 amounts and the 2027 minimum wage (secondary).
+- [Grow in Portugal](https://www.growinportugal.com/healthcare-in-portugal-real-costs-and-gaps) and [Expatriate Healthcare](https://www.expatriatehealthcare.com/expat-country-guides/health-insurance-portugal/) — private insurance costs and access (secondary).
+- [Dixcart](https://www.dixcart.com/articles/retiring-to-portugal/) and [Relocate Handbook](https://relocatehandbook.com/tax-finance/retiring-in-portugal-from-us-2026) — pension tax treatment (secondary).
+- [U.S. Department of State](https://travel.state.gov/en/international-travel/travel-advisories/portugal.html) — Portugal's Level 1 advisory.
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
@@ -182,6 +179,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY COSTS**
 
-Viseu is worth a closer look if you are willing to do the unglamorous work before you fall in love with a rent listing. The city offers real one-bedroom listings to examine, and $2,000 gives you a clear planning figure to test. But anyone who wants a neat answer before pricing housing, food, bills, transit, and healthcare will be disappointed.
-
-This fits the retiree who enjoys checking the details and can spend a month gathering them. It may frustrate anyone seeking a ready-made promise of affordability. Let the apartment, the grocery receipts, and the monthly bills tell you whether Viseu fits your life—not just the exchange-rate conversion.
+Viseu is worth a closer look: core costs plus insurance of roughly €1,160 to €1,550 sit inside a $2,000 budget, and the income clears the D7 line. It suits a retiree who will test the apartment, the grocery basket, the insurance quotes, and the tax bill before committing. Let the receipts and the monthly bills decide, not the exchange-rate conversion.
