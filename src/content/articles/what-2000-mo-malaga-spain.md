@@ -1,160 +1,161 @@
 ---
-title: "What Rent Prices Look Like in Málaga, Spain"
+title: "What $2,000 a Month Buys in Málaga, Spain"
 category: Cost
 slug: what-2000-mo-malaga-spain
 date: 2026-12-20
 image: https://images.unsplash.com/photo-1526643039088-4120914af193?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxNYWxhZ2ElMjBTcGFpbiUyMGNvYXN0fGVufDB8MHx8fDE3OTc4MDA1Mjl8MA&ixlib=rb-4.1.0&q=80&w=1080
-description: "A practical look at Málaga asking rents, transport fares, and why a full $2,000 monthly budget needs more checking."
+description: "What $2,000 a month buys a retiree in Málaga: rent, groceries, health coverage, taxes, and the non-lucrative visa income test of about $2,569 a month."
 featured: false
 ---
 
-# What Rent Prices Look Like in Málaga, Spain
+# What $2,000 a Month Buys in Málaga, Spain
 
-**Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY COSTS
+**Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY RESIDENCY
 
-> **THE SHORT ANSWER:** A $2,000 monthly budget converts to about $1,868.46 at the European Central Bank’s December 18 reference rate, before bank fees and exchange spreads. In Málaga, individual one-bedroom asking listings included examples from about $963 to $1,177 monthly. That makes rent worth investigating, but it does not establish whether $2,000 covers groceries, utilities, healthcare, taxes, or the rest of ordinary life.
-
-A one-bedroom advertisement can make Málaga look immediately within reach. Then the questions that matter start arriving: Is it a long-term lease? Is it furnished? What will the monthly bills look like? And after rent, what is left for the life you actually want to live?
-
-The available figures offer a promising place to begin, not a finished retirement budget. Málaga’s current asking rents and local transport fares give you useful anchors. The rest of the monthly picture needs to be built apartment by apartment, route by route, and receipt by receipt.
+> **THE SHORT ANSWER:** $2,000 a month covers Málaga's everyday costs outside the center, with about $1,564 of core spending and $436 left over. The catch is residency: Spain's non-lucrative visa needs about $2,569 a month, so this income falls $569 short. A central rent shrinks the buffer to $18, and health coverage and Spanish tax come on top.
 
 ## Retirement Snapshot
 
-**Primary decision:**  
-Whether Málaga’s current asking rents leave enough room in a $2,000 monthly plan for costs that still need to be priced.
+**Primary decision:** Whether your income covers Málaga's costs after health coverage and tax, and whether it clears the visa income test.  
+**Best fit:** A renter who will live outside the center and can show a higher income or savings for residency.  
+**Biggest warning:** The visa income bar sits above this budget.  
+**Residency:** The non-lucrative visa requires 400% of Spain's monthly public income indicator (IPREM). The Spanish consulate in Washington sets the 2026 requirement at about $30,828 a year at the current rate.  
+**Safety:** The U.S. State Department rates Spain Level 2, "Exercise increased caution," for terrorism and unrest, issued July 31, 2026. Only Ceuta carries a higher level (Level 3). It lists no separate level for Málaga or Andalucía.  
+**Housing / daily life:** A one-bedroom averages $1,028 outside the center and $1,446 in it.  
+**Healthcare:** The visa requires private insurance with no co-payments. Public-system access through a paid scheme starts after one year of residence.  
 
-**Best fit:**  
-A renter willing to compare long-term listings carefully, confirm contract terms, and build a personal budget from actual bills and shopping prices.
+## The $2,000 Monthly Test in Málaga
 
-**Biggest warning:**  
-Available rent and transport figures do not support a full monthly-cost total or a reliable amount left after expenses.
+Prices come from Numbeo, based on 1,009 entries from 57 contributors over 12 months, last updated December 17, 2026. They are converted at the European Central Bank's reference rate of 1.0704 dollars per euro on December 18, 2026. Fifty-seven contributors is a modest sample, so treat each price as a guide.
 
-**Planning-budget lens:**  
-At the European Central Bank’s December 18, 2026 reference rate, $2,000 equaled about $1,868.46. That is not a bank or card rate, and transaction fees and exchange spreads are not included.
+**Headline budget:** $2,000 a month for one person  
+**1-bedroom long-term rent:** $1,028 outside the center, $1,446 in the center (averages, not quotes)  
+**Groceries / basic food:** $116 (a fixed monthly basket, so a floor)  
+**Utilities + internet + mobile:** $202 ($166 utilities for a 915-square-foot apartment, $27 internet, $9 mobile)  
+**Local transportation:** $26 for the regular monthly pass  
+**Dining / everyday extras:** $192 (assumption: 12 inexpensive restaurant meals at $14.53 and 8 cappuccinos at $2.24)  
+**Estimated core monthly spend:** $1,564 outside the center, $1,982 in the center  
+**Remaining buffer vs the $2,000 budget:** $436 outside the center, $18 in the center  
+**Income requirement:** About $2,569 a month for the non-lucrative visa  
+**Data confidence:** MODERATE  
+**GH Budget Read:** COULD WORK  
 
-**Housing / daily life:**  
-One-bedroom asking listings observed in Málaga included examples in Cortijo Alto, El Tejar–Hacienda Bizcochero, Perchel Sur–El Bulto, and Centro Histórico. Terms, furnishing, deposits, and availability require direct confirmation.
+The grocery basket is hypothetical: 8 liters of milk, 8 loaves of bread, 4 pounds of rice, 24 eggs, 1 pound of cheese, 8 pounds of chicken, 2 pounds of beef, 6 pounds each of apples, bananas, tomatoes, and potatoes, 4 pounds of onions, and 4 heads of lettuce. It leaves out oil, coffee, fish, drinks, and snacks, so real grocery spending runs higher. Budget extra for those.
 
-## The Rent Numbers Worth Following in Málaga
+Not in these totals: health coverage, Spanish tax, flights, and moving costs. After a year of residence, the *convenio especial* gives access to the public system for about $168 a month from age 65, which leaves $268 outside the center. Keeping Medicare Part B adds $203 on top of that and leaves $65. In the center, the same health costs push you $150 over budget. The buffer is unallocated, not spending money.
 
-The rent question is where a Málaga plan becomes concrete. Individual one-bedroom asking listings included examples from about $963 to $1,177 per month at the cited reference conversion. Those are real advertisements, not a city reduced to a single average—and that is useful when you are trying to judge whether a place deserves a closer look.
+## How Your Money Compares to the US
 
-But an advertisement is the start of the conversation, not the end. These listings do not guarantee a particular neighborhood price, a signed lease, or availability by the time you inquire. Furnishing, contract length, deposits, service charges, and utility arrangements can change what an apartment truly costs you each month.
+**How your money compares to the US:** An outside-center one-bedroom in Málaga averages $1,028, against a U.S. one-bedroom median of $1,526 (Zumper, November 2026), about 33% less. A central Málaga rent of $1,446 is about 5% less. The indexes measure differently, so treat this as direction, not a precise gap.
 
-Málaga’s citywide asking-rent indicator rose 7.2% year over year in November 2026. It tracks active listings by square meter, rather than completed leases or one-bedroom apartments. Treat it as a signal that the market is moving—and read every listing’s terms with the care you would give the rent itself.
-
-The contrast is important. A short furnished stay and a longer rental may carry very different conditions. Before you fall for an address, ask what comes with it and what does not.
-
-## Why $2,000 Is Still an Unfinished Málaga Budget
-
-The currency conversion is simple: at the cited ECB reference rate, $2,000 becomes about $1,868.46. Living on that amount is a different question.
-
-Rent and selected transport fares provide a useful beginning, but they do not fill in a dependable monthly plan for groceries, utilities plus internet, dining, health insurance or care, taxes, flights, residency expenses, furnishings, deposits, or emergency savings.
-
-That means the difference between an attractive rent and $2,000 is not spare cash. It is a blank space you still need to price. Ask for recent household bills for the specific apartment. Shop for the foods you expect to buy. Keep restaurant spending separate. Then the budget begins to resemble your life rather than a promising listing page.
-
-## What a Bus Fare Can—and Cannot—Tell You
-
-The Málaga-area transport consortium listed a fare of about $0.89 for an EMT bus leg paid with the applicable transport card product, using the ECB’s December 18 reference conversion. A zero-jump single ticket was about $1.71 on the same basis.
-
-Those small amounts are encouraging for testing a daily route, especially if you prefer not to depend on a car. They are not a monthly transportation budget. Route, transfers, and fare product all matter, and the published tariff period ran from July 15 through December 31, 2026. Check the current options against the trips you expect to make.
+## A Typical Day in Málaga
 
 **A Typical Day in Málaga**
 
-Your transport-only test might begin with a $0.89 EMT card leg, followed by another $0.89 card leg to get back. A zero-jump single ticket was about $1.71 at the same reference conversion. That is enough to test how you move through the city—not enough to turn an ordinary Tuesday into a complete daily budget without verified food, household, and housing costs.
+A cappuccino runs about $2.24, an inexpensive restaurant lunch about $14.53, and the monthly bus pass works out to about $0.85 a day. Groceries add about $3.87 a day over a month. That comes to roughly $21 before rent and utilities. These are averages, not prices at a specific café.
+
+## Residency, Health Coverage, and Taxes in Málaga
+
+**Residency.** The Spanish consulate in Washington says the non-lucrative visa needs 400% of the 2026 IPREM, which works out to about $30,828 a year, or $2,569 a month at 1.0704. Each dependent family member adds 100% of the IPREM, about $642 a month. Your income falls about $569 short each month. The consulate asks for bank statements from the last 3 months and certificates showing your balances and 12-month average. Ask your consulate whether savings can make up the gap.
+
+**Health coverage.** The visa requires insurance from a Spain-authorized insurer that covers everything the public system covers, with no co-payment or coverage limit. Travel insurance and insurance cards are not accepted. We found no sourced price for that plan, so get quotes before you count on the buffer. After one year of residence and registration, the *convenio especial* costs about $64 a month under 65 and $168 from age 65, according to a secondary guide that quotes the fees in euros. It cannot be used for a first visa application, and it does not cover outpatient prescription medicines.
+
+**Medicare at home.** In 2026, Original Medicare Part B costs $202.90 a month with a $283 yearly deductible, and the Part A deductible is $1,736 per hospital benefit period. [Original Medicare usually doesn't cover care outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.) Staying home may cost less than paying Part B and Spanish coverage at once, so price both.
+
+**Taxes.** Spain's tax agency says U.S. Social Security paid to a Spanish resident is taxable in Spain, and the U.S. may tax it too. Spain gives a credit for U.S. tax only when that tax is not based on citizenship, and you remain a U.S. citizen. This budget excludes Spanish tax, so estimate it before you rely on your income. You still file a U.S. return.
 
 ## Practical Comparison
 
-### Housing
-
+### Rent
 **What the evidence says:**  
-Málaga’s November 2026 citywide asking-rent indicator rose 7.2% year over year, while individual one-bedroom listings included asking examples from about $963 to $1,177 monthly at the cited reference conversion. The citywide indicator and individual listings measure different things.
-
+Outside the center, a one-bedroom averages $1,028, and in the center $1,446. Numbeo's outside-center range runs from about $819 to $1,391.  
 **What to check next:**  
-Compare current long-term listings and confirm furnishing, lease length, deposits, service charges, and actual household bills directly with the advertiser.
+Collect three dated long-term listings in the districts you would consider, with deposit and lease terms.
 
-### Transport
-
+### Everyday costs
 **What the evidence says:**  
-The published Málaga-area tariff table included an EMT transport-card leg of about $0.89 and a zero-jump single ticket of about $1.71 at the cited reference conversion. These are not monthly-cost estimates.
-
+Utilities run about $166, internet $27, mobile $9, and the fixed grocery basket $116.  
 **What to check next:**  
-Map the routes you expect to use and review current fare products and tariff dates.
+Ask landlords for recent utility bills and price a week of your own groceries.
 
-### Groceries
-
+### Healthcare
 **What the evidence says:**  
-A dependable Málaga groceries-only monthly total is not available from the figures used here.
-
+The visa requires private insurance with no co-payments, and the *convenio especial* costs about $168 a month from age 65 after a year of residence.  
 **What to check next:**  
-Create a quantity-defined basket from local supermarkets, record at least three item prices, and keep restaurant spending separate.
+Get written private-insurance quotes that meet the consulate's rules, and ask whether your plan qualifies.
 
-### Travel Planning
-
+### Residency and exchange rate
 **What the evidence says:**  
-The U.S. Department of State advised Americans to exercise increased caution in Spain in an advisory issued August 1, 2026. The advisory specifically called out Ceuta; it was not a Málaga-specific safety rating.
-
+The visa needs about $2,569 a month, and the ECB rate is 1.0704 dollars per euro.  
 **What to check next:**  
-Review the current Spain advisory again before travel.
+Ask the Spanish consulate for its current income figure and request actual transfer quotes.
 
 ## The Trade-Off
 
-Málaga gives you enough information to start asking smart questions. You can compare current one-bedroom listings, test likely bus routes, and look beyond a rental headline before you commit.
+**What you may gain:**  
+- Rent about 33% below the U.S. one-bedroom median outside the center.  
+- A $26 monthly transit pass.  
+- Public healthcare access after a year of residence.  
 
-What it cannot give you yet is certainty. A $2,000 plan still needs the costs that do not appear in an advertisement: actual household bills, groceries, healthcare, taxes, emergencies, and the practical details of getting settled.
+**What you may give up:**  
+- A budget that clears the visa income test.  
+- A cushion once health coverage and tax are added, especially in the center.  
+- Tax simplicity, since both countries may tax Social Security.  
 
 ![Málaga street scene](https://images.unsplash.com/photo-1647132343695-678d34d081c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxNYWxhZ2ElMjBTcGFpbiUyMHN0cmVldCUyMGxpZmV8ZW58MHwwfHx8MTc5NzgwMDUzMHww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Use the ECB conversion only as a dated reference, then obtain your bank or card provider’s actual exchange rate and fees before planning regular transfers.
-2. Compare current long-term one-bedroom listings in Cortijo Alto, El Tejar–Hacienda Bizcochero, Perchel Sur–El Bulto, and Centro Histórico.
-3. Confirm lease duration, furnishing, deposits, and any service charges directly with each advertiser.
-4. Ask prospective landlords or agents for recent electricity, water, heating, and internet bills for the specific dwelling.
-5. Build a groceries-only monthly basket from actual local products and quantities, keeping restaurant spending in a separate category.
-6. Check intended routes against the Málaga-area consortium’s current fare products and tariff dates, then review the U.S. travel advisory before travel.
+1. Collect three dated long-term rental listings outside the center and compare them with $1,028.
+2. Ask landlords for recent electricity, water, and internet bills and confirm what the rent includes.
+3. Price a month of your own groceries from current store prices and compare it with $116.
+4. Check the current monthly bus pass price at the Málaga transit authority against the $26 figure.
+5. Ask the Spanish consulate for its current non-lucrative income figure and insurance requirements.
+6. Ask a cross-border tax professional how Spain would tax your Social Security, and get actual transfer quotes.
 
 ![Málaga neighborhood](https://images.unsplash.com/photo-1738680980147-4d73d8da12bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNYWxhZ2ElMjBTcGFpbiUyMHN0cmVldCUyMGxpZmV8MHwwfHx8MTc5NzgwMDUzMHww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### Does $2,000 equal about $1,868 at the cited exchange rate?
+### How much is $2,000 in euros?
 
-Yes. Using the European Central Bank’s December 18, 2026 reference rate, $2,000 converts to about $1,868.46 before bank fees and exchange spreads. A reference rate is not necessarily the rate your bank or card provider will deliver. ([European Central Bank](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261218.pdf))
+One euro cost $1.0704 at the ECB reference rate on December 18, 2026, so $2,000 converts to roughly 1,868 in euros. Banks and card providers apply their own rates. ([ecb.europa.eu](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html))
 
-### Is the citywide asking-rent figure a one-bedroom apartment rent?
+### What does a one-bedroom apartment cost in Málaga?
 
-No. The Málaga figure is a citywide active-listing indicator measured per square meter, not a one-bedroom quote or a signed-rent average. It rose 7.2% year over year in November 2026. ([Idealista rental-price history](https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/andalucia/malaga-provincia/malaga/historico/))
+Numbeo's December 2026 averages are about $1,028 outside the center and $1,446 in the center. ([numbeo.com](https://www.numbeo.com/cost-of-living/in/Malaga))
 
-### Were one-bedroom rents below $1,200 observed in Málaga?
+### Does $2,000 meet Spain's non-lucrative visa income test?
 
-Yes. Individual asking listings included examples from about $963 to $1,177 monthly at the cited reference conversion. These were changing listing results, not a representative market range or guaranteed availability. ([Idealista one-bedroom listings](https://www.idealista.com/alquiler-viviendas/malaga-malaga/con-pisos%2Cde-un-dormitorio/))
+No. The consulate sets the test at 400% of the monthly IPREM, about $2,569 a month, so this income falls $569 short. ([exteriores.gob.es](https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx))
 
-### Can these figures prove that $2,000 covers all monthly costs in Málaga?
+### What does Medicare cost if I stay on it while living in Spain?
 
-No. Important recurring categories—including groceries, utilities plus internet, dining, healthcare, taxes, and emergency savings—do not yet form a complete monthly total. Treat rent and transport as starting points for your own test, not a finished retirement budget. ([Idealista one-bedroom listings](https://www.idealista.com/alquiler-viviendas/malaga-malaga/con-pisos%2Cde-un-dormitorio/))
+Original Medicare Part B costs $202.90 a month in 2026, and the program usually doesn't cover care outside the U.S. ([medicare.gov](https://www.medicare.gov/basics/costs/medicare-costs))
 
-### What does the U.S. travel advisory say about Málaga?
+### How is U.S. Social Security taxed in Spain?
 
-The U.S. Department of State advised Americans to exercise increased caution in Spain in an advisory issued August 1, 2026. It specifically advised reconsidering travel to Ceuta; Málaga was not named as an exception. ([U.S. Department of State Spain Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/spain.html))
+Under Article 20 of the treaty, Spain taxes it for residents, and the U.S. may tax it too, with a Spanish credit only for U.S. tax not based on citizenship, so budget for a second return. ([sede.agenciatributaria.gob.es](https://sede.agenciatributaria.gob.es/Sede/en_gb/ayuda/manuales-videos-folletos/folletos-residentes-rentas-extranjeras/estados-unidos.html))
 
-## Check Today’s Information Before You Decide
+## Check Today's Information Before You Decide
 
-- [European Central Bank EUR/USD reference observation](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261218.pdf)
-- [Idealista Málaga rental-price history](https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/andalucia/malaga-provincia/malaga/historico/)
-- [Idealista Málaga one-bedroom listings](https://www.idealista.com/alquiler-viviendas/malaga-malaga/con-pisos%2Cde-un-dormitorio/)
-- [Málaga-area transport consortium fares](https://ctmam.es/tarifas/)
-- [U.S. Department of State Spain Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/spain.html)
+- [U.S. State Department: Spain advisory](https://travel.state.gov/en/international-travel/travel-advisories/spain.html)
+- [Spanish consulate in Washington: non-working residence visa](https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx)
+- [Numbeo: cost of living in Málaga](https://www.numbeo.com/cost-of-living/in/Malaga)
+- [Medicare.gov: what you pay in 2026](https://www.medicare.gov/basics/costs/medicare-costs)
 
 ## Sources & Verification
 
-- [European Central Bank, Euro Foreign Exchange Reference Rates](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261218.pdf) — supports the December 18, 2026 reference conversion of $2,000 to about $1,868.46.
-- [Idealista, Málaga rental-price history](https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/andalucia/malaga-provincia/malaga/historico/) — supports the November 2026 Málaga city asking-rent indicator and its year-over-year change.
-- [Idealista, Málaga one-bedroom rental listings](https://www.idealista.com/alquiler-viviendas/malaga-malaga/con-pisos%2Cde-un-dormitorio/) — supports observed individual one-bedroom asking-listing examples.
-- [Consorcio de Transporte Metropolitano del Área de Málaga, tariffs](https://ctmam.es/tarifas/) — supports the published tariff amounts for the July 15–December 31, 2026 period.
-- [U.S. Department of State, Spain Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/spain.html) — supports the advisory urging increased caution in Spain and the specific notice regarding Ceuta.
+- [Numbeo Málaga](https://www.numbeo.com/cost-of-living/in/Malaga) — rent, utilities, internet, mobile, transit, food, and restaurant prices, last updated December 17, 2026.
+- [European Central Bank](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html) — 1.0704 dollars per euro on December 18, 2026.
+- [Spanish consulate in Washington: non-working residence visa](https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx) — 400% of IPREM rule, 2026 IPREM, documents and insurance requirements.
+- [U.S. State Department: Spain](https://travel.state.gov/en/international-travel/travel-advisories/spain.html) — Level 2 advisory issued July 31, 2026, Ceuta Level 3, via the department's advisory data feed.
+- [Medicare.gov: Medicare costs](https://www.medicare.gov/basics/costs/medicare-costs) — 2026 Part B premium and deductible, Part A deductible.
+- [Spanish tax agency: U.S. income of residents](https://sede.agenciatributaria.gob.es/Sede/en_gb/ayuda/manuales-videos-folletos/folletos-residentes-rentas-extranjeras/estados-unidos.html) — Social Security under Article 20 of the treaty.
+- [How to Spain: convenio especial](https://www.how-to-spain.com/insurance/convenio-especial) — monthly fees, eligibility, exclusions, updated October 2026 (secondary).
+- [Zumper national rent report](https://www.zumper.com/rent-research/national-rent-report) — U.S. one-bedroom median, November 2026.
 
-Information current as of December 20, 2026
+Information checked: December 21, 2026
 
 ## Related Golden Horizons Guides
 
@@ -169,8 +170,6 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 ## Final Verdict
 
-**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY COSTS**
+**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY RESIDENCY**
 
-Málaga’s observed one-bedroom asking rents make it worth a closer look for a renter prepared to investigate long-term housing carefully. It may suit you if you enjoy doing the legwork before making a commitment; it will frustrate you if you need a complete monthly answer before you arrive.
-
-Spend a month testing the apartment search, the bus routes, the everyday shopping, and the bills attached to the home you would actually rent. Málaga may still fit your plans—but the right answer starts after the listing catches your eye.
+Málaga's everyday costs fit your budget outside the center, with about $436 to spare before health coverage and tax. The harder question is residency, since the visa income test sits $569 above this income. Confirm the consulate's figure, get written insurance quotes, and price a tax return before you plan around the rent.
