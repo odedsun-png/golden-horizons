@@ -1,164 +1,155 @@
 ---
-title: "State Taxes on Social Security: What Changes When You Move Abroad?"
+title: "State Taxes on Social Security Abroad: 33 States Exempt It, but Your Old State May Still Claim You"
 category: Finance
 slug: state-tax-social-security-moving-abroad
 date: 2026-12-20
-image: "https://images.unsplash.com/photo-1771478752039-2f80ba167fcd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxzdW5ueSUyMHJldGlyZW1lbnQlMjBsaWZlc3R5bGV8ZW58MHwwfHx8MTc5Nzc5NzcxOXww&ixlib=rb-4.1.0&q=80&w=1080"
-description: "Moving abroad may not end state tax residency. Here is what retirees should check about Social Security, pensions, and other income before they go."
+image: https://images.unsplash.com/photo-1771478752039-2f80ba167fcd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxzdW5ueSUyMHJldGlyZW1lbnQlMjBsaWZlc3R5bGV8ZW58MHwwfHx8MTc5Nzc5NzcxOXww&ixlib=rb-4.1.0&q=80&w=1080
+description: "33 states fully exempt Social Security, but Virginia says living abroad doesn't end its residency. Check your old state's rules before you move."
 featured: false
 ---
 
-# State Taxes on Social Security: What Changes When You Move Abroad?
+# State Taxes on Social Security Abroad: 33 States Exempt It, but Your Old State May Still Claim You
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY RESIDENCY
 
-> **THE SHORT ANSWER:** Moving abroad doesn't automatically end your former state's tax claim, and states treat Social Security differently. For 2026, 33 states fully exempt benefits, seven limit the exemption, Montana offers none, and nine states have no broad-based income tax. Even in an exempting state, staying a resident can expose your pension, IRA withdrawals, and other income to state tax.
-
-Most retirees I'd talk to about moving abroad worry first about the foreign tax bill. The surprise usually comes from home. Your former state may still count you as a resident long after the moving boxes are unpacked, and that status can matter more than the Social Security rule itself.
+> **THE SHORT ANSWER:** For 2026, 33 states fully exempt Social Security benefits, 7 give a limited exemption, Montana gives none, and 9 have no broad-based income tax. The catch is that moving abroad doesn't automatically end your old state's claim on you. Virginia says living abroad doesn't end its residency, and it still requires a return. Check your old state's residency rules first, then its Social Security rules.
 
 ## Retirement Snapshot
 
-**Primary decision:** Whether your former state still treats you as a tax resident after an overseas move.  
-**Best fit:** Retirees who check residency rules before they change domicile or sell a home.  
-**Biggest warning:** Virginia says that living abroad doesn't end residency unless you establish domicile in another state, and that residents owe tax on their entire income.  
-**Residency:** State rules vary. An overseas move is a fact to examine, not an automatic answer.
+**Primary decision:** Whether your old state still counts you as a resident after you move abroad.
+**Best fit:** Retirees who can read their old state's residency rules and file a return if the state requires one.
+**Biggest warning:** A foreign address alone may not end state tax residency. Virginia, for example, treats you as a resident until you establish residency somewhere else.
+**Residency:** Each state sets its own tests, and your facts decide the result.
+**Federal tax:** Separate from state tax. Up to 85% of your benefits can be federally taxable.
 
-## Why Your Former State Still Matters
+## Which States Tax Social Security in 2026
 
-Virginia shows how a state can approach it, though it isn't a nationwide rule. Its tax authority says that a resident who moves outside the United States remains a domiciliary resident unless they establish domicile in another state, and that residents are taxed on income from any source. Virginia also treats someone who lives in the state or keeps a home there for more than 183 days as a resident.
+A July 30, 2026 report from the Connecticut General Assembly's Office of Legislative Research sorts the states.
 
-Virginia fully exempts Social Security, so the benefit isn't the exposure. The exposure is everything else: a pension, IRA or 401(k) withdrawals, and investment income, which a state can tax if it still counts you as a resident.
+- **33 states fully exempt benefits**, including Alabama, Arizona, California, Georgia, New York, Pennsylvania and Virginia.
+- **Seven give a limited exemption:** Colorado, Connecticut, Minnesota, New Mexico, Rhode Island, Utah and Vermont.
+- **One gives none:** Montana taxes the part of your benefits that is federally taxable.
+- **Nine have no broad-based income tax:** Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington and Wyoming.
 
-That doesn't mean every state reaches the same result. It does mean that "I live abroad now" is a fact, not an answer. Each state has its own domicile rules.
+The limits are income-based. Connecticut exempts benefits fully if your federal AGI is under $75,000 (single) or $100,000 (joint). Vermont's full exemption stops at $55,000 single and $70,000 joint, and phases out above that. Minnesota's is $84,490 single and $108,320 joint, using 2025 amounts that adjust for inflation.
 
-## The 2026 State Map
+Colorado uses age. Its revenue department says you can subtract all your benefits at 65 or older. At 55 to 64, the full subtraction applies at $75,000 AGI or less (single) or $95,000 or less (joint), and the cap is $20,000 above that.
 
-For tax year 2026, a Connecticut General Assembly report counts:
+## Why Residency Comes First
 
-- **33 states with a full exemption,** including Alabama and Virginia. West Virginia joins them in 2026.
-- **Seven states with a limited exemption:** Colorado, Connecticut, Minnesota, New Mexico, Rhode Island, Utah, and Vermont.
-- **One state with none:** Montana, which taxes the portion that is federally taxable.
-- **Nine states with no broad-based income tax:** Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington, and Wyoming.
+A state's Social Security rule only matters if the state still counts you as a resident. Virginia is a clear case. It says living abroad doesn't mean you're no longer a Virginia resident, and that unless you establish residency in another state, you remain a domiciliary resident and must file Virginia returns.
 
-The limited-exemption states depend on income, and the thresholds below are for the 2025 tax year. They're adjusted annually, so check your state's 2026 figures.
+That is true even though Virginia fully exempts Social Security benefits. The exemption covers the benefit. It doesn't tell you whether you still owe a return on other income, such as a pension, interest or rent.
 
-| State | Full exemption for adjusted gross income (AGI) up to | What happens above |
-|---|---|---|
-| Colorado | Age 65 and over, any income; ages 55 to 64: $75,000 single, $95,000 joint | Up to $20,000 deduction at ages 55 to 64 |
-| Connecticut | Under $75,000 single, under $100,000 joint | Partial deduction |
-| Minnesota | $84,490 single, $108,320 joint | Partial exemption |
-| New Mexico | $100,000 single, $150,000 joint | None |
-| Rhode Island | Under $107,000 single, under $133,750 joint | None |
-| Utah | A credit, not a full exemption; phases out above $54,000 single, $90,000 joint | The credit shrinks |
-| Vermont | $55,000 single, $70,000 joint | Phases out to zero by $65,000 and $80,000 |
+Virginia gives people abroad on May 1 until July 1 to file, if they attach a statement saying they were abroad.
 
-## The Other Tax Layers
+New York uses a day count too. Its 2026 nonresident instructions say you may be considered a resident if you spend 184 days or more in the state, counting any part of a day. Residency there turns on your facts.
 
-Federal, treaty, and foreign-country tax are separate questions.
+Not every state is this strict, and not every state is this lenient. Read your own state's guidance.
 
-**Federal.** U.S. citizens owe tax on worldwide income wherever they live. Whether your benefits are taxable depends on your income. For 2026, the base amounts are $25,000 for single filers and $32,000 for joint filers, and up to 85% of benefits can be taxable above $34,000 single or $44,000 joint.
+## What the IRS Says About Your Benefits
 
-Here's an example. A couple files jointly with $40,000 in benefits and $30,000 of other income. Half the benefits ($20,000) plus the other income gives $50,000, which is above the $44,000 tier. Under the Publication 915 worksheet, $11,100 of their benefits is taxable, or 27.75%.
+Your federal return is a separate question. The IRS says U.S. citizens abroad follow the same filing rules as at home, and the regular April 15 due date moves to June 15 if you live overseas.
 
-**Treaties.** IRS Publication 54 says that under certain treaties, U.S. Social Security benefits are exempt from U.S. tax if the country of residence taxes them. Treaties generally don't reduce U.S. taxes for citizens, though, and some states honor treaty provisions while others don't.
+Publication 915 sets the federal base amounts for 2026: $25,000 single and $32,000 married filing jointly. Above those, up to 50% of your benefits can be taxable. Above $34,000 single or $44,000 joint, up to 85% can be.
 
-**Destination country.** The Social Security Administration says many foreign governments tax U.S. Social Security benefits. Contact the country's embassy for the rule that applies to you.
+A state exemption doesn't change this. The IRS also says some states honor U.S. tax treaty provisions and some don't, so ask your state before you assume a treaty helps.
 
 ## Practical Comparison
 
 ### Former-state residency
 **What the evidence says:**
-Virginia says living abroad doesn't end residency without domicile elsewhere, and it applies a 183-day test.
+Virginia says living abroad doesn't end its residency, and you must still file. New York says 184 days or more in the state may make you a resident.
 **What to check next:**
-Download your state's residency and domicile guidance and read its home-ownership and day-count tests.
+Download your old state's residency and domicile guidance, and ask its tax department how it treats an overseas move.
 
-### State Social Security treatment
+### State Social Security rules
 **What the evidence says:**
-For 2026, 33 states fully exempt benefits, seven limit them, and Montana offers none.
+33 states fully exempt benefits for 2026, seven limit the exemption, and Montana gives none.
 **What to check next:**
-Look up your state's 2026 thresholds. The table above uses 2025 figures.
+Find your old state's current-year instructions and note any AGI or age limits.
 
-### Other income
+### Federal income tax
 **What the evidence says:**
-A state that still counts you as a resident may tax pensions and withdrawals, even if it exempts Social Security.
+Up to 85% of benefits can be taxable above $34,000 single or $44,000 joint, and the due date for people abroad is June 15.
 **What to check next:**
-List every income source and ask how the state taxes each for a resident living abroad.
+Run your own numbers in IRS Publication 915 before you assume a state exemption settles your tax.
 
-### Federal and treaty
+### Treaties
 **What the evidence says:**
-Up to 85% of benefits can be taxable, and some treaties exempt benefits from U.S. tax.
+The IRS says some states honor treaty provisions and some do not.
 **What to check next:**
-Read Publications 54 and 915, and check the treaty for your destination.
-
-### Foreign-country tax
-**What the evidence says:**
-Many foreign governments tax U.S. Social Security.
-**What to check next:**
-Ask the destination country's embassy or tax authority.
+Ask your old state's tax department in writing whether it honors the treaty with your new country.
 
 ## The Trade-Off
 
-The upside is real: most states exempt Social Security, and a state that no longer counts you as a resident may stop taxing your other income too. The catch is that a foreign address doesn't end state filing on its own, and a state can look past your mailing address to your domicile.
+**What you may gain:**
+- No state tax on benefits in 33 states, even if the state still counts you as a resident.
+- No state income tax at all if your old state is one of the nine without one.
+- A clear filing order: residency first, then state benefits rules, then federal.
+
+**What you may give up:**
+- A clean break from your old state, which may keep requiring returns.
+- Time spent on residency records, such as proof of where you live and where your ties are.
+- Certainty about what your new country does with your benefits, which depends on its own rules.
 
 ![United States tax residency paperwork](https://images.unsplash.com/photo-1553632168-eb4237620881?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxTb2NpYWwlMjBTZWN1cml0eSUyMG9mZmljZSUyMFVTQXxlbnwwfDB8fHwxNzk3ODA3MDA1fDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Identify the state that treated you as a resident before your move and download its residency guidance and return instructions.
-2. Check that state's treatment of Social Security for the tax year, and then its treatment of your other income.
-3. Ask the state tax authority, or a tax professional experienced with that state, how it evaluates an overseas domicile change on your facts.
-4. Gather records relevant to the residency determination. Don't assume one document alone changes domicile.
-5. Run your federal numbers with Publication 915, separately from the state question.
-6. Check your destination's tax treatment of U.S. Social Security and any treaty.
+1. Name the state that taxed you as a resident before you left, and download its residency and domicile guidance.
+2. Find that state's Social Security rule for the current tax year, and check any AGI or age limits against your income.
+3. Call or write the state tax department and ask in plain words how it treats a resident who moves abroad.
+4. Run your benefits through IRS Publication 915 to see what share is federally taxable.
+5. Ask the tax authority of the country where you plan to live how it taxes U.S. Social Security.
+6. Book a one-hour session with a tax preparer who files for Americans abroad and your old state.
 
 ![United States retirement tax planning daily life](https://images.unsplash.com/photo-1610307513730-d28f8639f1c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxTb2NpYWwlMjBTZWN1cml0eSUyMG9mZmljZSUyMFVTQXxlbnwwfDB8fHwxNzk3ODA3MDA1fDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### If I move abroad, does my former state automatically stop taxing me?
+### If I move abroad, does my old state stop taxing me?
 
-Not necessarily. Virginia says living abroad doesn't end residency unless you establish domicile in another state, and a resident owes tax on all income. [Virginia Tax](https://www.tax.virginia.gov/residency-status)
+Not automatically. Virginia says that living abroad doesn't end its residency unless you establish residency elsewhere, and a resident abroad must still file a Virginia return, due July 1 if you were abroad on May 1 ([tax.virginia.gov](https://www.tax.virginia.gov/residency-status))
 
-### Do all states tax Social Security benefits?
+### How many states tax Social Security benefits?
 
-No. For 2026, 33 states fully exempt them, seven offer limited exemptions, Montana offers none, and nine states have no broad-based income tax. [Connecticut General Assembly](https://www.cga.ct.gov/2026/rpt/pdf/2026-R-0106.pdf)
+Eight states tax them at least in part in 2026: 7 with a limited exemption and Montana with none, while 33 fully exempt them and 9 have no broad-based income tax ([cga.ct.gov](https://www.cga.ct.gov/2026/rpt/pdf/2026-R-0106.pdf))
 
-### How much of my Social Security can the federal government tax?
+### Does Colorado tax Social Security if I'm 65 or older?
 
-Up to 85%, depending on income and filing status. For 2026, the base amounts are $25,000 single and $32,000 joint. [IRS Publication 915](https://www.irs.gov/publications/p915)
+No. Colorado lets you subtract all of it at 65 or older, and at 55 to 64 the full subtraction applies at $75,000 AGI or less single, or $95,000 joint ([tax.colorado.gov](https://tax.colorado.gov/income-tax-topics-social-security-pensions-and-annuities))
 
-### Can a tax treaty help?
+### Does a state exemption settle my federal tax?
 
-Possibly. Under certain treaties, U.S. Social Security is exempt from U.S. tax if the country of residence taxes it, and states differ on honoring treaty provisions. [IRS Publication 54](https://www.irs.gov/publications/p54)
+No. For 2026 up to 85% of benefits can be federally taxable above $34,000 single or $44,000 joint, and 50% above $25,000 single or $32,000 joint ([irs.gov](https://www.irs.gov/publications/p915))
 
-### Could my new country tax my Social Security?
+### Can a day count make me a state resident?
 
-It may. Many foreign governments tax U.S. benefits, so contact the country's embassy. [Social Security Administration](https://www.ssa.gov/international/AlienTax_reference_2.html)
+It can. New York says you may be considered a resident if you spend 184 days or more in the state, and any part of a day counts as a day ([tax.ny.gov](https://www.tax.ny.gov/forms/current-forms/it/it203i.htm))
 
 ## Check Today's Information Before You Decide
 
-- [Connecticut General Assembly: state Social Security exemptions](https://www.cga.ct.gov/2026/rpt/pdf/2026-R-0106.pdf)
-- [Virginia Tax: Residency Status](https://www.tax.virginia.gov/residency-status)
-- [IRS Publication 915](https://www.irs.gov/publications/p915)
-- [IRS Publication 54](https://www.irs.gov/publications/p54)
-- [Social Security Administration: federal income taxes and your benefits](https://www.ssa.gov/international/AlienTax_reference_2.html)
+Tax rules change each year, and the income limits above shift with inflation. Before you act, read your old state's current-year instructions and confirm its residency rules. We did not review individual state treaty rules. We also did not cover what your destination country does with U.S. benefits, so ask its tax authority.
 
 ## Sources & Verification
 
-- [Connecticut General Assembly, Office of Legislative Research](https://www.cga.ct.gov/2026/rpt/pdf/2026-R-0106.pdf) — 2026 state exemption counts and 2025-year thresholds.
-- [Virginia Tax, Residency Status](https://www.tax.virginia.gov/residency-status) — domicile, the 183-day test, and residents abroad.
-- [IRS Publication 915 (2026)](https://www.irs.gov/publications/p915) — base amounts and the taxable-benefits worksheet.
-- [IRS Publication 54](https://www.irs.gov/publications/p54) — worldwide income and treaty exemptions.
-- [Social Security Administration](https://www.ssa.gov/international/AlienTax_reference_2.html) — foreign-government taxation of benefits.
+- [Connecticut General Assembly (OLR), State Income Tax Exemptions on Social Security Benefits](https://www.cga.ct.gov/2026/rpt/pdf/2026-R-0106.pdf): 2026 state counts and limited-exemption thresholds, July 30, 2026.
+- [Virginia Tax, Residency Status](https://www.tax.virginia.gov/residency-status): residents living abroad, filing and July 1 deadline.
+- [Colorado Department of Revenue, Social Security, Pensions and Annuities](https://tax.colorado.gov/income-tax-topics-social-security-pensions-and-annuities): age 65 and 55 to 64 subtractions.
+- [New York Tax Department, IT-203 Instructions](https://www.tax.ny.gov/forms/current-forms/it/it203i.htm): 184-day residency test.
+- [IRS Publication 915](https://www.irs.gov/publications/p915): federal base amounts and 85% rule.
+- [IRS, U.S. Citizens and Resident Aliens Abroad](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad): June 15 due date for people abroad.
+- [IRS, Tax Treaties](https://www.irs.gov/individuals/international-taxpayers/tax-treaties): states differ on treaty provisions.
 
-Information checked: December 22, 2026
+Information checked: December 21, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
@@ -166,6 +157,6 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 ## Final Verdict
 
-**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY RESIDENCY**
+In 33 states your benefits are exempt, but that only helps once you know whether your old state still counts you as a resident. Read its residency rules, ask its tax department in writing, and run your federal numbers before you leave.
 
-This suits the retiree willing to do one unglamorous piece of planning first: confirm how the former state sees the move. Separate residency, state treatment, federal tax, and destination-country rules, and you can leave with fewer surprises.
+**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY RESIDENCY**
