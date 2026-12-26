@@ -4,105 +4,112 @@ category: Visa
 slug: france-long-stay-visa-american-retirees
 date: 2026-12-03
 image: https://images.unsplash.com/photo-1505753065532-68713e211a3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxGcmFuY2UlMjBsYW5kc2NhcGV8ZW58MHwwfHx8MTc5NjM0ODYzM3ww&ixlib=rb-4.1.0&q=80&w=1080
-description: "What American retirees need to document for France’s long-stay visitor visa, including resources, insurance, housing, and residence steps."
+description: "France asks about $19,514 a year in net income from a retiree on its visitor route. See the insurance, housing and renewal steps."
 featured: false
 ---
-
 # France Long-Stay Visitor Visa for American Retirees — What You Must Know About Income, Insurance, and Accommodation
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
 
-> **THE SHORT ANSWER:** Yes. Americans can apply for France's long-stay visitor visa to stay more than three months and up to a year, as long as they won't work. France sets the minimum resources for a single person at about $1,626 a month in net income. You'll also need health insurance covering the whole stay, proof of housing, and a signed promise not to work. Your consulate makes the final call on your file.
+> **THE SHORT ANSWER:** Yes, Americans can apply for France's long-stay visa as a visitor and stay from 3 months up to 1 year, as long as they don't work. France's visitor residence-card page sets the minimum resources for one person at about $19,514 a year net, or about $1,626 a month. You also need health insurance for the whole stay and a place to live. The catch: your consulate decides your file, and Original Medicare usually won't pay for care in France.
 
-How much does France expect an American retiree to have? Unlike many visas, this one comes with a number. France's official visitor residence-card page sets the minimum resources for one person, and consulates are reported to use the same benchmark for the visa.
+How much does France expect an American retiree to have? Unlike many visas, this one comes with a number: about $1,626 a month in net income for one person, per the official residence-card page.
 
-The number is only one third of the file. France also wants to see health insurance for the full stay and a place to live, and you must formally agree not to work.
+That number is only one part of the file. France also wants health insurance for the full stay and proof of housing, and you must promise not to work.
 
 ## Retirement Snapshot
 
-**Primary decision:** Whether your documented income, insurance, and housing fit together for a year in France without working.
+**Primary decision:**
+Whether your income, insurance, and housing fit together for a year in France without working.
 
-**Best fit:** Retirees with steady pension, Social Security, or investment income, and a housing plan they can document.
+**Best fit:**
+Retirees with steady pension, Social Security, or investment income and a housing plan they can document.
 
-**Biggest warning:** The visa doesn't allow you to work, and Medicare usually won't pay for care in France.
+**Biggest warning:**
+The visa doesn't allow you to work or receive social benefits, and Medicare usually won't pay for care in France.
 
-**Planning-budget lens:** The income benchmark is a floor for the file, not a living budget. Housing, insurance, and day-to-day costs come on top.
+**Residency:**
+The visa is a VLS-TS, valid 4 to 12 months. You validate it online within 3 months of arrival, and staying past its end means applying for a residence card.
 
-**Residency:** The visa is a VLS-TS, which you must validate online after arrival, and staying past its end means applying for a residence permit.
+**Healthcare:**
+You need insurance covering your stay. At home in 2026, Original Medicare Part A has a $1,736 deductible and Part B has a $283 deductible.
 
-**Healthcare:** You need private cover for the stay, and public coverage through PUMa becomes available after three months of residence.
-
-**Housing / daily life:** France-Visas asks you to prove your accommodation, and guides list leases, deeds, and host attestations.
+**Safety:**
+The U.S. State Department rates France Level 2, Exercise Increased Caution (October 20, 2026).
 
 ## The Income Benchmark
 
-Service-Public sets the minimum resources for a single person at €18,023.34 net a year for the visitor residence card, or about $19,514, or about $1,626 a month. [527][515] That matches the net minimum wage (SMIC) after its December 1, 2026 increase. The figure converts at the European Central Bank's December 3 reference rate. [505]
+Service-Public sets the minimum resources for one person at about $19,514 net a year for the visitor residence card, converted at the European Central Bank's December 3, 2026 rate of 1.0827 dollars per euro, which is about $1,626 a month. The official figure is set in euros. The page was verified December 1, 2026.
 
-Consulates assess your visa file for the stay itself, so ask yours which standard it applies. Acceptable proof includes bank statements, pension statements, and statements from other sources of income. [527]
+That figure is stated for the residence card, the step you take after the visa. Ask your consulate which standard it applies to your visa file.
+
+The benchmark is a floor for the file, not a living budget. Rent, insurance, and daily costs come on top. Service-Public's checklist asks for proof of resources that reach the annual minimum.
 
 ## What the File Needs
 
-France-Visas asks applicants to prove their situation (such as retirement), their resources, their accommodation, and their medical cover in France. You must also formally agree not to engage in any professional activity. [526] Service-Public adds that the visa doesn't allow work or social benefits. [496]
+The Service-Public long-stay visa page says the passport must be valid at least 3 months after the visa ends. It also needs at least 2 blank pages and an issue date under 10 years ago. The same page says this visa does not allow you to work or receive social benefits.
 
-Beyond that, the passport must be valid at least three months after the visa ends, with two blank pages and an issue date under 10 years ago. [496] Apply with the French consulate covering your place of residence, and let the France-Visas online assistant build your exact document list.
+For the residence card, Service-Public lists proof of resources, health insurance covering your stay, proof of address, and a handwritten sworn statement that you won't work in France. Expect the visa file to ask for similar proof, and ask your consulate for its exact list.
 
 ## Insurance and Healthcare
 
-Your insurance has to cover the full stay. Guides cite hospitalization and repatriation cover and a minimum of about $32,481 where required, and say travel policies don't count. [497][501] Ask your insurer for a written certificate before you apply.
+Service-Public requires health insurance covering the duration of your stay, with a certificate. Ask your insurer for that certificate in writing before you apply, and ask your consulate whether the policy is accepted.
 
-Medicare is not a plan for France. It usually doesn't pay for care outside the U.S., with limited exceptions. [25] Americans have no S1 form, which is the document that moves a European pensioner's healthcare rights to France. The usual path is private cover first, then an application to PUMa, the public scheme, after three months of stable residence. [497]
+Medicare is not a plan for France. Medicare.gov says it generally doesn't cover care outside the U.S., apart from narrow exceptions such as an emergency when the foreign hospital is closer than a U.S. one. Medicare drug plans don't cover prescriptions bought abroad.
 
-PUMa brings its own costs. Inactive residents pay a contribution called CSM on capital income above an annual threshold. Public reimbursement covers only about 70% of standard costs, and a complementary mutuelle fills the gap. [497] Confirm these steps with the relevant French authority and your insurer.
+For comparison, CMS lists the 2026 Part A inpatient deductible at $1,736 and the Part B deductible at $283, with a standard Part B premium of $202.90 a month. Keeping Part B while abroad is a separate decision. Ask Social Security and your Medigap insurer what happens to your coverage if you pause it.
+
+Ask the French authorities how public health coverage works for long-stay visitors, and what it costs, before you count on it.
 
 ## After You Arrive
 
-France-Visas says this visa is issued as a VLS-TS, a long-stay visa valid as a residence permit, so you must validate it online with the ANEF portal within three months of arrival. [513][526] The visa lasts up to a year.
+A VLS-TS visa serves as a residence permit. Service-Public says you must validate it within 3 months of arriving in France, and you pay a fee on top of the visa fee.
 
-To stay longer, you apply for the temporary "visiteur" residence card online, between four months and two months before your visa or card expires. First issuance costs €350, or about $379. [527] The same conditions apply: resources, insurance, and no work. The consulate sets the visa fee, so check the France-Visas price list for your country.
+To stay longer, you apply online for the temporary "visiteur" residence card. File no earlier than 4 months and no later than 2 months before your visa or card expires. First issuance costs about $379 (converted at the same rate), and filing late can add a regularization fee. Check the current visa fee with your consulate.
 
 ## Practical Comparison
 
 ### Income documentation
 
-**What the evidence says:**  
-Service-Public sets the minimum for one person at about $1,626 a month net, which equals the net minimum wage.
+**What the evidence says:**
+Service-Public sets the minimum for one person at about $19,514 a year net, or about $1,626 a month.
 
-**What to check next:**  
+**What to check next:**
 Ask your consulate which standard it applies, and gather statements showing steady income.
 
 ### Health insurance
 
-**What the evidence says:**  
-You need cover for the whole stay, and travel policies are rejected. Medicare usually won't pay for care in France.
+**What the evidence says:**
+You need cover for the whole stay, with a certificate. Medicare generally doesn't pay for care in France.
 
-**What to check next:**  
-Get a written certificate covering hospitalization and repatriation, and ask whether the consulate accepts it.
+**What to check next:**
+Get a written certificate from your insurer and ask whether the consulate accepts it.
 
 ### Accommodation
 
-**What the evidence says:**  
-France-Visas requires proof of accommodation, and guides list a lease, a deed, or a host attestation.
+**What the evidence says:**
+Service-Public asks for proof of address for the residence card. Consulates set their own housing rules for the visa.
 
-**What to check next:**  
-Confirm which housing documents your consulate accepts before you sign a lease.
+**What to check next:**
+Ask which housing documents your consulate accepts before you sign a lease.
 
 ### Staying longer
 
-**What the evidence says:**  
-The visa lasts up to a year, and renewal means applying online for the visitor residence card.
+**What the evidence says:**
+The visa lasts up to 1 year. Renewal means applying online for the visitor residence card, which costs about $379 on first issuance.
 
-**What to check next:**  
-Note the four-to-two-month application window and plan for the card fee.
+**What to check next:**
+Note the 4-to-2-month application window and put it on a calendar.
 
 ## The Trade-Off
 
-### What you may gain:
+**What you may gain:**
 
-- A lawful route to live in France for up to a year, with Schengen travel during validity.
+- A lawful route to live in France for up to 1 year, with Schengen travel of up to 90 days during validity.
 - A clear income benchmark, published by the French government.
-- A path to a renewable visitor residence card and PUMa after three months.
+- A path to a renewable visitor residence card.
 
-### What you may give up:
+**What you may give up:**
 
 - The right to work in France or claim social benefits.
 - Medicare as a source of coverage for care in France.
@@ -125,42 +132,41 @@ Note the four-to-two-month application window and plan for the card fee.
 
 ### Can an American retiree stay in France for more than three months?
 
-Yes, with a long-stay visitor visa issued as a VLS-TS. You must prove your resources, accommodation, and medical cover, and agree not to work. ([France-Visas](https://france-visas.gouv.fr/en/sejour-touristique-de-plus-de-3-mois))
+Yes, a long-stay visa allows 1 stay of more than 3 months and up to 1 year, with up to 90 days of Schengen travel during validity. You must also agree not to work. ([service-public.gouv.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F16162?lang=en))
 
 ### What minimum income does France require?
 
-Service-Public sets €18,023.34 net a year for one person on the visitor residence card, about $19,514 a year. ([Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F302))
+France sets about $19,514 a year net for one person on the visitor residence card, using the European Central Bank's December 3, 2026 rate of 1.0827 dollars per euro. That is about $1,626 a month. ([ecb.europa.eu](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html))
 
-### Do I need health insurance, and does Medicare cover me?
+### Does Medicare cover me in France?
 
-You need insurance covering your stay, and Medicare usually doesn't pay for care outside the U.S. ([Medicare](https://www.medicare.gov/coverage/travel-outside-the-u.s.), [Selectra](https://en.selectra.info/moving-to-france/settling/retiring))
+Generally no, because Medicare doesn't cover care outside the U.S. except in 3 narrow cases, such as an emergency where a foreign hospital is closer than a U.S. one. ([medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.))
 
-### Can I work in France on this visa?
+### What does Medicare cost me at home in 2026?
 
-No. You must formally agree not to work, and the visa doesn't allow work or social benefits. ([Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F16162?lang=en&pubDate=20250413))
+The 2026 Part A inpatient deductible is $1,736 and the Part B deductible is $283, with a $202.90 monthly Part B premium. ([cms.gov](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles))
 
-### What happens after I arrive, and can I stay longer?
+### Is France safe for older travelers?
 
-You validate the visa online within three months. To stay beyond its end, you apply for a visitor residence card at the prefecture. ([France-Visas](https://www.france-visas.gouv.fr/en/visa-de-long-sejour), [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F302))
+France is Level 2 of 4, Exercise Increased Caution, in the State Department advisory dated October 20, 2026. ([cadataapi.state.gov](https://cadataapi.state.gov/api/TravelAdvisories))
 
 ## Check Today's Information Before You Decide
 
-- [France-Visas: Tourist stay of more than 3 months](https://france-visas.gouv.fr/en/sejour-touristique-de-plus-de-3-mois)
-- [France-Visas: Long-stay visa](https://www.france-visas.gouv.fr/en/visa-de-long-sejour)
-- [Service-Public: Visitor residence card](https://www.service-public.gouv.fr/particuliers/vosdroits/F302)
+- [Service-Public: Visitor residence card](https://www.service-public.gouv.fr/particuliers/vosdroits/F302?lang=en)
+- [Service-Public: Long-stay visa](https://www.service-public.gouv.fr/particuliers/vosdroits/F16162?lang=en)
 - [Medicare: Travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
+- [France-Visas: official application site](https://france-visas.gouv.fr/en/sejour-touristique-de-plus-de-3-mois)
 
 ## Sources & Verification
 
-- [France-Visas: Tourist stay of more than 3 months](https://france-visas.gouv.fr/en/sejour-touristique-de-plus-de-3-mois) — the visitor visa, what you must prove, and the no-work agreement.
-- [France-Visas: Long-stay visa](https://www.france-visas.gouv.fr/en/visa-de-long-sejour) — VLS-TS validation within three months and extension through the prefecture.
-- [Service-Public: Visitor residence card](https://www.service-public.gouv.fr/particuliers/vosdroits/F302) — the minimum-resources figure, documents, the application window, and the €350 fee; updated December 1, 2026.
-- [Service-Public: Long-stay visa](https://www.service-public.gouv.fr/particuliers/vosdroits/F16162?lang=en&pubDate=20250413) — duration, passport rules, and the ban on work; verified October 9, 2026.
-- [Medicare: Travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — Medicare usually doesn't cover care outside the U.S.
-- [Selectra: Retiring in France](https://en.selectra.info/moving-to-france/settling/retiring) — a commercial guide for insurance, PUMa, CSM, and mutuelle context.
-- [European Central Bank: reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html) — the December 3, 2026 rate used for dollar conversions.
+- [Service-Public: Visitor residence card](https://www.service-public.gouv.fr/particuliers/vosdroits/F302?lang=en) — the annual minimum resources, documents, the application window, and the 350 euro fee; verified December 1, 2026.
+- [Service-Public: Long-stay visa](https://www.service-public.gouv.fr/particuliers/vosdroits/F16162?lang=en) — duration, validation within 3 months, passport rules, and the work ban; verified October 9, 2026.
+- [Medicare: Travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — Medicare generally doesn't cover care outside the U.S.
+- [CMS: 2026 Medicare Parts A & B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles) — the 2026 deductibles and Part B premium.
+- [European Central Bank: reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html) — 1.0827 dollars per euro, December 3, 2026.
+- [U.S. State Department: Travel Advisories feed](https://cadataapi.state.gov/api/TravelAdvisories) — France Level 2, October 20, 2026.
 
-Information checked: December 3, 2026
+Information checked: December 4, 2026
 
 ## Related Golden Horizons Guides
 
