@@ -21,11 +21,11 @@ featured: false
 **Warning:** The visa gives discounts, not insurance, and some discount rules change in 2027.
 **Residency:** You file in Panama through a lawyer, after authenticating documents at home. Law firms describe the status as permanent from approval.
 **Healthcare:** Neither the visa nor its discounts replace insurance.
-**Safety:** The U.S. State Department rates Panama Level 2, "Exercise increased caution," reissued August 19, 2026, with Level 4 areas near the Colombian border.
+**Safety:** The U.S. State Department rates Panama Level 2, "Exercise increased caution," reissued August 18, 2026, with "Do not travel" areas in parts of the Darién Region and the Mosquito Gulf.
 
 ## Who Qualifies, and Who Doesn't?
 
-The test is a pension for life, not a bank balance. The Embassy of Panama accepts income from a government program or a private corporation, and names Social Security, military, state, and police pensions as examples. The applicant must be at least 18, and each dependent raises the requirement by $250 a month:
+The test is a pension for life, not a bank balance. The Embassy of Panama accepts income from a government program or a private corporation, and names Social Security, military, state, and police pensions as examples. The applicant must be at least 18, and each dependent raises the requirement:
 
 - **Single applicant:** $1,000 a month
 - **Couple:** $1,250 a month
@@ -85,7 +85,7 @@ Panama's Law 6 of 1987 guarantees the discounts below. You ask for them, usually
 - **Medicines:** 10% off.
 - **Restaurants:** 25% off an individual meal and 15% at franchises. ACODECO says the discount can't be combined with a daily promotion.
 
-Sources conflict in places. A March report listed restaurants at 20%, but ACODECO's June statement and a law-firm table say 25%. Some publications quote 20% on medicines, but the law text says 10%. ACODECO recorded 93 non-compliance cases in the first two months of 2026 and imposed 12 sanctions totaling $16,000. If a business skips a discount, ask for the Jubilado rate.
+Sources conflict in places. A March report listed restaurants at 20%, but ACODECO's June statement and a law-firm table say 25%. Some publications quote 20% on medicines, but the law text says 10%. If a business skips a discount, ask for the Jubilado rate.
 
 You also get a one-time duty exemption on household goods up to $10,000 and a duty exemption on one vehicle every two years, subject to customs conditions.
 
@@ -95,7 +95,7 @@ Law 562, signed November 2, 2026, takes effect six months after publication, aro
 
 ## Does the Visa Include Health Coverage?
 
-No. It gives discounts, not coverage, and the public Caja de Seguro Social is built mainly for people who work in Panama. Medicare generally doesn't pay for care abroad. Relocation sites put private plans near age 60 at roughly $144 to $232 a month for a hospital-network plan and $250 to $415 for local insurers, and many local insurers stop accepting new applicants between 65 and 70. One guide puts international plans at $375 or more a month for retirees 65 and over. Request quotes for your age before you move.
+No. It gives discounts, not coverage, and the public Caja de Seguro Social is built mainly for people who work in Panama. Medicare generally doesn't pay for care abroad. Relocation sites put private plans near age 60 at roughly $144 to $232 a month for a hospital-network plan and $250 to $415 for local insurers, and many local insurers stop accepting new applicants between 65 and 70. Request quotes for your age before you move.
 
 ## Taxes and Staying Rules
 
@@ -103,7 +103,7 @@ Law firms say Panama taxes only Panamanian-source income, so a foreign pension i
 
 ## Panama City Cost Context
 
-This isn't a budget, since insurance, taxes, and flights are not included. Numbeo, updated December 5, 2026, averages a one-bedroom at $1,385 in the center and $976 outside it. Utilities for a 915-square-foot apartment average $122, internet $45, and the monthly transit pass $21. Wise lists groceries at $296 a month per person.
+This isn't a budget, since insurance, taxes, and flights are not included. Numbeo, updated December 5, 2026, averages a one-bedroom at $1,385 in the center and $976 outside it. Utilities for a 915-square-foot apartment average $122, internet $45, and the monthly transit pass $21.
 
 ## Practical Comparison
 
@@ -160,23 +160,23 @@ Request quotes from local and international insurers for your age.
 
 ### What income does the Pensionado visa require?
 
-A lifetime pension of at least $1,000 a month for the main applicant, plus $250 a month for each dependent. [Embassy of Panama](https://www.embassyofpanama.org/retire-in-panama)
+The main applicant needs a lifetime pension of at least $1,000 a month, plus $250 for each dependent ([embassyofpanama.org](https://www.embassyofpanama.org/retire-in-panama))
 
 ### Does Social Security count?
 
-Yes. A government program such as Social Security qualifies when the benefit letter shows the monthly amount. Savings withdrawals, rent, and dividends do not count. [DTR Abogados](https://dtrabogados.com/en/panama-pensionado-visa/)
+Yes, a government program such as Social Security counts toward the $1,000 minimum when the benefit letter shows the monthly amount and that it is paid for life, while savings withdrawals, rent, and dividends do not count ([dtrabogados.com](https://dtrabogados.com/en/panama-pensionado-visa/))
 
 ### Can I apply from the United States?
 
-No. You must apply in Panama through a Panamanian attorney, though you can enter as a tourist and change your status there. Documents must be authenticated before you file. [Embassy of Panama](https://www.embassyofpanama.org/retire-in-panama)
+No, the application is filed inside Panama through a Panamanian lawyer, and you can enter as a tourist, with 1 trip to file and a second to collect the permanent card ([rglawfirmpa.com](https://www.rglawfirmpa.com/en/panama-pensionado-visa))
 
 ### Which discounts apply today, and what changes in 2027?
 
-Current discounts include 50% off entertainment, 25% off airfare, utilities, and restaurant meals, and 20% off doctors. A new law raises medicine and consultation discounts from about May 2027. [Newsroom Panama](https://newsroompanama.com/2026/06/13/restaurant-discounts-for-retirees-when-they-apply-according-to-acodeco/)
+Restaurants give 25% off an individual meal today, and Law 562 is reported to raise the medicine discount to 20% from about May 2027 ([newsroompanama.com](https://newsroompanama.com/2026/06/13/restaurant-discounts-for-retirees-when-they-apply-according-to-acodeco/))
 
 ### Does the visa include health insurance?
 
-No. It gives discounts, not coverage, and most retirees buy a private plan. [Turnkey Panamá](https://www.turnkeypanama.com/healthcare-panama)
+No, the visa gives 0 coverage, only discounts, so most retirees buy a private plan ([turnkeypanama.com](https://www.turnkeypanama.com/healthcare-panama))
 
 ## Check Today's Information Before You Decide
 
@@ -190,23 +190,20 @@ No. It gives discounts, not coverage, and most retirees buy a private plan. [Tur
 - [Embassy of Panama: Retire in Panama](https://www.embassyofpanama.org/retire-in-panama) — income rule, minimum age, filing route, documents, and the discount list.
 - [DTR Abogados: Pensionado visa](https://dtrabogados.com/en/panama-pensionado-visa/) — law-firm guide explaining the immigration service's checklist, permanent status, combined pensions, and the Rentista Retirado route.
 - [RG Business & Property Law Firm: Pensionado visa](https://www.rglawfirmpa.com/en/panama-pensionado-visa) — law-firm guide with costs, timeline, discount table, and income types that don't qualify.
-- [Newsroom Panama: ACODECO enforcement (March 2026)](https://newsroompanama.com/2026/03/31/acodeco-reminds-retirees-of-benefits-and-reports-non-compliance-regarding-discounts-of-up-to-50/) — non-compliance cases and sanctions.
-- [Newsroom Panama: restaurant discounts (June 2026)](https://newsroompanama.com/2026/06/13/restaurant-discounts-for-retirees-when-they-apply-according-to-acodeco/) — restaurant discount and the promotion rule.
+- - [Newsroom Panama: restaurant discounts (June 2026)](https://newsroompanama.com/2026/06/13/restaurant-discounts-for-retirees-when-they-apply-according-to-acodeco/) — restaurant discount and the promotion rule.
 - [Panama Properties: Law 562](https://www.panama-properties.com/post/panama-pensionado-discounts-law-562) — new discounts and the May 2027 start date (secondary).
 - [Numbeo Panama City](https://www.numbeo.com/cost-of-living/in/Panama-City) — rent, utilities, and transit, December 2026.
-- [Wise Panama City](https://wise.com/us/cost-of-living/panama/panama-city) — grocery average.
 - [Turnkey Panamá: healthcare](https://www.turnkeypanama.com/healthcare-panama) — private plan costs (secondary).
-- [Expat Retire Guide: Panama](https://expatretireguide.com/countries/panama/) — international plan costs for retirees (secondary).
-- [U.S. State Department: Panama advisory](https://travel.state.gov/en/international-travel/travel-advisories/panama.html) — Level 2, August 19, 2026.
+- [U.S. State Department: Panama advisory](https://travel.state.gov/en/international-travel/travel-advisories/panama.html) — Level 2, August 18, 2026 (State Department advisory feed).
 
-Information checked: December 7, 2026
+Information checked: December 8, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
