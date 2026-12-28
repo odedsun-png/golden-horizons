@@ -3,8 +3,8 @@ title: "Popayán, Colombia: The White City With Mild Temperatures Year-Round"
 category: Hidden Gem
 slug: popayan-colombia-white-city
 date: 2026-12-28
-image: https://images.unsplash.com/photo-1532443603613-61fa154742cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxQb3BheSVDMyVBMW4lMjBDb2xvbWJpYSUyMGxhbmRzY2FwZXxlbnwwfDB8fHwxNzk4NDY1MTAyfDA&ixlib=rb-4.1.0&q=80&w=1080
-description: "Popayán earns its White City name and has mild average temperatures, but rain, humidity, and safety planning matter."
+image: "https://images.unsplash.com/photo-1532443603613-61fa154742cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxQb3BheSVDMyVBMW4lMjBDb2xvbWJpYSUyMGxhbmRzY2FwZXxlbnwwfDB8fHwxNzk4NDY1MTAyfDA&ixlib=rb-4.1.0&q=80&w=1080"
+description: "Popayán has mild year-round temperatures, a UNESCO-recognized Holy Week, one-bedroom rents near $255, and a safety picture that needs planning."
 featured: false
 ---
 
@@ -12,121 +12,111 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY SAFETY
 
-> **THE SHORT ANSWER:** Popayán is officially known as Colombia’s White City, a reference to the white façades of its historic center. Its average temperature stays near 64–66°F year-round, but that does not mean dry, uniformly springlike conditions: the climate is humid, rainy periods are substantial, and mornings and afternoons can feel quite different. It is a place to test carefully, with current safety and route information checked before travel.
+> **THE SHORT ANSWER:** Popayán, Colombia's White City, has a mean temperature near 65°F every month of the year, one-bedroom asking rents around COP 865,000 (about $255), and UNESCO recognition for its Holy Week processions and its cooking. It's also humid and rainy for much of the year, and the State Department rates the surrounding Cauca department Level 4, so how you get there matters as much as the weather.
 
 ## Retirement Snapshot
 
-Popayán’s appeal begins with a rare kind of steadiness. The city’s average temperature hovers around 64–66°F through the year, while its historic center brings together white façades, Parque Caldas, Iglesia de Santo Domingo, and the cathedral.
+Popayán's appeal begins with a rare steadiness: the temperature barely moves between January and December. The historic center, with Parque Caldas, Iglesia de Santo Domingo, and the cathedral, gives that climate a setting worth walking.
 
-**Primary decision:** Whether that mild-temperature rhythm and historic setting outweigh humid, rainy conditions and the need for careful travel planning.
+**Primary decision:** Whether the mild temperatures, history, and low rents outweigh the humidity, the rain, and careful travel planning.  
+**Best fit:** You like historic-city walking, can live with changing weather during the day, and will try Popayán in person before making longer-term plans.  
+**Biggest warning:** Colombia is Level 3 and Cauca outside Popayán is Level 4. U.S. government employees may travel to Popayán with permission only.  
+**Climate:** The municipality gives a mean of 18 to 19°C (64 to 66°F) at about 1,737 meters.  
+**Housing:** Aptologia's December 27 data puts the one-bedroom median at COP 865,000, about $255 at the December 28 rate of 3,386.60 pesos per dollar.  
+**Safety:** Popayán itself is excluded from the Level 4 designation, but the main road from Cali crosses northern Cauca, which isn't.
 
-**Best fit:** You enjoy historic-city walking, can live with changing weather during the day, and are willing to try Popayán in person before making longer-term plans.
+## What "Spring Weather" Means
 
-**Biggest warning:** Colombia is under a Level 3 U.S. travel advisory issued March 31, 2026. Cauca outside Popayán is designated Level 4, and U.S. government employees need permission to travel to Popayán.
+A city can hold a steady average temperature and still ask you to pack a layer and an umbrella.
 
-**Climate:** Municipal information places the city’s mean temperature at roughly 64–66°F throughout the year. IDEAM describes Popayán as temperate-humid, with a drier period from June through August.
+IDEAM's airport table puts the monthly mean between 65.1 and 66.7°F. A typical day has a high near 75 to 77°F and a low near 53 to 57°F, and the recorded extremes run from about 86°F to 43°F. The municipality says midday can reach 84°F in July to September and dawn can drop to 50°F.
 
-**Housing / daily life:** Available rental information consists of individual asking listings, not a reliable citywide cost-of-living picture. Ask for current quotes for the exact neighborhood, furnishing level, and lease term you want.
+Humidity runs 69 to 82%, and annual rainfall is about 2,100 millimeters. July is the driest month, at 54.8 mm and 10 rain days, and November the wettest, at 338.5 mm and 24 rain days. October to December has 21 to 24 rain days a month, while June to August is the drier stretch. Choose a scouting month with that in mind.
 
-**Safety:** Popayán is excluded from the advisory’s Level 4 designation for the rest of Cauca, but that does not make conditions in the city or on travel routes predictable.
+## The White City, Holy Week, and Food
 
-## What “spring weather” means in Popayán: mild averages, humidity, and rain
+Popayán is known as the White City for its whitewashed colonial center, which one guide notes was rebuilt after the 1983 earthquake. The city says it was founded in 1537, and its tourism office points visitors to Parque Caldas, Iglesia de Santo Domingo, and the cathedral.
 
-A city can hold a remarkably steady average temperature and still ask you to pack a light layer and an umbrella. That is Popayán’s climate in a sentence.
+UNESCO recognizes two things here. The Holy Week processions were inscribed on the Representative List of the Intangible Cultural Heritage of Humanity in 2009. Five processions run from Tuesday to Saturday before Easter, between 8 and 11 p.m., along a two-kilometer route through the center. Popayán also became a UNESCO Creative City of Gastronomy in 2005, the first city given that title.
 
-At roughly 1,737 meters in elevation, Popayán has a municipal reported mean temperature of about 64–66°F throughout the year. IDEAM’s city profile puts the mean at 65.7°F. Historical airport records show average monthly temperatures ranging only from 65.1°F to 66.7°F—a narrow band that explains why the city’s climate draws attention.
+Spend time around Parque Caldas and the cathedral at the hours you'd normally be out. Notice the pavement, crossings, slopes, and rain exposure.
 
-But the average is not the whole day. Municipal information notes midday temperatures can reach 84°F, while dawn temperatures can fall to 50°F. If you are considering a stay, test the temperature at the hours that matter to you: an early walk, an afternoon errand, an evening meal.
+## What It Costs to Live Here
 
-Then comes the rain. IDEAM classifies Popayán as temperate-humid and reports annual rainfall of about 2,121 millimeters. Wetter months can bring rain on 22 to 27 days, while June through August is described as the drier period. Historical airport records underline the difference, listing 54.8 millimeters of precipitation in July and 338.5 millimeters in November.
+Aptologia's December 27 data covers 194 listings. Prices are converted at 3,386.60 pesos per dollar.
 
-So “spring weather” is useful only if you mean mild average temperatures—not dry skies or the same feel from morning through night. Choose a scouting month with that distinction in mind.
+| Unit | Median asking rent | Listings |
+|---|---|---|
+| 1 bedroom | COP 865,000 ($255) | 64 |
+| 2 bedrooms | COP 950,000 ($281) | 40 |
+| 3 or more | COP 1,450,000 ($428) | 62 |
+| All apartments | COP 1,170,000 ($345) | 194 |
 
-## The White City setting and practical travel considerations
+One-bedrooms start at COP 650,000 ($192), and eight in ten listings fall between COP 700,000 and 2,758,000 ($207 to $814). The typical apartment is 52 m². These are asking prices, not signed leases, and the listings don't cover groceries, utilities, or healthcare, which still need your own quotes.
 
-The White City name is more than a pretty phrase. Official tourism materials connect it directly to the white façades of Popayán’s historic center.
+Rent is rarely the constraint for a pension visa. Colombia's Pensionado visa needs three minimum wages, about $1,551 a month for 2026 and about $1,708 from January 1, 2027, at today's rate.
 
-The city tourism office identifies the historic center, Parque Caldas, Iglesia de Santo Domingo, and the cathedral as defining local features. Those landmarks give a first visit shape, but they also offer a better test than simply asking whether the city is charming.
+## Healthcare
 
-Spend time around Parque Caldas and the cathedral at the hours you would normally be out. Walk the routes between them. Notice pavement, crossings, slopes, rain exposure, and the distance between places you might use often. A beautiful historic setting matters; so does whether it works for your everyday pace.
+Hospital Universitario San José de Popayán is a public hospital that lists intensive care, an oncology unit, angiography and interventional hemodynamics, nephrology, and neonatology. A directory describes its emergency service as open around the clock. I found no private-hospital or insurance prices for Popayán, so ask local providers for written quotes, and remember that U.S. Medicare doesn't work abroad.
 
-That is where Popayán becomes a personal question. The white façades may be the introduction. Your comfort on an ordinary walk is the more useful answer.
+## Getting There and Staying Safe
 
-## A clear-eyed note on rent and safety
+Avianca and CLIC fly Popayán to Bogotá nonstop in about an hour, and Kayak's lowest fares shown were about $68 to $72 one way. By road, the Panamericana from Cali takes about three hours and crosses northern Cauca, which is in the Level 4 area. One guide reports explosive attacks in Cauca in April 2026, including one on the Panamericana.
 
-Housing may be part of Popayán’s appeal, but do not build a retirement budget from a handful of advertisements. A late-December rental-listing sample included individual asking prices in Santa Clara and El Recuerdo, yet it does not provide dependable neighborhood rent bands, signed long-term rents, or furnished short-stay rates.
-
-Ask landlords for written quotes tailored to your intended area, lease length, furnishing needs, and included charges. Ask for recent utility bills as well. Groceries, utilities, internet, restaurant meals, and a current transit fare need to be priced for the life you would actually lead—not guessed from a listing page.
-
-Safety deserves the same precision. The U.S. Department of State lists Colombia at Level 3 and Cauca excluding Popayán at Level 4 in its advisory issued March 31, 2026. Popayán is not included in that Level 4 regional designation, but the advisory also says U.S. government employees may travel there only with permission. Review the current advisory, your transportation route, and local updates before booking and again before departure.
+The State Department says U.S. government employees may travel to Popayán with permission only, and it lists natural disasters among Colombia's risks. Read the advisory before you book and again before you leave.
 
 ## Practical Comparison
 
 ### Mild average temperatures
 
-**What the evidence says:**  
-Municipal information describes a 64–66°F mean temperature throughout the year, while IDEAM reports a mean of 65.7°F.
-
-**What to check next:**  
-Look at current forecasts for your planned month, including daytime and overnight conditions.
+**What the evidence says:** The mean is 65.1 to 66.7°F every month, with highs near 75 to 77°F and lows near 53 to 57°F.  
+**What to check next:** Look at forecasts for your planned month, including day and night.
 
 ### Rain and humidity
 
-**What the evidence says:**  
-IDEAM describes Popayán as temperate-humid, with a drier period from June through August and frequent rainy days in wetter periods.
+**What the evidence says:** Annual rainfall is about 2,100 mm, with 10 rain days in July and 24 in November.  
+**What to check next:** Plan a scouting month in the drier stretch, June to August, or test the wet season on purpose.
 
-**What to check next:**  
-Check current forecasts and local weather conditions for the dates you would actually visit.
+### Rent
 
-### Historic-center daily life
+**What the evidence says:** The one-bedroom median is COP 865,000, about $255, across 64 listings.  
+**What to check next:** Request written quotes for the neighborhood, lease term, and furnishing you want.
 
-**What the evidence says:**  
-Municipal tourism information identifies the historic center, Parque Caldas, Iglesia de Santo Domingo, and the cathedral as central local features.
+### Safety and routes
 
-**What to check next:**  
-Walk the routes you would use regularly and assess surfaces, crossings, distance, and weather exposure.
+**What the evidence says:** Colombia is Level 3, Cauca outside Popayán is Level 4, and the Cali road crosses it.  
+**What to check next:** Prefer the Bogotá flight, and recheck the advisory before booking.
 
-### Safety and travel routes
+### Culture
 
-**What the evidence says:**  
-Colombia is under a Level 3 advisory; Cauca outside Popayán is Level 4. Popayán itself is excluded from that Level 4 regional designation.
-
-**What to check next:**  
-Review the current State Department advisory, route conditions, and local updates shortly before booking and again before departure.
-
-### Housing evidence
-
-**What the evidence says:**  
-Available information is a dated sample of individual rental asking listings, not a dependable market-wide rent range.
-
-**What to check next:**  
-Request current written quotes for the exact neighborhood, lease term, furnishing level, and included charges you need.
+**What the evidence says:** UNESCO recognizes the 2009 Holy Week processions and the 2005 gastronomy designation.  
+**What to check next:** Decide whether you'd want to be there for Holy Week, when the city is busiest.
 
 ## The Trade-Off
 
 **What you may gain:**
-- Relatively stable, mild average temperatures across the year.
-- A historic center known for white façades and landmarks including Parque Caldas and Iglesia de Santo Domingo.
+- Mild, steady temperatures and a walkable historic center.
+- One-bedroom asking rents near $255.
+- A rich food and Holy Week tradition.
 
 **What you may give up:**
-- The idea that “spring weather” means dry or evenly comfortable conditions; Popayán is humid and has substantial rainfall.
-- The ease of treating a city-level climate profile as a complete retirement decision, particularly given the national travel advisory and regional considerations.
+- Dry weather: Popayán is humid and has substantial rainfall.
+- Easy road access, since the main road from Cali crosses a Level 4 area.
+- A calm advisory picture: Colombia is Level 3, and U.S. government staff need permission.
 
 ![Popayán cityscape](https://images.unsplash.com/photo-1570197820006-3e46f5ee01bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxQb3BheSVDMyVBMW4lMjBDb2xvbWJpYSUyMHN0cmVldCUyMGxpZmV8ZW58MHwwfHx8MTc5ODQ2NTEwM3ww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Review IDEAM’s Popayán climate profile alongside current forecasts for the exact month you would travel. Use historical averages for context, not as a prediction.
-
-2. Spend time in the historic center and test walking routes around Parque Caldas, the cathedral, and Iglesia de Santo Domingo at different times of day.
-
-3. Recheck the U.S. Department of State’s Colombia advisory before booking and again before departure, paying attention to the distinction between Popayán and the rest of Cauca.
-
-4. Check current route conditions and local updates rather than assuming that regional conditions are uniform.
-
-5. Request written long-term and furnished-stay rental quotes for the precise area and lease period you are considering. Do not treat advertised asking prices as signed rents.
-
-6. Ask a prospective landlord for recent utility bills and a clear list of included charges. If considering a longer stay, confirm applicable Colombian entry and residency requirements with official authorities.
+1. Review IDEAM's climate table alongside forecasts for the month you'd travel.
+2. Test walking routes around Parque Caldas, the cathedral, and Iglesia de Santo Domingo at different times of day.
+3. Recheck the State Department's Colombia advisory before booking and again before departure.
+4. Book a flight from Bogotá rather than a road trip from Cali, and check route conditions with local sources.
+5. Request written long-term and furnished-stay rental quotes for the area and lease period you're considering.
+6. Ask landlords for recent utility bills and a clear list of included charges.
+7. Ask local providers for written healthcare and insurance quotes.
+8. If you're considering a longer stay, confirm Colombian entry and visa requirements with a consulate.
 
 ![Popayán street scene](https://images.unsplash.com/photo-1775584989108-835121fd7e21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxQb3BheSVDMyVBMW4lMjBDb2xvbWJpYSUyMHN0cmVldCUyMGxpZmV8MHwwfHx8MTc5ODQ2NTEwM3ww&ixlib=rb-4.1.0&q=80&w=1080)
 
@@ -134,49 +124,52 @@ Request current written quotes for the exact neighborhood, lease term, furnishin
 
 ### Is Popayán warm all year?
 
-The municipality reports an average temperature of about 64–66°F throughout the year. That is a mean temperature, not a promise that every morning, afternoon, or evening will feel warm. The city’s elevation and day-to-night variation still matter. ([Alcaldía de Popayán](https://popayan.gov.co/MiMunicipio/Paginas/Nuestra-Geografia.aspx))
+The municipality reports a mean of 18 to 19°C (64 to 66°F) all year, with midday highs up to 84°F and cooler mornings. That's a mean, not a promise that every hour feels warm. [Alcaldía de Popayán](https://popayan.gov.co/MiMunicipio/Paginas/Nuestra-Geografia.aspx)
 
-### Does “spring weather” mean Popayán stays dry?
+### Does "spring weather" mean Popayán stays dry?
 
-No. IDEAM describes Popayán as temperate-humid, with frequent rainy days in wetter periods and a drier stretch from June through August. Rainfall and humidity are central parts of the climate. ([IDEAM climate profile](https://www.ideam.gov.co/documents/21021/418894/Caracter%C3%ADsticas%2Bde%2BCiudades%2BPrincipales%2By%2BMunicipios%2BTur%C3%ADsticos.pdf/c3ca90c8-1072-434a-a235-91baee8c73fc#page=24))
+No. Airport records show annual rainfall near 2,100 mm and 21 to 24 rain days a month from October to December, with a drier June to August. [IDEAM](https://bart.ideam.gov.co/cliciu/popa/tabla.htm)
 
 ### Why is Popayán called the White City?
 
-Official city tourism materials associate the name with the white façades of the historic center. Those façades are a defining part of Popayán’s identity. ([Official Popayán tourist map](https://www.popayan.gov.co/SecretariasyEntidades/Turismo/PublishingImages/Paginas/Material-tur%C3%ADstico-oficial-de-Popay%C3%A1n/Mapa%20Tur%C3%ADstico%20Oficial%20de%20Popay%C3%A1n.pdf#page=2))
+It's known for its whitewashed colonial center, which was rebuilt after the 1983 earthquake. [BNB Colombia Tours](https://bnbcolombia.com/blog/popayan-history)
 
-### Is Popayán included in the State Department’s Level 4 warning for Cauca?
+### Is Popayán included in the State Department's Level 4 warning for Cauca?
 
-The advisory identifies Cauca excluding Popayán as Level 4, while Colombia overall is Level 3. Popayán’s exclusion from that regional designation does not remove the need for caution: the advisory also says U.S. government employees may travel there only with permission. ([U.S. Department of State](https://travel.state.gov/en/international-travel/travel-advisories/colombia.html))
+No. The advisory's Level 4 list reads "Cauca (excluding Popayán)," and U.S. government employees may travel to Popayán with permission only. [U.S. Department of State](https://travel.state.gov/en/international-travel/travel-advisories/colombia.html)
 
-### Are current monthly living costs established for Popayán?
+### What does a one-bedroom cost in Popayán?
 
-No complete monthly budget is established here. Individual rental asking listings are available, but ask for current quotes for groceries, utilities, internet, meals, and housing that match your intended neighborhood and living arrangement.
+Aptologia's December 27 median asking rent is COP 865,000, about $255, across 64 listings. [Aptologia](https://www.aptologia.com/arriendo/popayan)
 
-## Check Today’s Information Before You Decide
+## Check Today's Information Before You Decide
 
 - [U.S. Department of State Colombia Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/colombia.html)
 - [Alcaldía de Popayán: Nuestra Geografía](https://popayan.gov.co/MiMunicipio/Paginas/Nuestra-Geografia.aspx)
-- [IDEAM Popayán climate profile](https://www.ideam.gov.co/documents/21021/418894/Caracter%C3%ADsticas%2Bde%2BCiudades%2BPrincipales%2By%2BMunicipios%2BTur%C3%ADsticos.pdf/c3ca90c8-1072-434a-a235-91baee8c73fc#page=24)
 - [IDEAM historical monthly climatology table](https://bart.ideam.gov.co/cliciu/popa/tabla.htm)
 - [Aptologia Popayán rental listings](https://www.aptologia.com/arriendo/popayan)
+- [UNESCO: Holy Week processions in Popayán](https://ich.unesco.org/en/RL/holy-week-processions-in-popayan-00259)
+- [Hospital Universitario San José](https://hospitalsanjose.gov.co/)
 
 ## Sources & Verification
 
-- [Alcaldía de Popayán, “Nuestra Geografía”](https://popayan.gov.co/MiMunicipio/Paginas/Nuestra-Geografia.aspx) — municipal elevation and the reported 64–66°F year-round mean temperature.
-- [IDEAM, “Características climatológicas de ciudades”](https://www.ideam.gov.co/documents/21021/418894/Caracter%C3%ADsticas%2Bde%2BCiudades%2BPrincipales%2By%2BMunicipios%2BTur%C3%ADsticos.pdf/c3ca90c8-1072-434a-a235-91baee8c73fc#page=24) — Popayán’s temperate-humid classification, rainfall profile, mean temperature, and June–August drier period.
-- [IDEAM historical monthly climatology table](https://bart.ideam.gov.co/cliciu/popa/tabla.htm) — historical airport temperature and precipitation patterns for Popayán.
-- [U.S. Department of State, Colombia Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/colombia.html) — Colombia’s Level 3 advisory, the Cauca regional distinction, and travel restrictions for U.S. government employees.
-- [Alcaldía de Popayán tourism information](https://popayan.gov.co/SecretariasyEntidades/Turismo/Paginas/popayan.aspx) — the historic center, Parque Caldas, Iglesia de Santo Domingo, and the cathedral.
-- [Aptologia Popayán rental listings](https://www.aptologia.com/arriendo/popayan) — a dated sample of individual rental asking listings, not signed-rent data.
+- [Alcaldía de Popayán](https://popayan.gov.co/MiMunicipio/Paginas/Nuestra-Geografia.aspx) and [tourism page](https://popayan.gov.co/SecretariasyEntidades/Turismo/Paginas/popayan.aspx) — elevation, temperature range, and the historic center.
+- [IDEAM](https://bart.ideam.gov.co/cliciu/popa/tabla.htm) — monthly airport temperature, humidity, and precipitation.
+- [U.S. Department of State](https://travel.state.gov/en/international-travel/travel-advisories/colombia.html) — Level 3, the Cauca Level 4 area, and the Popayán permission rule.
+- [Aptologia](https://www.aptologia.com/arriendo/popayan) — December 27, 2026 rent medians.
+- [UNESCO](https://ich.unesco.org/en/RL/holy-week-processions-in-popayan-00259) and [UNESCO Creative Cities](https://www.unesco.org/en/creative-cities/popayan) — Holy Week and gastronomy recognition.
+- [Hospital Universitario San José](https://hospitalsanjose.gov.co/wp-content/uploads/2025/02/PORTAFOLIO-DE-SERVICIOS-APROBADO.pdf) — the hospital's service portfolio.
+- [Kayak](https://www.kayak.com.co/vuelos/Popayan-Guillermo-Leon-Valencia-PPN/Bogota-Aeropuerto-Internacional-El-Dorado-BOG), [BNB Colombia Tours](https://bnbcolombia.com/blog/popayan-history), and [Colombia.io](https://colombia.io/es/destinos/popayan) — flights, the White City description, and road risk (secondary).
+- [Banco de la República](https://totoro.banrep.gov.co/estadisticas-economicas/) — the TRM of 3,386.60 for December 25 to 28, 2026.
 
 Information checked: December 28, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
@@ -186,6 +179,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY SAFETY**
 
-Popayán earns its White City name, and its mild average temperatures are unusually consistent. But this is not an all-purpose eternal-spring promise. Rain, humidity, cooler mornings, incomplete living-cost information, and Colombia’s Level 3 travel-advisory context belong in the decision.
-
-It fits the traveler who wants to test a historic city at an unhurried pace, can plan around changing weather, and will make route and safety checks part of the trip. Spend a month learning whether the walks around Parque Caldas feel like part of your life—not simply part of an itinerary.
+Popayán earns its White City name, and its temperatures are unusually steady, but this isn't a dry, eternal spring. It suits a traveler who wants to test a historic, food-rich city at an unhurried pace, can plan around rain, and will make route and safety checks part of the trip. Fly in, walk the center at different hours, and spend a month learning whether the town feels like part of your life, not just an itinerary.
