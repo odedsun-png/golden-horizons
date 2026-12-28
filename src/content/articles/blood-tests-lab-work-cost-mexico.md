@@ -1,169 +1,156 @@
 ---
-title: "What Common Lab Tests Cost at Two Mexican Laboratories"
+title: "What Common Lab Tests Cost at Three Mexican Laboratories"
 category: Healthcare
 slug: blood-tests-lab-work-cost-mexico
 date: 2026-12-27
-image: https://images.unsplash.com/photo-1504814532849-cff240bbc503?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxNZXhpY28lMjBjb2FzdHxlbnwwfDB8fHwxNzk4NDE5OTQ5fDA&ixlib=rb-4.1.0&q=80&w=1080
-description: "Provider-listed examples for common lab tests in Guadalajara and Querétaro, plus what uninsured Americans should confirm first."
+image: "https://images.unsplash.com/photo-1504814532849-cff240bbc503?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxNZXhpY28lMjBjb2FzdHxlbnwwfDB8fHwxNzk4NDE5OTQ5fDA&ixlib=rb-4.1.0&q=80&w=1080"
+description: "Lab tests at three Mexican laboratories cost about $5 to $35 each, but panels differ and Medicare won't pay. Here is what to confirm first."
 featured: false
 ---
 
-# What Common Lab Tests Cost at Two Mexican Laboratories
+# What Common Lab Tests Cost at Three Mexican Laboratories
+
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
 
-> **THE SHORT ANSWER:** Two named laboratories publish prices for common tests such as a complete blood count, blood chemistry panel, and urinalysis. Their posted amounts differ by provider and test. These are useful starting points, but they are not a Mexico-wide price range or a confirmed self-pay quote for an uninsured American. Ask the laboratory for its current total, preparation rules, and eligibility before going.
+> **THE SHORT ANSWER:** Three laboratories publish prices for common tests, and a basic starter set of a blood count, a six-element chemistry, a urinalysis, and a lipid profile comes to about $49 to $57 at the December 24, 2026 exchange rate. But the "same" panel can contain different tests, and these lists aren't a Mexico-wide range or a confirmed quote for a foreign visitor. Medicare pays $0 for covered tests in the U.S. but won't pay for them abroad.
 
 ## Retirement Snapshot
 
-A laboratory price list can be surprisingly reassuring: there is a named test, a listed amount, and a clear place to begin. But the part that matters most comes before you leave home—matching that price to the exact test your clinician requested and confirming that the laboratory can serve you.
+A laboratory price list is reassuring: a named test, a listed amount, a place to begin. The part that matters comes before you leave home, matching that price to the exact test your clinician ordered.
 
-**Primary decision:** Whether a provider’s posted lab-test price applies to the exact test and patient circumstances you have.  
+**Primary decision:** Whether a posted lab price applies to the exact test you need.  
+**Best fit:** Readers without Medicare, or living abroad, who can name the specific test and call the laboratory first.  
+**Biggest warning:** Panels with the same name can contain different tests, and a posted price may not include collection, interpretation, or follow-up.  
+**Budget lens:** Prices are in Mexican pesos, converted at Banco de México's December 24, 2026 FIX of MXN 19.8510 per dollar.  
+**Healthcare:** If you have Original Medicare, covered lab tests ordered by your doctor usually cost you nothing in the U.S., and Medicare won't pay for tests done in Mexico.
 
-**Best fit:** Readers who can identify the specific test requested and contact a laboratory before making a trip.  
+## What Three Laboratories List
 
-**Biggest warning:** A posted price does not establish that it applies to an uninsured U.S. visitor or includes collection, medical interpretation, follow-up, or treatment.  
+| Test | Síntesis (Guadalajara) | UAQ Medicine (Querétaro) | Diagnostica (location not stated) |
+|---|---|---|---|
+| Complete blood count | MXN 180 ($9.07) | MXN 131 ($6.60) | MXN 190 ($9.57) |
+| Six-element chemistry | MXN 510 ($25.69) | MXN 372 ($18.74) | MXN 390 ($19.65) |
+| Urinalysis | MXN 120 ($6.05) | MXN 116 ($5.84) | MXN 100 ($5.04) |
+| Lipid profile | MXN 323 ($16.27) | MXN 361 ($18.19) | MXN 400 ($20.15) |
+| Thyroid profile | MXN 580 ($29.22) | MXN 601 ($30.28) | MXN 700 ($35.26) |
+| Glucose | MXN 90 ($4.53) | Not listed | MXN 80 ($4.03) |
 
-**Healthcare:** Síntesis in Guadalajara and the Universidad Autónoma de Querétaro Faculty of Medicine’s clinical-analysis unit both publish lists for common tests; the university says its prices are informational and subject to change.  
+A starter set of a blood count, chemistry, urinalysis, and lipid profile totals MXN 1,133 ($57.08) at Síntesis, MXN 980 ($49.37) at UAQ, and MXN 1,080 ($54.41) at Diagnostica.
 
-**Housing / daily life:** Not relevant to this test-price question.  
+**Síntesis Laboratorio** has operated in Colonia del Fresno, Guadalajara, since 1980. It lists more than 450 studies, takes walk-ins without an appointment, shows which tests need fasting, and promises results in one business day. It says its prices include VAT and are what you pay at the laboratory. Hours are Monday to Friday, 7:30 to 19:00, and Saturday, 8:00 to 14:00.
 
-The Universidad Autónoma de Querétaro’s Faculty of Medicine operates a clinical-analysis unit in Querétaro that says it serves the public. That matters because lab work may be a straightforward errand rather than a hospital-scale undertaking. Still, the final charge depends on the exact test, the provider, and what comes with it.
+**UAQ's Unidad de Análisis Clínicos**, at the Faculty of Medicine in Querétaro, works Monday to Friday, 7:30 to 15:30, by appointment, and wants samples delivered within two hours of collection. Its list also has HbA1c at MXN 290 ($14.61), insulin at MXN 232 ($11.69), and liver-function tests at MXN 366 ($18.44). It says its prices are informational and subject to change, so confirm by phone.
 
-The useful discovery is not one magic “Mexico price.” It is that named providers publish itemized lists for familiar tests, giving you a way to compare a specific request instead of guessing from a broad medical-cost headline.
+**Diagnostica Laboratorios** publishes a "Lista de Precios 2026." Its price page doesn't identify a location, so treat it as one more example rather than a city comparison.
 
-## What Three Provider Lists Show About Common Tests
+## Why Panels Aren't Interchangeable
 
-At Síntesis Laboratorio in Guadalajara, the posted list includes a complete blood count for MXN $180, a six-component blood chemistry panel for MXN $510, and a urinalysis for MXN $120. Síntesis says those listed amounts include VAT and are the prices paid at the laboratory. It also lists glucose at MXN $90, a thyroid profile at MXN $580, and a lipid profile at MXN $325.
+Síntesis's six-element chemistry is glucose, urea, creatinine, BUN, uric acid, and cholesterol. Its "Lipid Profile 2" lists cholesterol, triglycerides, and total lipids, not necessarily HDL or LDL. A different laboratory's panel with the same name may include other tests, which can explain part of a price gap. Ask each lab for the component list that matches your doctor's order.
 
-The UAQ Faculty of Medicine’s Unidad de Análisis Clínicos in Querétaro lists a complete blood count at MXN $131, a six-component chemistry panel at MXN $372, and a urinalysis at MXN $116. Its list also includes a lipid profile at MXN $361, liver-function tests at MXN $366, and thyroid profile II at MXN $601. The university asks patients to confirm prices by phone because its posted figures may change.
+## Medicare and the U.S. Comparison
 
-Then there is Diagnostica Laboratorios, whose page is headed “Lista de Precios 2026.” It lists a complete blood count at MXN $190, a six-component blood chemistry test at MXN $390, a urinalysis at MXN $100, and glucose at MXN $80. Its location is not identified on the opened price page, so treat it as another provider example—not as a city-by-city comparison.
+Medicare Part B covers medically necessary diagnostic laboratory tests when your provider orders them, and you usually pay nothing. So if you're enrolled and living in the U.S., a lab visit at home may cost less than the Mexican price. Mexico's labs are most useful to someone without Medicare, living abroad, or wanting a quick check during a stay. Medicare won't pay for tests done in Mexico, so ask your U.S. clinician whether results from a Mexican lab will be accepted.
 
-The point is less about finding the lowest number than asking the right question: is this the exact test you need, from the provider you plan to use?
+## A Posted Price Is Not a Full Medical Bill
 
-## A Posted Price Is a Starting Point, Not a Full Medical Bill
-
-A lab list can help you estimate a particular basic test. It cannot promise that every similarly named panel contains the same components, that a quoted amount will apply to a self-paying foreign visitor, or that the price will be the same when you arrive.
-
-The related details can matter just as much as the test itself. Ask whether a physician’s order is required, whether fasting or another preparation step is necessary, when results will be ready, and whether collection, result delivery, interpretation, or follow-up has a separate charge.
-
-The figures on these lists are in Mexican pesos. Before comparing them with a U.S. bill, check the exchange rate and fees that your own card or bank will apply at the time of payment.
-
-For anyone considering ongoing care in Mexico, that distinction is worth keeping in view. A laboratory menu can make one part of care easier to price; it does not replace a plan for interpreting results or arranging follow-up.
-
-## Before You Go, Confirm the Details That Change the Bill
-
-Start with the exact wording on a clinician’s order. “Blood chemistry” can sound simple, but panels with similar names may not contain the same tests.
-
-When you contact a laboratory, ask for the current price for that precise test, whether VAT is included, and whether the quote applies to a self-paying foreign visitor. Then ask about fasting, sample instructions, result timing, physician-order requirements, and any separately priced collection, delivery, interpretation, or follow-up services.
-
-That brief call or message can prevent the most common mistake: treating an online list as a guaranteed all-in medical bill.
+A list can help you estimate one basic test. It can't promise that a similarly named panel contains the same components, that a quote applies to a self-paying foreign visitor, or that it will be the same when you arrive. Ask whether a physician's order is required, whether fasting is needed, when results will be ready, and whether collection, delivery, interpretation, or follow-up carries a separate charge. Before comparing with a U.S. bill, check your card's actual exchange rate and fees.
 
 ## Practical Comparison
 
 ### Exact test name
-
-**What the evidence says:**  
-Complete blood counts, six-component chemistry panels, and urinalyses are listed as separate services by the reviewed providers.
-
-**What to check next:**  
-Confirm the requested test’s exact name and the components included in any panel.
+**What the evidence says:**
+Panels such as the six-element chemistry differ in what they include.
+**What to check next:**
+Ask each lab for the component list and match it to your order.
 
 ### Provider and location
-
-**What the evidence says:**  
-Síntesis is identified in Guadalajara, while the UAQ unit is in Querétaro. Diagnostica Laboratorios publishes a 2026 list, but its location was not identified on the opened price page.
-
-**What to check next:**  
-Request an up-to-date quote from the specific laboratory you intend to use.
+**What the evidence says:**
+Síntesis is in Guadalajara and UAQ in Querétaro, and Diagnostica doesn't state its location.
+**What to check next:**
+Request an up-to-date quote from the lab you plan to use.
 
 ### Published price versus final charge
+**What the evidence says:**
+Síntesis includes VAT, and UAQ says its prices are informational.
+**What to check next:**
+Ask whether VAT and any collection charge are included.
 
-**What the evidence says:**  
-Síntesis says its listed prices include VAT; UAQ says its posted prices are informational and subject to change.
-
-**What to check next:**  
-Ask whether the quoted amount includes VAT and whether any collection or administrative charge is separate.
-
-### Insurance and visitor status
-
-**What the evidence says:**  
-The reviewed lists do not say that their prices are specifically for uninsured Americans or confirm foreign-patient eligibility.
-
-**What to check next:**  
-Ask whether the listed amount is the full self-pay price for a foreign visitor and what identification or order may be required.
+### Visitor status
+**What the evidence says:**
+None of the lists says its prices apply specifically to foreign visitors.
+**What to check next:**
+Ask whether the listed amount is the full self-pay price for you.
 
 ### Results and follow-up
-
-**What the evidence says:**  
-The price lists do not say that a doctor visit, interpretation, or follow-up care is included.
-
-**What to check next:**  
-Confirm who will interpret results and whether any clinical services are separately priced.
+**What the evidence says:**
+The lists don't say a doctor visit or interpretation is included.
+**What to check next:**
+Confirm who interprets results and what that costs.
 
 ## The Trade-Off
 
-The upside is tangible: named providers publish itemized prices for common tests, so you can begin with a real list rather than a vague promise of inexpensive care.
-
-The limit is just as important. These lists cannot provide a dependable nationwide estimate, assure you that a displayed rate applies to every uninsured U.S. visitor, or tell you what related services may cost. The price may look simple. The practical questions around it are where you protect yourself.
+The upside is tangible: named labs publish itemized prices of about $5 to $35 per common test, so you can begin with a real list. The limit is just as real. These lists aren't a national range, they don't confirm what a foreign visitor pays, and they don't cover interpretation. The price may look simple, and the questions around it are where you protect yourself.
 
 ![Mexico laboratory daily life](https://images.unsplash.com/photo-1674290843805-1706f1728df5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxNZXhpY28lMjBzdHJlZXQlMjBtYXJrZXR8ZW58MHwwfHx8MTc5ODQxOTk1MHww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Match the exact test name on a clinician’s order to the laboratory’s own list; do not assume similarly named panels contain the same tests.
-2. Contact the selected laboratory to confirm its current price, VAT treatment, and whether that price applies to a self-paying foreign visitor.
-3. Ask whether a physician’s order is required, whether fasting or other preparation is needed, and when results will be ready.
-4. Ask whether collection, result delivery, interpretation, or follow-up is separately priced.
-5. Compare the same exact test with a second provider rather than comparing loosely similar panels.
-6. If travel is involved, review the current U.S. State Department advisory and relevant entry requirements separately from laboratory pricing.
+1. Match the exact test name on a clinician's order to each laboratory's own component list.
+2. Contact the selected laboratory to confirm its current price, VAT, and whether it applies to a self-paying foreign visitor.
+3. Ask whether a physician's order is required, whether fasting is needed, and when results will be ready.
+4. Ask whether collection, delivery, interpretation, or follow-up is priced separately.
+5. Compare the same exact test with a second provider.
+6. Ask your U.S. clinician whether they'll accept results from a Mexican lab.
+7. If travel is involved, review the current State Department advisory for the state you'll visit.
 
 ![Mexico laboratory street scene](https://images.unsplash.com/photo-1564688414647-b2c1ecf243ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNZXhpY28lMjBzdHJlZXQlMjBtYXJrZXR8ZW58MHwwfHx8MTc5ODQxOTk1MHww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### What does a complete blood count cost at the named laboratories?
+### What does a complete blood count cost?
 
-Síntesis in Guadalajara lists a complete blood count at MXN $180; the UAQ laboratory in Querétaro lists it at MXN $131; and Diagnostica Laboratorios lists it at MXN $190, though its location was not identified on the opened price page. These are provider-listed examples, not a national average. ([Síntesis Laboratorio](https://sintesislab.com/), [UAQ Faculty of Medicine](https://medicina.uaq.mx/index.php/extension/unidad-de-analisis-clinicos), [Diagnostica Laboratorios](https://www.diagnosticalaboratorios.com/precios))
+Síntesis lists MXN 180 ($9.07), UAQ lists MXN 131 ($6.60), and Diagnostica lists MXN 190 ($9.57). These are provider listings, not a national average. [Síntesis](https://sintesislab.com/), [UAQ](https://medicina.uaq.mx/index.php/extension/unidad-de-analisis-clinicos), [Diagnostica](https://www.diagnosticalaboratorios.com/precios)
 
-### What does a six-component blood chemistry test cost?
+### What does a six-element chemistry test cost?
 
-Síntesis lists a six-component blood chemistry test at MXN $510, UAQ lists one at MXN $372, and Diagnostica lists one at MXN $390. Confirm the panel’s contents before comparing prices, because the same general label may not mean the same set of tests. ([Síntesis Laboratorio](https://sintesislab.com/), [UAQ Faculty of Medicine](https://medicina.uaq.mx/index.php/extension/unidad-de-analisis-clinicos), [Diagnostica Laboratorios](https://www.diagnosticalaboratorios.com/precios))
+Síntesis lists MXN 510 ($25.69), UAQ lists MXN 372 ($18.74), and Diagnostica lists MXN 390 ($19.65). Confirm the panel's contents before comparing. [Síntesis](https://sintesislab.com/), [UAQ](https://medicina.uaq.mx/index.php/extension/unidad-de-analisis-clinicos), [Diagnostica](https://www.diagnosticalaboratorios.com/precios)
 
 ### What does a urinalysis cost?
 
-The reviewed lists show MXN $120 at Síntesis, MXN $116 at UAQ, and MXN $100 at Diagnostica. Confirm the current price and sample instructions directly with the provider. ([Síntesis Laboratorio](https://sintesislab.com/), [UAQ Faculty of Medicine](https://medicina.uaq.mx/index.php/extension/unidad-de-analisis-clinicos), [Diagnostica Laboratorios](https://www.diagnosticalaboratorios.com/precios))
+MXN 120 ($6.05) at Síntesis, MXN 116 ($5.84) at UAQ, and MXN 100 ($5.04) at Diagnostica. [Síntesis](https://sintesislab.com/), [UAQ](https://medicina.uaq.mx/index.php/extension/unidad-de-analisis-clinicos), [Diagnostica](https://www.diagnosticalaboratorios.com/precios)
 
-### Are these confirmed uninsured prices for Americans?
+### Are these confirmed prices for uninsured Americans?
 
-No. The reviewed provider pages do not say that their listed amounts are specifically for uninsured U.S. patients or confirm foreign-patient eligibility. Ask whether the published amount is the full self-pay price for your circumstances. ([Síntesis Laboratorio](https://sintesislab.com/), [UAQ Faculty of Medicine](https://medicina.uaq.mx/index.php/extension/unidad-de-analisis-clinicos), [Diagnostica Laboratorios](https://www.diagnosticalaboratorios.com/precios))
+No. The pages don't say their prices are specifically for U.S. visitors, so ask whether the listed amount is the full self-pay price for you. [Síntesis](https://sintesislab.com/)
 
-### Do the listed prices include a doctor visit or follow-up care?
+### Does Medicare cover lab tests?
 
-The reviewed price lists do not say that a doctor visit, interpretation, follow-up, or treatment is included. Ask the laboratory or treating clinician what is included before paying. ([Síntesis Laboratorio](https://sintesislab.com/), [UAQ Faculty of Medicine](https://medicina.uaq.mx/index.php/extension/unidad-de-analisis-clinicos), [Diagnostica Laboratorios](https://www.diagnosticalaboratorios.com/precios))
+Part B covers medically necessary diagnostic lab tests ordered by your provider, and you usually pay nothing, but only for tests done in the U.S. [Medicare.gov](https://www.medicare.gov/coverage/diagnostic-laboratory-tests)
 
-## Check Today’s Information Before You Decide
+## Check Today's Information Before You Decide
 
 - [Síntesis Laboratorio](https://sintesislab.com/)
 - [UAQ Faculty of Medicine, Unidad de Análisis Clínicos](https://medicina.uaq.mx/index.php/extension/unidad-de-analisis-clinicos)
 - [Diagnostica Laboratorios Price List](https://www.diagnosticalaboratorios.com/precios)
-- [U.S. Department of State Mexico Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html)
+- [Medicare: diagnostic laboratory tests](https://www.medicare.gov/coverage/diagnostic-laboratory-tests)
+- [Banco de México exchange rates](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=en)
 
 ## Sources & Verification
 
-- [Síntesis Laboratorio](https://sintesislab.com/) — provider-listed common laboratory tests, its Guadalajara location, and its statement that listed prices include VAT.
-- [UAQ Faculty of Medicine, Unidad de Análisis Clínicos](https://medicina.uaq.mx/index.php/extension/unidad-de-analisis-clinicos) — public-facing clinical-analysis service in Querétaro, listed tests, and the notice that prices are informational and subject to change.
-- [Diagnostica Laboratorios](https://www.diagnosticalaboratorios.com/precios) — page headed “Lista de Precios 2026” with listed common laboratory tests; location was not identified on the opened price page.
-- [U.S. Department of State, Mexico Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html) — U.S. travel guidance, which varies by state and area.
+- [Síntesis Laboratorio](https://sintesislab.com/) — listed prices, VAT, fasting, and location.
+- [UAQ Faculty of Medicine](https://medicina.uaq.mx/index.php/extension/unidad-de-analisis-clinicos) — listed prices, hours, and the informational-price notice.
+- [Diagnostica Laboratorios](https://www.diagnosticalaboratorios.com/precios) — the 2026 price list.
+- [Medicare.gov](https://www.medicare.gov/coverage/diagnostic-laboratory-tests) — Part B lab-test coverage.
+- [Banco de México](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=en) — the December 24, 2026 FIX of 19.8510.
 
-Information checked: December 28, 2026
+Information checked: December 27, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
@@ -173,6 +160,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY HEALTHCARE**
 
-These provider lists are useful for the reader who has a specific test in hand and is willing to make one careful call before going. They will frustrate anyone looking for a single national answer or a guaranteed all-in quote for an uninsured American.
-
-Test the practical details during a stay: the exact panel, the final price, the preparation rules, and who will help you understand the result. That is how a promising number on a laboratory list becomes information you can actually use.
+These lists are useful for a reader who has a specific test in hand and will make one careful call first. They won't give you a single national price or a guaranteed all-in quote for an uninsured American. If you have Medicare and live in the U.S., your covered lab work probably costs less at home.
