@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
 import { remark } from 'remark';
+import remarkGfm from 'remark-gfm';
 import html from 'remark-html';
 
 const articlesDirectory = path.join(process.cwd(), 'src/content/articles');
@@ -126,9 +127,16 @@ async function loadArticle(slug: string): Promise<Article | null> {
 
     const articleData = data as ArticleData;
 
-    const processedContent = await remark().use(html).process(content);
+    // Tables need remark-gfm. singleTilde is off so prices like "~$500 to ~$600"
+    // are not turned into strikethrough text.
+    const processedContent = await remark()
+      .use(remarkGfm, { singleTilde: false })
+      .use(html)
+      .process(content);
     const contentHtml = processedContent
       .toString()
+      .replace(/<table>/g, '<div class="art-table-wrap"><table>')
+      .replace(/<\/table>/g, '</table></div>')
       .replace(/<h1>/g, "<h2>")
       .replace(/<\/h1>/g, "</h2>");
 

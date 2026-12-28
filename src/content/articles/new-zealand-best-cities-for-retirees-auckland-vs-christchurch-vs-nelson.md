@@ -50,7 +50,7 @@ A common assumption is that smaller cities like Nelson lack cultural amenities, 
 ## Practical Comparison Table
 
 | Aspect | Auckland | Christchurch | Nelson |
-|---|---|---|
+|---|---|---|---|
 | Average Rent | NZD 2,400/month | NZD 1,500/month | NZD 1,200/month |
 | Healthcare Access | Auckland City Hospital | Christchurch Hospital | Nelson Hospital |
 | Transportation | Buses, trains, ferries | Buses, cycling | Walking, cycling |
