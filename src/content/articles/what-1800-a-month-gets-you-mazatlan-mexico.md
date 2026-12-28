@@ -3,125 +3,116 @@ title: "What Retirees Should Know About Healthcare Costs in Mazatlán"
 category: Healthcare
 slug: what-1800-a-month-gets-you-mazatlan-mexico
 date: 2026-12-27
-image: https://images.unsplash.com/photo-1604545198829-a3260f52bab7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNYXphdGwlQzMlQTFuJTIwTWV4aWNvJTIwYmVhY2h8ZW58MHwwfHx8MTc5ODQxOTQ4Mnww&ixlib=rb-4.1.0&q=80&w=1080
-description: "Mazatlán has documented hospital services, but retirees need written care and coverage quotes before relying on a monthly budget."
+image: "https://images.unsplash.com/photo-1604545198829-a3260f52bab7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNYXphdGwlQzMlQTFuJTIwTWV4aWNvJTIwYmVhY2h8ZW58MHwwfHx8MTc5ODQxOTQ4Mnww&ixlib=rb-4.1.0&q=80&w=1080"
+description: "Mazatlán doctor visits cost about $20 to $55, but Medicare won't pay, the state is Level 4, and $1,800 doesn't qualify for residency."
 featured: false
 ---
 
 # What Retirees Should Know About Healthcare Costs in Mazatlán
 
-**Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
+**Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY SAFETY AND HEALTHCARE
 
-A one-bedroom asking rent of about $554 a month can make Mazatlán look like an easy fit for a $1,800 retirement budget. But housing is only the first line of the ledger. The more personal question is what happens when you need a prescription refill, a diagnostic test, a specialist, or emergency care—and whether your current coverage follows you.
+> **THE SHORT ANSWER:** Mazatlán's private hospitals are cheap by U.S. standards, with doctor visits around $20 to $55, and a one-bedroom rents for about MXN 11,500 ($579). But Medicare won't pay for care there, the State Department lists the state of Sinaloa at Level 4, "Do not travel," and $1,800 a month is well below the income needed for the residency that unlocks Mexico's public insurance.
 
-Mazatlán has a hospital that lists emergency, diagnostic, laboratory, and specialty services. What you will pay for those services, however, depends on details you should settle before a lease, not after. For Americans relying on Medicare, that distinction matters even more.
-
-> **THE SHORT ANSWER:** Mazatlán has a hospital that lists emergency, diagnostic, laboratory, and specialty services, but current local prices for routine care, prescriptions, emergencies, and insurance are not available here. Medicare generally offers only limited coverage outside the United States. A $1,800 monthly budget cannot be responsibly tested without written healthcare quotes and a fuller set of living-cost figures.
+A one-bedroom at about $579 a month makes Mazatlán look easy on an $1,800 budget. The harder questions come later: who pays when you need a specialist, what does insurance cost at 65, and what does the State Department say about the place you're moving to?
 
 ## Retirement Snapshot
 
-**Primary decision:** Can you arrange and pay for the healthcare you may need in Mazatlán without assuming Medicare or a fixed monthly budget will cover it?  
+**Primary decision:** Whether you can arrange and pay for healthcare in Mazatlán without assuming Medicare or a fixed budget will cover it.  
+**Best fit:** Retirees who will visit, collect written self-pay quotes, and confirm coverage before moving.  
+**Biggest warning:** The State Department lists the state of Sinaloa at Level 4, "Do not travel," due to terrorism and crime.  
+**Budget lens:** At Banco de México's December 24, 2026 FIX of MXN 19.8510 per dollar, $1,800 is about MXN 35,732.  
+**Healthcare:** Medicare doesn't cover care in Mexico, and Mexico's public insurance requires a resident visa.
 
-**Best fit:** Retirees willing to contact providers directly, obtain written self-pay estimates, and confirm their individual insurance coverage before making a long-term move.  
+## Safety First
 
-**Biggest warning:** Medicare coverage outside the United States is limited to rare circumstances, while local prices for appointments, tests, medications, emergencies, and insurance still need to be confirmed for your situation.  
+The State Department's advisory lists the state of Sinaloa at Level 4, "Do not travel," citing the risk of violence from terrorist groups, cartels, gangs, and criminal organizations. It allows U.S. government employees to travel to Mazatlán by air or sea only, and travel is limited to the historic town center from Avenida Gutiérrez Nájera to the ocean, plus the Malecón along the coast to Route 503, by direct routes. Employees may not travel to other areas of the state. The U.S. Consular Agency is in the Zona Dorada.
 
-**Planning-budget lens:** A December 2026 rental-listing sample puts median one-bedroom asking rent at about $554 per month at the December 24 reference exchange rate. That is an asking-rent benchmark, not a complete retirement budget.  
+That's guidance for government employees, not a legal ban on citizens. It still bears on a retiree's plans, including how you'd reach a hospital and how a family would reach you. Read the full advisory before you book.
 
-**Healthcare:** Hospital Marina Mazatlán lists emergency, diagnostic, laboratory, and specialty services, but a service list is not a price list or a coverage guarantee.  
+## What Healthcare Looks Like
 
-**Safety:** The U.S. State Department’s Mexico advisory includes area- and route-specific restrictions for U.S. government employees in Mazatlán. Review the full advisory before travel.  
+Hospital Marina Mazatlán, at Avenida Carlos Canseco 6048 in La Marina, lists a 24-hour emergency unit for adults and children, CT, ultrasound, X-ray, bone density and mammography imaging, a clinical lab that processes more than 500 types of tests, intensive care, and a dialysis unit. An expat guide also names Hospital Sharp and Balboa as private options.
 
-## What Healthcare Access and Costs Are Verified in Mazatlán
+The same guide puts a general-practitioner visit at a private hospital at $20 to $32 and a specialist consultation at $43 to $55, paid out of pocket. Another guide puts consultations at $30 to $60. Those are guide estimates, not quotes, so ask each facility for a written price for the care you expect.
 
-The encouraging part is straightforward: Hospital Marina Mazatlán, at its La Marina location, lists emergency care, diagnostic imaging, laboratory services, and medical specialties. If healthcare is one of the reasons you are considering Mazatlán, that gives you a practical place to start.
+## Insurance and Medicare
 
-But the questions that shape retirement life begin after the service list. What would a consultation cost? How are lab work, imaging, prescriptions, follow-up visits, or an emergency handled? What payment methods are accepted, and what coverage—if any—will apply to you?
+**Medicare.** Original Medicare doesn't cover care in Mexico apart from rare exceptions. Some retirees drop Part B, which costs $202.90 a month in 2026, but re-enrolling later carries a 10% penalty for each year without it. Talk to the Social Security Administration before you decide.
 
-Ask Hospital Marina Mazatlán and another local facility, such as Clínica del Mar, for written self-pay estimates based on the care you expect to need. Include routine appointments, prescriptions, diagnostic tests, and emergency care in that conversation. A monthly budget can look comfortable on paper until one medical expense changes the math.
+**IMSS, Mexico's public system.** Legal residents can enroll voluntarily. The 2026 annual fee is MXN 20,600 for ages 60 to 69, about $1,038 a year or $86 a month, and MXN 21,500 for ages 70 to 79. It excludes some pre-existing conditions.
 
-Do not assume that visitors and long-term residents have the same healthcare options. Confirm eligibility and insurance terms directly with the provider, insurer, or relevant authority before treating any coverage arrangement as part of your plan.
+**Private plans.** Guides put Mexican private plans at roughly $120 to $450 a month for retirees, depending on age, deductible, and hospital tier. International plans cost more. Many plans exclude pre-existing conditions for the first 12 to 36 months.
 
-## What Medicare Does—and Does Not—Cover Abroad
+**Residency.** Temporary residency requires income of about MXN 79,771 a month, and $1,800 is MXN 35,732. Consulates convert the amounts at their own rates, so confirm with yours. At $1,800 you'd likely be a visitor, which rules out IMSS and leaves private insurance or cash.
 
-Original Medicare is not a dependable plan for routine retirement healthcare in Mexico. Medicare says coverage outside the United States is limited and applies only in rare circumstances. In most cases, beneficiaries pay the costs of care received abroad.
+## Housing and the Budget
 
-That matters even if you arrive healthy. Do not assume that a planned doctor visit, recurring prescription, diagnostic test, or specialist appointment in Mazatlán will qualify for Medicare payment. And Medicare’s general rule does not tell you what a particular Medicare Advantage plan, Medigap policy, or travel-related benefit may cover.
+Aptologia's December 24, 2026 data puts the one-bedroom median at MXN 11,500, about $579, across 84 listings, with half between MXN 9,000 and 15,000 ($453 to $756). The citywide median across all unit types is MXN 19,500. Asking rents aren't leases, and listings may exclude utilities and deposits.
 
-Before you go, ask your plan administrator for written confirmation of Mexico benefits. Clarify emergency coverage, routine care, reimbursement procedures, payment requirements, exclusions, and limits on where you may receive care. A clear answer in your travel file is far more useful than a vague recollection of a benefits booklet.
+| Scenario | Rent | Insurance | Part B | Total | Left of $1,800 |
+|---|---|---|---|---|---|
+| IMSS, keep Part B | $579 | $86 | $203 | $868 | $932 |
+| Private ($225), keep Part B | $579 | $225 | $203 | $1,007 | $793 |
+| Private ($225), drop Part B | $579 | $225 | $0 | $804 | $996 |
 
-## Mazatlán Cost Anchors
-
-A full $1,800 monthly test cannot be built from the local figures available. Still, two dated anchors help you ask better questions.
-
-Rentevi’s December 2026 sample of Mazatlán rental listings reported a median one-bedroom asking rent of MXN 11,000—about $554 at Banco de México’s December 24 reference exchange rate. The sample also included listings beginning at MXN 5,500, but that minimum is not a typical one-bedroom rental or a furnished short-stay rate. Listings may exclude utilities, maintenance charges, and deposits.
-
-Neighborhood figures also deserve a careful read. Rentevi reported neighborhood-wide asking-rent medians of MXN 15,000 in Centro and MXN 13,000 in Ferrocarrilera. Those are not one-bedroom-specific prices, but they are a reminder to compare the kind of home, location, lease length, furnishings, and included costs—not simply the first number in a listing.
-
-For getting around, Sinaloa’s April 2026 tariff agreement authorized urban bus fares of MXN 13 without air conditioning and MXN 15 with air conditioning. At the December 24 reference rate, that is roughly $0.65 and $0.76 for a single ride. It is useful for a test stay, but it is not a monthly transportation budget.
-
-The exchange rate deserves its own caution. Banco de México’s FIX observation was MXN 19.8510 per US$1 on December 24, 2026, making $1,800 approximately MXN 35,732. It is a reference rate, not a promise of the rate your bank, card issuer, or transfer service will provide. Fees and exchange spreads can change the dollars you have available for rent, care, and daily life.
-
-Food, utilities, internet, recurring transportation, healthcare, insurance, prescriptions, taxes, travel, deposits, furnishing, and emergency savings still need personal pricing. Until you gather those figures, any amount left after rent is simply unallocated—not spending money.
+The remainder has to cover food, utilities, transport, medical bills beyond your plan, and flights. Sinaloa's April 2026 tariff agreement authorizes urban bus fares of MXN 13 and MXN 15 with air conditioning, about $0.65 and $0.76, but I couldn't reopen it.
 
 ## Practical Comparison
 
 ### Hospital services
+**What the evidence says:**
+Hospital Marina lists 24-hour emergency, imaging, lab, and ICU services.
+**What to check next:**
+Request written self-pay estimates for your likely care.
 
-**What the evidence says:**  
-Hospital Marina Mazatlán lists emergency, diagnostic, laboratory, and specialty services at its La Marina location. Its published service list does not provide patient-specific prices, coverage terms, or care-quality comparisons.
+### Medicare
+**What the evidence says:**
+Medicare doesn't cover care in Mexico, and dropping Part B has a re-enrollment penalty.
+**What to check next:**
+Ask your plan and Social Security before changing anything.
 
-**What to check next:**  
-Request written self-pay estimates for the consultations, tests, prescriptions, and emergency services most relevant to your health needs.
+### Insurance
+**What the evidence says:**
+IMSS is about $86 a month at 60 to 69, and private plans run about $120 to $450.
+**What to check next:**
+Get written quotes with pre-existing-condition terms.
 
-### Medicare abroad
+### Residency
+**What the evidence says:**
+Temporary residency needs about MXN 79,771 a month, more than twice $1,800.
+**What to check next:**
+Ask your consulate for its current amount.
 
-**What the evidence says:**  
-Medicare says coverage outside the United States is limited and applies only in rare circumstances. In most cases, beneficiaries pay the costs of care received abroad.
-
-**What to check next:**  
-Ask your Medicare, Medigap, or Medicare Advantage administrator for written confirmation of coverage in Mexico and reimbursement procedures.
-
-### Housing anchor
-
-**What the evidence says:**  
-A December 2026 Mazatlán listing sample reported median one-bedroom asking rent of about $554 per month at the December 24 reference exchange rate. This is an advertised-rent benchmark rather than a signed lease or all-in housing cost.
-
-**What to check next:**  
-Compare current listings and ask what the rent includes: utilities, internet, maintenance, furnishings, lease length, and deposit.
-
-### Local transportation
-
-**What the evidence says:**  
-Sinaloa’s published tariff agreement authorized single urban bus fares of roughly $0.65 without air conditioning and $0.76 with air conditioning at the stated reference rate.
-
-**What to check next:**  
-Ride the routes you would actually use and confirm fares, schedules, collection methods, and current service arrangements locally.
-
-### Travel conditions
-
-**What the evidence says:**  
-The State Department’s Mexico advisory includes specific Mazatlán travel-area and route restrictions for U.S. government employees. Those restrictions are not a blanket legal ban on travel by U.S. citizens.
-
-**What to check next:**  
-Read the current advisory in full before travel, including the applicable regional exceptions and route information.
+### Safety
+**What the evidence says:**
+Sinaloa is Level 4, with Mazatlán access limited for U.S. government employees.
+**What to check next:**
+Read the full advisory and plan routes carefully.
 
 ## The Trade-Off
 
-Mazatlán gives you a few useful anchors: a dated housing benchmark, an officially published urban-bus fare, and a named hospital that lists emergency, diagnostic, laboratory, and specialty services.
+**What you may gain:**
+- Doctor visits around $20 to $55 and a one-bedroom near $579.
+- A hospital with 24-hour emergency and imaging services.
+- Room for private insurance inside $1,800.
 
-What it does not give you is permission to fill in the missing healthcare numbers with optimism. Medicare may not cover the care you expect to receive abroad, and personal costs for routine care, insurance, prescriptions, and emergencies need to come from written quotes.
+**What you may give up:**
+- Medicare coverage for the care you receive.
+- A path to IMSS on $1,800 income.
+- The comfort of a lower advisory level.
 
 ![Mazatlán daily life](https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNZXhpY28lMjBiZWFjaHxlbnwwfDB8fHwxNzk4NDE5NDgzfDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Build a personal monthly worksheet from actual grocery receipts, utility bills, transport use, and healthcare quotes rather than assuming $1,800 will cover every category.
-2. Compare live one-bedroom listings with Rentevi’s December 2026 median asking-rent benchmark. Ask what each listing includes, from utilities and internet to furnishings, maintenance, deposit, and lease length.
-3. Contact Hospital Marina Mazatlán for written self-pay estimates for the routine appointments, diagnostic tests, prescriptions, and emergency care you are most likely to need.
-4. Contact another Mazatlán medical facility, such as Clínica del Mar, and ask the same practical questions. You are looking for clarity on availability and payment, not just a list of services.
-5. Ask your Medicare plan administrator and any Medigap or Medicare Advantage insurer for written Mexico coverage terms before you travel.
-6. Ride the bus routes you would use regularly, confirm current fares and schedules, and review the current State Department advisory for Mazatlán, including applicable routes and regional exceptions.
+1. Read the State Department advisory for Sinaloa and decide whether the restrictions fit your plans.
+2. Contact Hospital Marina Mazatlán and Hospital Sharp for written self-pay estimates for the appointments, tests, prescriptions, and emergency care you may need.
+3. Ask your Medicare, Medigap, or Medicare Advantage plan for written Mexico coverage terms.
+4. Request written private-insurance quotes for your age, with pre-existing-condition terms.
+5. Ask your nearest Mexican consulate for the current temporary-residency income amount.
+6. Compare live one-bedroom listings with the MXN 11,500 median, asking what rent includes.
+7. Build a monthly worksheet from your own receipts and quotes.
 
 ![Mazatlán street scene](https://images.unsplash.com/photo-1786206342203-35e9263945c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwzfHxNZXhpY28lMjBiZWFjaHxlbnwwfDB8fHwxNzk4NDE5NDgzfDA&ixlib=rb-4.1.0&q=80&w=1080)
 
@@ -129,50 +120,49 @@ What it does not give you is permission to fill in the missing healthcare number
 
 ### Does Medicare cover routine care in Mazatlán?
 
-Medicare says coverage outside the United States is limited and applies only in rare circumstances. In most cases, beneficiaries pay the costs of foreign care, so confirm the terms of your individual coverage before relying on it. ([Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.))
+No. Medicare says coverage outside the United States is limited to rare circumstances, and in most cases you pay the costs yourself. [Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
 
 ### What does a doctor visit cost in Mazatlán?
 
-Ask the clinic or hospital directly for a written self-pay quote for the type of visit you expect to need. A current, named-provider price for a routine doctor visit has not been confirmed.
+An expat guide puts private-hospital visits at $20 to $32 and specialists at $43 to $55. Ask the facility for a written quote. [MazatlanMove](https://mazatlanmove.com/guides/mazatlan-healthcare-guide)
 
 ### Does Hospital Marina Mazatlán offer emergency and diagnostic services?
 
-Yes. Hospital Marina Mazatlán lists emergency care, diagnostic imaging, laboratory services, and specialties at its La Marina location. Confirm the price, payment arrangements, and availability for your particular needs before you rely on the service list. ([Hospital Marina Mazatlán](https://hospitalmarinamazatlan.com/))
+Yes. It lists a 24-hour emergency unit, CT, ultrasound, X-ray, a lab, and intensive care. [Hospital Marina Mazatlán](https://hospitalmarinamazatlan.com/)
 
-### What does private health insurance cost for a U.S. retiree in Mazatlán?
+### What does health insurance cost for a retiree in Mazatlán?
 
-Ask for written quotes that state the applicant’s age, benefits, exclusions, deductible, coverage limits, and eligibility. Those details shape the real answer far more than a general Mexico insurance estimate.
+IMSS voluntary enrollment is MXN 20,600 a year at ages 60 to 69, and private plans run about $120 to $450 a month. [Expat Savvy](https://expatsavvy.com/mexico/)
 
 ### Can $1,800 cover living expenses and healthcare in Mazatlán?
 
-Do not treat it as a proven all-in budget. Housing and bus-fare anchors are available, but food, utilities, insurance, medical care, prescriptions, and several other material expenses still need to be priced for your situation.
+Rent and insurance can fit, but the budget is unverified, and $1,800 falls below the residency income line. [Aptologia](https://www.aptologia.com/mx/renta/mazatlan)
 
 ## Check Today's Information Before You Decide
 
-- [Banco de México FIX exchange-rate observation](https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html?fecha=09-12-2026)
-- [Rentevi Mazatlán rent listing sample](https://rentevi.com.mx/precios-de-renta/mazatlan)
-- [Medicare travel medical coverage](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
+- [Banco de México exchange rates](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=en)
+- [Aptologia Mazatlán rentals](https://www.aptologia.com/mx/renta/mazatlan)
+- [Medicare: travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
 - [Hospital Marina Mazatlán](https://hospitalmarinamazatlan.com/)
-- [U.S. Department of State Mexico Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html)
-- [Sinaloa transport tariff agreement](https://media.transparencia.sinaloa.gob.mx/uploads/files/11874/POE-01-abril-2026-039-EV.pdf)
+- [U.S. Department of State Mexico advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html)
 
 ## Sources & Verification
 
-- [Medicare.gov, Travel Medical Coverage](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — supports the limited nature of Medicare coverage outside the United States and the rare circumstances in which it may apply.
-- [Hospital Marina Mazatlán](https://hospitalmarinamazatlan.com/) — supports the facility’s La Marina location and its listed emergency, diagnostic, laboratory, and specialty services.
-- [Rentevi, Mazatlán rent index](https://rentevi.com.mx/precios-de-renta/mazatlan) — supports the December 2026 one-bedroom asking-rent benchmark from active online listings.
-- [Banco de México, FIX exchange rate](https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html?fecha=09-12-2026) — supports the December 24, 2026 reference exchange observation used for stated dollar equivalents.
-- [Sinaloa state gazette transport tariff agreement](https://media.transparencia.sinaloa.gob.mx/uploads/files/11874/POE-01-abril-2026-039-EV.pdf) — supports authorized urban bus fares in Sinaloa.
-- [U.S. Department of State, Mexico Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html) — supports the May 29, 2026 advisory and Mazatlán-related U.S. government employee travel limitations.
-
 Information checked: December 27, 2026
+
+- [Banco de México](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=en) — the December 24, 2026 FIX of 19.8510.
+- [Aptologia](https://www.aptologia.com/mx/renta/mazatlan) — December 2026 rent medians.
+- [Hospital Marina Mazatlán](https://hospitalmarinamazatlan.com/) — listed services.
+- [MazatlanMove](https://mazatlanmove.com/guides/mazatlan-healthcare-guide), [Expat Savvy](https://expatsavvy.com/mexico/), and [Move in Mexico](https://moveinmexico.com/mexico-imss-vs-private-insurance-americans-2026/) — care and insurance prices (secondary).
+- [Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — coverage outside the U.S.
+- [U.S. Department of State](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html) — Sinaloa's Level 4 advisory.
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
@@ -180,6 +170,6 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 ## Final Verdict
 
-**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY HEALTHCARE**
+**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY SAFETY AND HEALTHCARE**
 
-Mazatlán may suit someone willing to do the unglamorous work before committing: call providers, request written prices, read the coverage language, and test the routes and housing that would shape an ordinary week. The rent benchmark may catch your eye. Healthcare is the question that deserves your full attention before you decide whether this could feel like home.
+Mazatlán's healthcare is affordable and its rents are modest, but the Level 4 advisory for Sinaloa and the gap between $1,800 and the residency line are real constraints. It suits a visitor willing to call hospitals, price insurance, read the advisory, and test the city before committing. If you need a Medicare-covered or low-advisory place, look elsewhere.
