@@ -1,278 +1,183 @@
 ---
-title: "Greece’s Public Healthcare for Retirees and Foreign Residents: What You Should Know"
+title: "Greece's Public Healthcare for Retirees and Foreign Residents: What You Should Know"
 category: Healthcare
 slug: greece-s-public-healthcare-what-retirees-and-foreign-residents-need-to-know
 date: 2026-10-07
 image: "https://images.unsplash.com/photo-1688664562000-4c1f7cdb48f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxHcmVlY2UlMjBjb2FzdHxlbnwwfDB8fHwxNzkxMzc2MzI2fDA&ixlib=rb-4.1.0&q=80&w=1080"
-description: "Planning retirement in Greece? Understand public healthcare access, private insurance, Athens living costs, and the questions to settle before moving."
+description: "Non-EU retirees in Greece need private insurance, and public access depends on residence and registration. Here are the costs and the income test."
 featured: false
 ---
 
-# Greece’s Public Healthcare for Retirees and Foreign Residents: What You Should Know
+# Greece's Public Healthcare for Retirees and Foreign Residents: What You Should Know
 
-> THE SHORT ANSWER: Greece has public healthcare through ESY, with access linked to your eligibility and insurance arrangements. Foreign retirees may also use private providers such as Hygeia Hospital and Athens Medical Center. The Athens figures used here put a one-bedroom outside the center at about $603 a month, utilities and internet at about $215, and a monthly transit pass at about $32. But an affordable apartment is only part of the decision. Before moving, establish who will treat you, what your coverage includes, and what you will pay yourself.
+**Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
 
-It is easy to picture retirement in Athens over a long lunch. You walk home, stop for a few groceries, and wonder why you ever spent so much time behind a steering wheel.
+> **THE SHORT ANSWER:** Greece has a public system, ESY, but a non-EU retiree should plan on private health insurance first: it's a condition of the residence permit, and public access depends on registration and your status. Private cover runs roughly €50 to €400 a month depending on age, and a month of core costs in Athens comes to about €1,200 to €1,650 ($1,280 to $1,770) with insurance. The harder number is the residency income test, which guides put at €3,500 a month, or $3,743.
 
-The less picturesque questions tend to arrive later. Who renews your prescriptions? Where do you go for a specialist appointment? Will the hospital bill your insurer, or ask you to pay first?
-
-Answer those early and the rest of the move becomes easier to enjoy.
-
-Greece has public services and private hospitals. The task is finding out which arrangements apply to you—not assuming that what worked for another retiree will work for you.
+It is easy to picture retirement in Athens over a long lunch. The less picturesque questions arrive later. Who renews your prescriptions? Where do you go for a specialist? Will the hospital bill your insurer, or ask you to pay first?
 
 ## Retirement Snapshot
 
-Primary decision:  
-Will your public eligibility, registration, and private coverage provide the care you want in Athens?
+**Primary decision:** Whether your residence category, registration, and private coverage will give you the care you want in Athens.  
+**Best fit:** Retirees with a documented foreign pension who will arrange coverage in advance and speak with providers before moving.  
+**Biggest warning:** Don't assume every foreign retiree gets the same public benefits, and don't rely on Medicare, which doesn't cover care in Greece.  
+**Residency:** Retirees apply as Financially Independent Persons. Guides cite €3,500 a month for a single applicant, with some older sources still saying €2,000.  
+**Healthcare:** The system includes ESY public services, EFKA social insurance, EOPYY, and private hospitals.  
+**Budget lens:** Prices are converted at the ECB's December 24, 2026 rate of $1.0695 per euro.
 
-Best fit:  
-Retirees willing to arrange coverage in advance and speak with prospective providers before committing to a move.
+## How Public and Private Care Fit Together
 
-Biggest warning:  
-Do not assume every foreign retiree receives the same public healthcare benefits. Your status and coverage arrangements matter.
+Greece's National Health System, ESY, offers free or low-cost care to residents who are registered in the social insurance system and hold a social security number called an AMKA. Public access is tied to EFKA registration and contributions. One guide describes a temporary AMKA, called PAAYPA, for non-EU residents who need immediate access.
 
-Residency:  
-Confirm the requirements for your residence category, including financial evidence, health coverage, and any background checks.
+For non-EU retirees the picture is less clear. Cigna says people from outside the EU who don't work for a Greek employer may struggle to access the public system, while another guide says public care runs through EOPYY once you hold a residence permit. Ask EFKA what applies to your status before you rely on public care.
 
-Healthcare:  
-Greece’s system includes ESY public services, EFKA social insurance, EOPYY arrangements, and private providers.
+Private insurance is the safer plan. The Financially Independent Person permit requires a private policy, and a 2024 ministerial decision says it must cover all risks, including hospital, medical, and pharmaceutical costs. Treatment at private hospitals isn't covered by public insurance.
 
-Housing / daily life:  
-The draft’s Athens estimates put a central one-bedroom at about $736 monthly and one outside the center at about $603.
+## What Care and Insurance Cost
 
-Climate:  
-Athens offers a Mediterranean setting. The cost figures in this article are a dated budget reference, not a guide to how the city feels throughout the year.
+Expatistan's August 2025 survey puts a short visit to a private doctor at €47, about $50, and a box of antibiotics at €8. One guide says private-clinic visits run €60 to €150 depending on the specialty.
 
-## Understanding Your Public and Private Healthcare Options
+Guides put private insurance at:
 
-### Public care starts with knowing your entitlement
+- **Basic cover:** €50 to €100 a month, and mid-range plans €125 to €250.
+- **Ages 55 to 65:** €180 to €350 a month at Ethniki, and €200 to €400 at Interamerican.
+- **Age 65 at Regency:** $1,731 to $8,646 a year, about $144 to $720 a month, depending on the tier.
 
-Greece’s public system includes ESY hospitals and health services. EFKA and EOPYY have roles in social insurance and healthcare coverage.
+Hygeia Hospital, Metropolitan Hospital, and Athens Medical Center are the private hospitals expats most often name, and one guide calls Hygeia the country's largest private hospital, with 450 beds. Private stays are reported at €200 to €500 a night. A hospital name doesn't tell you what a particular policy covers, so get written confirmation.
 
-Before relying on that system, find out how you qualify and what registration you need.
+## The Residency Income Test
 
-For Americans and other non-EU retirees, private insurance is also an important part of the discussion, both for residence planning and for treatment at private providers.
+The Financially Independent Person permit is for non-EU citizens who live on stable income from abroad, such as a pension, and don't work in Greece. Most 2026 guides cite €3,500 a month for a single applicant under Law 5038/2023, plus 20% for a spouse and 15% for each child, or a deposit of €126,000 to cover three years. Some older guides still quote €2,000.
 
-Do not assume Medicare will pay for ordinary medical care in Greece. Establish your public entitlement or arrange suitable private coverage before moving.
+At today's rate, €3,500 is about $3,743 a month, and a couple needs about €4,200, or $4,492. The old €2,000 figure would be about $2,139. The difference changes whether this route is open to you, so confirm the current amount with a Greek consulate before you plan.
 
-A residence permit answers the question of whether you may stay. It should not be mistaken for a complete explanation of how your healthcare will be paid for.
+## What Athens Costs
 
-### Where private coverage fits
+These are Numbeo's December 2026 crowd-sourced prices, converted at $1.0695 per euro.
 
-Deloitte’s review describes a healthcare market in which public and private providers both play significant roles.
+| Item | Lower case | Higher case |
+|---|---|---|
+| Rent (1 bedroom) | €554 ($593), outside center | €663 ($709), center |
+| Utilities (85 m²) | €185 | €185 |
+| Internet | €26 | €26 |
+| Mobile | €21 | €21 |
+| Transit pass | €27 | €27 |
+| Groceries (hypothetical basket) | €262 | €262 |
+| Eating out (8 meals at €15) | €120 | €120 |
+| **Core total** | **€1,196** ($1,279) | **€1,304** ($1,395) |
+| With insurance (€100 or €350) | €1,296 ($1,386) | €1,654 ($1,769) |
 
-If you are considering private insurance, start with the care you expect to need. Then check the providers and services covered by the policy.
+The groceries line is my illustration: a weekly basket of 14 staples at Numbeo prices, such as milk at €1.71 a liter, eggs at €4.17 a dozen, and chicken at €4.41 a pound, comes to about €60. It leaves out much of what a household buys, so build your own from receipts. Numbeo's own single-person estimate is $903 a month excluding rent.
 
-Hygeia Hospital, Athens Medical Center, and Mitera are names to raise with prospective insurers. Ask for written confirmation rather than relying on a general assurance that a policy has a large network.
-
-The research behind this draft does not establish current prices for consultations, prescriptions, scans, emergency treatment, or hospital stays. It also does not provide an individual insurance premium.
-
-Request quotes from at least two insurers and ask prospective clinics for relevant prices. A medical budget should be built around your needs, not an appealing number borrowed from someone else’s experience.
-
-### Give the paperwork time
-
-Begin with the residence category that fits your circumstances. Gather the required financial records, health-coverage evidence, and any background-check documents.
-
-If you have EU pension rights, ask EFKA which registration and coverage records apply to you. Check any authorization requirements before arranging planned cross-border treatment.
-
-When speaking with a private insurer, ask:
-
-- Does this policy meet the health-coverage requirements for my residence application?
-- Are the hospitals and clinicians I intend to use covered?
-- What exclusions apply to existing conditions?
-- What would I have to pay myself?
-
-These are easier conversations to have while planning a move than while waiting for treatment.
-
-## What Everyday Athens Costs Tell You
-
-Healthcare comes first in this guide, but it still has to fit into the household budget.
-
-The figures used in this draft put a one-bedroom outside central Athens at about $603 a month, compared with about $736 in a central or more expensive area.
-
-Syntagma and Marousi give you two different settings to explore. Rather than treating either as a promise of a particular rent, compare available homes and make the journeys you would repeat each week.
-
-Food prices help bring the budget down to earth:
-
-- Milk: about $2.02 per liter.
-- Eggs: about $5.67 per dozen.
-- Tomatoes: about $2.58 per kilogram.
-- Local cheese: about $9.02 per kilogram.
-- The listed daily bread equivalent: about $1.32.
-
-None of those prices adds up to a grocery budget on its own. Your shopping habits will tell you much more.
-
-For an 85-square-meter apartment occupied by two people, the draft allows about $189 monthly for utilities and $26 for basic internet. It lists a monthly transit pass at about $32 and an eight-kilometer taxi journey at roughly $14.
-
-A business-district lunch comes to about $20.30, while a modest dinner for two is about $48.50.
-
-Treat these as reference figures to compare with current bills, menus, and listings—not prices you are guaranteed to find.
-
-### A Typical Day in Athens
-
-A weekday might include a coffee, a market stop, and a journey across town. Using the figures in this draft, the cappuccino is about $5.25 and a kilogram of tomatoes about $2.58. Later, dinner for two might come to around $48.50.
-
-Those are the purchases you notice as you settle in. The larger costs are less visible: rent, insurance, medical treatment, and the bills that arrive whether or not you go out.
-
-Keep both sides of the budget in view.
-
-![Greece street scene](https://images.unsplash.com/photo-1601581875039-e899893d520c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxHcmVlY2UlMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTEzNzYzMjd8MA&ixlib=rb-4.1.0&q=80&w=1080)
+Neighborhood choice matters. Numbeo's central one-bedroom runs €500 to €900 and an outside one €400 to €750, and Expatistan's surveyed rents for an 85 m² furnished flat run higher: €792 in a normal area and €1,201 in an expensive one.
 
 ## Practical Comparison
 
-### Public healthcare access
+### Public access
 
-What the evidence says:  
-Public access depends on the entitlement and registration arrangements that apply to your circumstances. ESY, EFKA, EOPYY, and AMKA have different roles.
+**What the evidence says:** Access depends on residence status, EFKA registration, and an AMKA. Sources disagree on how easily non-working non-EU residents qualify.  
+**What to check next:** Ask EFKA what applies to your status and what documents it needs.
 
-What to check next:  
-Ask EFKA what applies to your status and which documents it needs. Have your identity, residence, and qualifying coverage or contribution records ready.
+### Private insurance
 
-### Private-hospital access
+**What the evidence says:** It's required for the permit and runs roughly €50 to €400 a month, rising with age.  
+**What to check next:** Get written quotes from at least two insurers that confirm your hospitals and any pre-existing-condition exclusions.
 
-What the evidence says:  
-Private providers form an important part of Greece’s healthcare system. A hospital name alone does not tell you what a particular policy will cover.
+### Residency
 
-What to check next:  
-Get written quotes from at least two insurers. Ask specifically about consultations, diagnostics, and admission at the providers you intend to use.
+**What the evidence says:** Most 2026 guides cite €3,500 a month, with older ones saying €2,000.  
+**What to check next:** Confirm the current amount with a Greek consulate.
 
-### Athens housing and transport
+### Housing and daily costs
 
-What the evidence says:  
-The draft uses monthly housing figures of about $736 centrally and $603 outside the center, plus about $32 for a transit pass.
+**What the evidence says:** Core costs run about €1,200 to €1,300 before insurance.  
+**What to check next:** Compare current listings and keep your own receipts.
 
-What to check next:  
-Compare current listings near Syntagma and in Marousi. Check the home itself, the neighborhood, and the journey to your likely healthcare providers.
+### Medicare
 
-### Groceries and eating out
-
-What the evidence says:  
-The draft lists milk at about $2.02, eggs at $5.67, local cheese at $9.02 per kilogram, and a business-district lunch at $20.30.
-
-What to check next:  
-Keep your own receipts during a trial stay. A month of ordinary shopping will tell you more than a basket you would never normally buy.
+**What the evidence says:** Medicare doesn't cover care abroad apart from rare exceptions.  
+**What to check next:** Ask any supplemental insurer about foreign coverage in writing.
 
 ## The Trade-Off
 
-What may appeal:
+**What you may gain:**
+- A public system that may be open to you once you're registered.
+- Private hospitals with English-speaking staff.
+- Everyday costs around €1,200 to €1,300 before insurance.
 
-- Public healthcare for those who qualify, alongside private treatment options.
-- The possibility of building a routine around public transport rather than driving.
-- A choice between central living and neighborhoods farther out.
-- Everyday pleasures you can price and test during a longer stay.
+**What you may give up:**
+- A low residency bar, since guides cite €3,500 a month.
+- Predictable public access as a non-EU retiree.
+- Insurance costs that rise steeply with age.
 
-What needs more thought:
-
-- Establishing your entitlement and completing the relevant registration.
-- Understanding how public access and private coverage fit together.
-- Allowing for exchange-rate changes and bank charges when your income arrives in dollars.
-- Finding providers with whom you can communicate comfortably.
-- Budgeting for care that your policy does not cover.
-
-The important question is not whether Greece has healthcare. It is whether you understand how you will receive it.
-
-Income requirement:  
-Varies by residence category; confirm with the relevant consulate.
+![Greece street scene](https://images.unsplash.com/photo-1601581875039-e899893d520c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxHcmVlY2UlMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTEzNzYzMjd8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Sort out the residence questions before traveling.  
-   Use official Greek government resources for the residence category and the National Contact Point for the healthcare questions it covers. Keep financial, identity, and coverage documents together.
-
-2. Confirm your public-system position.  
-   If you have EU pension rights, ask which registration and entitlement documents you need. Do not assume another retiree’s arrangement applies to you.
-
-3. Compare at least two private insurance policies.  
-   Ask about the providers you intend to use, existing-condition exclusions, deductibles, and payment procedures.
-
-4. Try more than one neighborhood.  
-   Spend time around Syntagma and in Marousi. Compare available rentals and make the journey to your likely clinic or hospital.
-
-5. Speak with prospective providers.  
-   Ask for current prices for a consultation, relevant blood work, and any imaging or follow-up you regularly need. Find out how appointments and payment work.
-
-6. Keep a realistic spending diary.  
-   Record groceries, cafés, meals, transport, and household purchases. Use the draft’s figures as comparisons, not spending targets.
-
-The aim is not to prove you can make Greece work. It is to find out whether the arrangement suits you.
+1. Ask a Greek consulate for the current Financially Independent Person income amount and document list.
+2. Ask EFKA what public coverage and AMKA registration apply to your status.
+3. Request written quotes from at least two private insurers that name the hospitals you'd use.
+4. Ask Hygeia, Metropolitan, or Athens Medical Center for self-pay prices for a consultation, blood work, and imaging.
+5. Spend time in more than one neighborhood, and compare current rentals and the journey to a likely hospital.
+6. Keep a spending diary of groceries, meals, and transport for several weeks.
 
 ![Greece daily life](https://images.unsplash.com/photo-1568715684971-9ac138754ab9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxHcmVlY2UlMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTEzNzYzMjd8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### Can retirees use Greece’s public healthcare system?
+### Can retirees use Greece's public healthcare system?
 
-Retirees who qualify may use public services, but the applicable entitlement and registration need to be established individually. Ask EFKA what applies to your circumstances before relying on public care for continuing treatment.
-
-Source listed in the original draft: EU National Contact Point for Cross-border Healthcare, Greece.
+Residents registered in the social insurance system with an AMKA can, but non-EU retirees who don't work in Greece may find access limited. Ask EFKA what applies to you. [Cigna Global](https://www.cignaglobal.com/where-we-cover/greece)
 
 ### Do non-EU retirees need private health insurance?
 
-Private coverage is an important consideration for non-EU retirees, both for residence planning and access to private treatment. Confirm the requirements for your category and obtain individual policy terms. This draft does not establish a premium.
+Yes. The Financially Independent Person permit requires a private policy covering all risks, including hospital and pharmaceutical costs. [Retire in Europe](https://www.retire-in-europe.com/greece/visas/financially-independent-person-visa/)
 
-Source listed in the original draft: Deloitte.
+### What income do I need to retire in Greece?
+
+Most 2026 guides cite €3,500 a month for a single applicant, plus 20% for a spouse, though some older guides say €2,000. Confirm with a consulate. [Caterelo](https://caterelo.com/visa/greece-financially-independent/)
 
 ### What does a one-bedroom apartment cost in Athens?
 
-The draft uses about $603 monthly outside the center and $736 in a central or more expensive area. Treat those as figures requiring confirmation against comparable current listings, not a quotation for a particular home.
+Numbeo's December 2026 estimates are €554 outside the center and €663 in it, about $593 and $709. [Numbeo](https://www.numbeo.com/cost-of-living/in/Athens)
 
-Source listed in the original draft: Expatistan.
+### What does a doctor visit cost?
 
-### What do groceries and restaurant meals cost?
-
-The draft lists milk at about $2.02 per liter, eggs at $5.67 per dozen, tomatoes at $2.58 per kilogram, and local cheese at $9.02 per kilogram. Its dining figures are about $20.30 for a business-district lunch and $48.50 for a modest dinner for two.
-
-Source listed in the original draft: Expatistan.
-
-### What exchange-rate date does the draft use?
-
-The original draft states that its dollar conversions use the European Central Bank reference rate from October 6, 2026. A conversion date does not establish the date or accuracy of the underlying local price, and your bank’s transaction rate may differ.
-
-Source listed in the original draft: European Central Bank.
+Expatistan's August 2025 survey puts a short private visit at €47, about $50. [Expatistan](https://www.expatistan.com/cost-of-living/athens-greece)
 
 ## Check Today's Information Before You Decide
 
 - [EU National Contact Point for Cross-border Healthcare: Moving to Greece](https://eu-healthcare.eopyy.gov.gr/en/healthcare-in-greece/accessing-health-services-in-greece-for-eu-citizens/moving-to-greece-for-eu-citizens/)
-- [European Central Bank exchange-rate reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.eu.html)
-- [Expatistan cost of living in Athens](https://www.expatistan.com/cost-of-living/athens-greece)
-- [Numbeo cost of living in Athens](https://www.numbeo.com/cost-of-living/in/Athens)
+- [Numbeo: Cost of Living in Athens](https://www.numbeo.com/cost-of-living/in/Athens)
+- [Expatistan: Cost of Living in Athens](https://www.expatistan.com/cost-of-living/athens-greece)
+- [European Central Bank reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.eu.html)
+- [Medicare: travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
 
 ## Sources & Verification
 
-The following links and source-date descriptions are retained from the original draft. This wording edit does not independently verify them.
+Information checked: December 28, 2026
 
-- [Expatistan — Cost of Living in Athens, Greece](https://www.expatistan.com/cost-of-living/athens-greece) — source originally listed for housing, groceries, utilities, transport, cafés, and dining.
-- [Numbeo — Cost of Living in Athens](https://www.numbeo.com/cost-of-living/in/Athens) — supplementary Athens living-cost and transport context.
-- [EU National Contact Point for Cross-border Healthcare — Moving to Greece for EU Citizens](https://eu-healthcare.eopyy.gov.gr/en/healthcare-in-greece/accessing-health-services-in-greece-for-eu-citizens/moving-to-greece-for-eu-citizens/) — guidance on European cross-border entitlements and registration.
-- [Deloitte — Healthcare in Greece: Overview and Trends](https://www.deloitte.com/content/dam/assets-zone2/gr/en/docs/industries/life-sciences-health-care/2024/gr_healthcare_in_greece_noexp.pdf) — public/private healthcare structure.
-- [European Central Bank — Euro foreign exchange reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.eu.html) — exchange-rate source listed for the dollar conversions.
-- [SettleInGreece — Healthcare in Greece for Expats and Retirees](https://www.settleingreece.com/en/blog/healthcare-greece-expats-retirees/) — expatriate-oriented healthcare context.
-
-Original draft’s stated information-check date: October 7, 2026.
+- [Numbeo](https://www.numbeo.com/cost-of-living/in/Athens) — crowd-sourced December 2026 Athens prices.
+- [Expatistan](https://www.expatistan.com/cost-of-living/athens-greece) — August 2025 prices, including the doctor visit.
+- [EU National Contact Point for Cross-border Healthcare](https://eu-healthcare.eopyy.gov.gr/en/healthcare-in-greece/accessing-health-services-in-greece-for-eu-citizens/moving-to-greece-for-eu-citizens/) — EFKA, AMKA, and EHIC guidance for EU citizens.
+- [Retire in Europe](https://www.retire-in-europe.com/greece/visas/financially-independent-person-visa/), [Caterelo](https://caterelo.com/visa/greece-financially-independent/), and [Living in Europe](https://www.livingineurope.net/visas/greece-financially-independent-person-visa) — the permit's income test and insurance requirement (secondary).
+- [Cigna Global](https://www.cignaglobal.com/where-we-cover/greece), [Clear Path Greece](https://clearpathgreece.com/blog-health-insurance-guide.html), and [Feather](https://feather-insurance.com/en-gr/blog/health-insurance-greece-guide) — public access and insurance costs (secondary).
+- [European Central Bank](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.eu.html) — the December 24, 2026 rate of $1.0695 per euro.
+- [Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — coverage outside the U.S.
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
-Golden Horizons helps Americans approaching retirement or already retired explore what their Social Security, pension income, and savings might make possible abroad.
-
-We look at the questions that turn an appealing destination into a workable home: whether you can stay, what your money covers, how healthcare works, and whether ordinary life suits you.
-
-Travel first. Test the reality. Then decide.
+Golden Horizons helps Americans approaching retirement or already retired explore what their Social Security, pension income, and savings might make possible abroad. We focus on the decision that matters: what your money may make possible, whether you can legally stay, whether healthcare and ordinary daily life work for you, and what you should test before committing. Travel first. Test the reality. Then decide.
 
 ## Final Verdict
 
-Golden Horizons Verdict: SOLID OPTION
+**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY HEALTHCARE**
 
-Greece is worth considering if you are prepared to understand the healthcare arrangements before you need them.
-
-For American retirees, that means settling the insurance questions, confirming any public entitlement, and speaking directly with prospective providers.
-
-Then spend time living the routine. Make the clinic journey. Shop in the neighborhood. See whether the apartment and the life around it feel comfortable.
-
-The appeal of Greece may bring you there. A dependable everyday arrangement is what will help you stay.
+Greece is worth considering if you can meet the residency income test and are prepared to understand the healthcare arrangements before you need them. For American retirees, that means pricing private insurance, asking EFKA what public access applies, and speaking directly with prospective hospitals. Then spend time living the routine: make the clinic journey, shop in the neighborhood, and see whether the apartment and the life around it feel comfortable.
