@@ -9,99 +9,128 @@ featured: false
 ---
 
 # What a Health Check-Up Costs at Bangkok Private Hospitals
-
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
 
-> **THE SHORT ANSWER:** Bangkok private hospitals publish age-specific check-up packages rather than one standard annual-physical price. For people over 60, current examples run from THB 31,500 ($926) at Bangkok Hospital to THB 48,500 ($1,426) at Samitivej Sukhumvit and THB 45,900 ($1,349) at Bumrungrad. Most of these prices expire between December 31, 2026 and February 28, 2027, and Bangkok Hospital and Samitivej show list prices about 35 to 47% higher.
+> **THE SHORT ANSWER:** Bangkok private-hospital check-ups for people over 60 are listed from about $926 to $2,190. Bangkok Hospital's Longevity package is $926 for men and $1,029 for women, Samitivej Sukhumvit lists $1,426 for women over 60, and Bumrungrad International Hospital lists $1,350 for men 70 and older. The catch is that these are promotional prices that end December 31, 2026 or February 28, 2027, Samitivej limits its promotions to Thai nationals and foreigners residing in Thailand, and treatment after an abnormal result is extra.
+
+If you are 65 or older, Medicare does not pay for a check-up in Bangkok. At home, the Welcome to Medicare visit costs you nothing if your provider accepts assignment, but Medicare says it is not a comprehensive physical exam. So the real comparison is a Bangkok screening package against what you would pay at home for the same tests.
+
+Prices below come from each hospital's own web page, checked December 29, 2026. Dollar figures use an exchange rate of 34.01 to the dollar, the December 2026 average on x-rates.com.
 
 ## Retirement Snapshot
 
-A Bangkok check-up can look straightforward until you put two packages side by side. The name may sound similar, but the age band, test list, physician review, and expiry date can all be different.
+**Primary decision:**  
+Whether a published Bangkok screening package is worth paying for in cash, compared with preventive care covered by Medicare at home.
 
-**Primary decision:** Compare the exact age band, tests, physician services, price date, and exclusions before treating two packages as equivalent.  
-**Best fit:** Readers who want a published private-hospital screening package and will confirm the details before booking.  
-**Biggest warning:** Bangkok Hospital and Samitivej show list prices roughly 35 to 47% above their current package prices, several offers expire soon, and a package price doesn't cover specialist visits or treatment.  
-**Budget lens:** Prices are in baht, converted at about 34.02 baht per dollar, the December 28 market rate.  
-**Healthcare:** Medicare doesn't cover care abroad, so expect to pay out of pocket or check a private insurer.
+**Best fit:**  
+Someone already living in or visiting Thailand who will confirm the test list and eligibility in writing before booking.
 
-## What the Packages Cost
+**Biggest warning:**  
+Bangkok Hospital's prices are listed as valid until December 31, 2026, so anyone booking in 2027 needs a fresh quote. Samitivej says its promotions are for Thai nationals and foreigners residing in Thailand only.
 
-| Hospital and package | Price | About | List price | Valid through |
-|---|---|---|---|---|
-| Bangkok Hospital, Longevity (men over 60) | THB 31,500 | $926 | THB 58,935 | Jan 31, 2027 |
-| Bangkok Hospital, Longevity (women over 60) | THB 35,000 | $1,029 | THB 64,425 | Jan 31, 2027 |
-| Samitivej Sukhumvit, annual check-up (women over 60) | THB 48,500 | $1,426 | THB 74,000 | Feb 28, 2027 |
-| Samitivej, Longevity and Brain Health (men over 60) | THB 69,000 | $2,028 | THB 106,900 | Dec 31, 2026 |
-| Samitivej, Longevity and Brain Health (women over 60) | THB 74,500 | $2,190 | THB 116,600 | Dec 31, 2026 |
-| Bumrungrad, Holistic 70+ (men) | THB 45,900 | $1,349 | Not shown | Dec 31, 2026 |
-| Bumrungrad, Holistic 70+ (women) | THB 46,200 | $1,358 | Not shown | Dec 31, 2026 |
+**Healthcare:**  
+Three large private hospitals publish check-up prices: Bangkok Hospital, Samitivej Sukhumvit Hospital and Bumrungrad International Hospital. Medicare usually does not cover care outside the U.S., so you pay in cash or use a private policy.
 
-The bottom of the range is lower. Samitivej lists a basic check-up at THB 4,500 ($132), and Bumrungrad's lowest-priced listed Executive Program is THB 16,300 for men and THB 20,700 for women ($479 and $608).
+**Housing / daily life:**  
+Not priced here. Rent and daily costs were not checked for this article, so use a Numbeo or Expatistan city page for the neighborhood you have in mind.
 
-**Bangkok Hospital** says its Longevity packages come with a THB 4,500 follow-up coupon, which is about $132. Its package page describes the Longevity line as "Design Your Longevity" for ages 60 and over, with care from specialists in various fields. Ask for the itemized test list. The page also lists some packages that expire December 31, 2026, so confirm the date for the one you choose.
+**Safety:**  
+The State Department rates Thailand Level 1, "Exercise normal precautions" (updated July 6, 2026). It advises increased caution near the Thai-Cambodian border and in Yala, Pattani and Narathiwat provinces. Bangkok is not among the named areas.
 
-**Samitivej Sukhumvit** says its prices include the doctor's fee and the outpatient service fee, and it separately lists screenings for lung cancer and other conditions. Its terms also describe a coupon period for orders from November 16, 2026, valid to March 31, 2027, so ask which date applies to your booking.
+## What the Packages Cost in Bangkok
 
-**Bumrungrad** says every package includes a preventive-medicine physician who reviews your results and gives personalized recommendations, digital results through its portal, and coordination of any required follow-up. Its pricing table is "valid through December 31, 2026," so anyone booking in 2027 needs a fresh quote.
+| Hospital and package | Price | List price | Valid through |
+|---|---|---|---|
+| Bangkok Hospital, Longevity (men over 60) | $926 | $1,733 | Dec 31, 2026 |
+| Bangkok Hospital, Longevity (women over 60) | $1,029 | $1,894 | Dec 31, 2026 |
+| Samitivej Sukhumvit Hospital, annual check-up (women over 60) | $1,426 | $2,176 | Feb 28, 2027 |
+| Samitivej Sukhumvit Hospital, Longevity and Brain Health (men over 60) | $2,029 | $3,143 | Dec 31, 2026 |
+| Samitivej Sukhumvit Hospital, Longevity and Brain Health (women over 60) | $2,191 | $3,428 | Dec 31, 2026 |
+| Bumrungrad International Hospital, 70+ program (men) | $1,350 | Not shown | Dec 31, 2026 |
+| Bumrungrad International Hospital, 70+ program (women) | $1,358 | Not shown | Dec 31, 2026 |
+
+The low end is much cheaper. Samitivej Sukhumvit lists a basic check-up at $132, and Bumrungrad's Executive Program is $479 for men and $609 for women. Those are for general adults, not age-60-plus packages.
+
+**Bangkok Hospital** says each over-60 Longevity package comes with a free follow-up coupon worth about $132. Its page does not itemize the tests, so ask for the written test list.
+
+**Samitivej Sukhumvit Hospital** says its prices include the doctor's fee and the outpatient service fee. Its terms say promotions are for Thai nationals and foreigners residing in Thailand only, so a visiting retiree should ask whether the price applies. It also lists a lung cancer screening version for women over 60 at the same $1,426 price.
+
+**Bumrungrad International Hospital** says its packages include the listed tests, a physician consultation, digital results through its patient portal and coordination of any required follow-up. Prepayment is required, and packages cannot be changed or swapped.
 
 ## What May Cost Extra
 
-Bumrungrad says additional specialist consultations beyond the package scope, treatment for conditions found during screening, and travel and accommodation are not typically included. A screening visit may be one contained expense, and an abnormal result can lead to a separate set of medical and financial decisions.
+Bumrungrad says specialist consultations beyond the package, treatment for conditions found during screening, and travel and accommodation are not included. Add-ons are priced separately: a mammogram is about $185, and a low-dose CT lung screening is about $506.
 
-Before you book, ask for the package list in writing. Ask what the quoted price includes, who reviews the results, whether the follow-up consultation is part of the package, and what is billed separately if a clinician recommends more tests.
+Ask each hospital for the package list in writing. Ask what the quoted price includes, who reviews the results, and what is billed separately if a clinician recommends more tests.
+
+## Medicare and Your Costs at Home
+
+Medicare says it usually does not cover health care outside the U.S. There are rare exceptions for emergencies when a foreign hospital is closer than the nearest suitable U.S. hospital. Foreign hospitals generally do not file Medicare claims for you.
+
+At home in 2026, Original Medicare has a $283 Part B deductible and a $1,736 Part A deductible per benefit period. If you are 65 or older with Medicare and Medigap, your cost for routine preventive care at home can be small. A Bangkok package is a choice to buy a broader screening, not a way to save money on covered care.
 
 ## Practical Comparison
 
 ### Age band
 
 **What the evidence says:**  
-Bangkok Hospital's packages are for people over 60, and Bumrungrad's is 70+. They aren't like-for-like products.  
+Bangkok Hospital and Samitivej price over-60 packages, and Bumrungrad's program is 70+. They are not like-for-like products.  
 **What to check next:**  
-Ask whether your exact age and sex band applies.
+Ask each hospital whether your exact age and sex band applies and get the test list in writing.
 
-### Clinical review
+### Eligibility and price date
 
 **What the evidence says:**  
-Bangkok Hospital lists multi-specialty care in its Longevity line, and Bumrungrad includes a preventive-medicine physician review.  
+Bangkok Hospital and Bumrungrad prices end December 31, 2026. Samitivej's women-over-60 price runs to February 28, 2027, for Thai nationals and foreigners residing in Thailand.  
 **What to check next:**  
-Request an itemized test list and ask whether results review is included.
+Email each hospital with your appointment date and ask for the price that applies to you as a visitor or resident.
 
 ### Costs beyond screening
 
 **What the evidence says:**  
-Bumrungrad says extra specialist visits and treatment aren't typically included.  
+Bumrungrad says extra specialist visits and treatment are not included.  
 **What to check next:**  
-Ask what's billed separately if screening finds a concern.
+Ask what is billed separately if a test is abnormal.
 
-### Price date
+### Medicare at home
 
 **What the evidence says:**  
-Bumrungrad's prices and Samitivej's longevity package end December 31, 2026, Bangkok Hospital's Longevity packages January 31, 2027, and Samitivej's women-over-60 package February 28, 2027.  
+Medicare pays nothing for these packages. The Welcome to Medicare visit is free with a provider that accepts assignment, but it is not a full physical.  
 **What to check next:**  
-Confirm the price for your appointment date, including the list price after the promotion ends.
-
-### Insurance
-
-**What the evidence says:**  
-The package pages don't establish coverage by Medicare or a U.S. insurer.  
-**What to check next:**  
-Ask your insurer and the hospital whether preauthorization or reimbursement applies.
+Ask your U.S. doctor what tests Medicare covers this year and compare that list with the Bangkok package.
 
 ## The Trade-Off
 
-The appeal is clear: published, age-specific screening packages at major Bangkok hospitals, with physician review included, at prices from about $926. The trade-off is that the price may not survive the promotion, and it may not cover specialist appointments, treatment, or other follow-up. A broad package may also include tests that don't fit your history, so treat it as the start of a conversation with the hospital and your clinician.
+Published age-specific packages give you a visible price and a full set of tests in one day. But the prices are promotional, the eligibility rules differ by hospital, and treatment is extra.
+
+**What you may gain:**
+
+- A published price from about $926 for people over 60.
+- A single-day package at a major private hospital with physician review.
+- A written test list you can compare across three hospitals.
+
+**What you may give up:**
+
+- Medicare coverage, which does not apply abroad.
+- Price certainty beyond December 31, 2026 or February 28, 2027.
+- Samitivej's promotional price if you are not a Thai national or resident.
+- A fixed total if screening finds something that needs treatment.
 
 ![Bangkok private-hospital cityscape](https://images.unsplash.com/photo-1513568720563-6a5b8c6caab3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxCYW5na29rJTIwVGhhaWxhbmQlMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTg0NjU3MDB8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Compare the exact age band and test list on the Bangkok Hospital, Bumrungrad, and Samitivej pages. Similarly named packages aren't necessarily equivalent.
-2. Contact each hospital to confirm the THB price, eligibility, payment terms, and expiry date before booking.
-3. Ask for the list price that applies after the promotion ends.
-4. Ask whether physician fees, hospital service fees, laboratory or imaging fees, and results review are included.
-5. Ask whether a follow-up consultation is part of the package or billed separately.
-6. Ask what extra charges could apply if a test is abnormal.
-7. Before travel, ask your insurer whether the package is covered, and don't assume Medicare coverage.
+1. Email Bangkok Hospital, Samitivej Sukhumvit Hospital and Bumrungrad International Hospital for the itemized test list for your age and sex.
+
+2. Ask each one for the price in writing for your appointment date, in the local currency and in dollars.
+
+3. Ask Samitivej whether the promotional price applies to a visitor without Thai residence.
+
+4. Ask each hospital what is billed separately if a test is abnormal, including specialist visits and imaging.
+
+5. Ask your U.S. doctor which screenings Medicare covers this year, and compare that list with the Bangkok package.
+
+6. Check the State Department Thailand advisory on the day you book and again before departure.
 
 ![Bangkok private-hospital daily life](https://images.unsplash.com/photo-1507358522600-9f71e620c44e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxCYW5na29rJTIwVGhhaWxhbmQlMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTg0NjU3MDB8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
@@ -109,47 +138,50 @@ The appeal is clear: published, age-specific screening packages at major Bangkok
 
 ### What does a check-up for someone over 60 cost at Bangkok Hospital?
 
-The Longevity Check-up Package is THB 31,500 for men and THB 35,000 for women, about $926 and $1,029, against list prices of THB 58,935 and THB 64,425. It expires January 31, 2027. [Bangkok Hospital](https://www.bangkokhospital.com/en/bangkok/package/health-check-up-packages)
+The Longevity Check-up Package is $926 for men and $1,029 for women, against list prices of $1,733 and $1,894, and its page says prices are valid until December 31, 2026. ([bangkokhospital.com](https://www.bangkokhospital.com/en/bangkok/package/health-check-up-packages))
 
-### What does Bumrungrad list for its Holistic 70+ package?
+### What does Bumrungrad list for its 70+ package?
 
-THB 45,900 for men and THB 46,200 for women, about $1,349 and $1,358, with physician review included and prices valid through December 31, 2026. [Bumrungrad](https://www.bumrungrad.com/en/health-blog/february-2026/the-complete-guide-to-health-check-ups)
+Bumrungrad lists $1,350 for men and $1,358 for women, with prices valid through December 31, 2026, and a physician consultation included. ([bumrungrad.com](https://www.bumrungrad.com/en/health-blog/february-2026/the-complete-guide-to-health-check-ups))
 
 ### What does Samitivej Sukhumvit charge for women over 60?
 
-THB 48,500, about $1,426, against a THB 74,000 list price, available through February 28, 2027, including the doctor's fee and outpatient service fee. [Samitivej Sukhumvit](https://www.samitivejhospitals.com/en/health-packages/packages-and-promotions/annual-health-check-up-packages-samitivej-sukhumvit)
-
-### Does the package cover treatment if a problem is found?
-
-No. Bumrungrad says treatment for conditions discovered and additional specialist consultations aren't typically included. [Bumrungrad](https://www.bumrungrad.com/en/health-blog/february-2026/the-complete-guide-to-health-check-ups)
+Samitivej lists $1,426 against a $2,176 list price through February 28, 2027, including the doctor's fee and outpatient service fee, for Thai nationals and foreigners residing in Thailand. ([samitivejhospitals.com](https://www.samitivejhospitals.com/en/health-packages/packages-and-promotions/annual-health-check-up-packages-samitivej-sukhumvit))
 
 ### Will Medicare pay for a Bangkok check-up?
 
-No. Medicare doesn't cover care abroad apart from rare exceptions, so confirm with any other insurer before you book. [Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
+No. Medicare usually does not cover care outside the U.S., so you pay all costs in most cases, and your $283 Part B deductible at home does not apply abroad. Confirm any private policy in writing. ([medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.))
+
+### Is Bangkok safe enough for a medical visit?
+
+The State Department rates Thailand Level 1, "Exercise normal precautions," as of July 6, 2026, and Bangkok is not among the areas named for increased caution. ([travel.state.gov](https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tha.html))
 
 ## Check Today's Information Before You Decide
 
 - [Bangkok Hospital check-up packages](https://www.bangkokhospital.com/en/bangkok/package/health-check-up-packages)
 - [Samitivej Sukhumvit annual check-up packages](https://www.samitivejhospitals.com/en/health-packages/packages-and-promotions/annual-health-check-up-packages-samitivej-sukhumvit)
 - [Bumrungrad check-up guide and pricing](https://www.bumrungrad.com/en/health-blog/february-2026/the-complete-guide-to-health-check-ups)
-- [Bank of Thailand exchange rates](https://www.bot.or.th/en/statistics/exchange-rate.html)
+- [State Department Thailand advisory](https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tha.html)
 
 ## Sources & Verification
 
-- [Bangkok Hospital Headquarters](https://www.bangkokhospital.com/en/bangkok/package/health-check-up-packages) — Longevity package prices, list prices, and expiry dates.
-- [Samitivej Sukhumvit](https://www.samitivejhospitals.com/en/health-packages/packages-and-promotions/annual-health-check-up-packages-samitivej-sukhumvit) — package prices, list prices, validity, and what the price includes.
-- [Bumrungrad](https://www.bumrungrad.com/en/health-blog/february-2026/the-complete-guide-to-health-check-ups) — package prices, validity, inclusions, and exclusions.
-- [Perplexity Finance](https://www.perplexity.ai/finance/USDTHB) — the December 28, 2026 market rate of 34.02 baht per dollar.
-- [Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — coverage outside the U.S.
+- [Bangkok Hospital check-up packages](https://www.bangkokhospital.com/en/bangkok/package/health-check-up-packages) — Longevity package prices in baht, list prices, validity.
+- [Samitivej Sukhumvit annual check-up packages](https://www.samitivejhospitals.com/en/health-packages/packages-and-promotions/annual-health-check-up-packages-samitivej-sukhumvit) — package prices, list prices, validity, inclusions, eligibility terms.
+- [Bumrungrad check-up guide](https://www.bumrungrad.com/en/health-blog/february-2026/the-complete-guide-to-health-check-ups) — package prices, validity, inclusions, exclusions, add-ons.
+- [x-rates.com USD to THB monthly average](https://www.x-rates.com/average/?from=USD&to=THB&amount=1&year=2026) — December 2026 average of about 34.01 baht per dollar.
+- [Medicare.gov — travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — coverage abroad.
+- [Medicare.gov — Medicare costs](https://www.medicare.gov/basics/costs/medicare-costs) — 2026 Part A $1,736 and Part B $283 deductibles.
+- [Medicare.gov — preventive visits](https://www.medicare.gov/coverage/preventive-visit-yearly-wellness-exams) — Welcome to Medicare visit cost and scope.
+- [State Department Travel Advisories data feed](https://cadataapi.state.gov/api/TravelAdvisories) — Thailand Level 1, July 6, 2026.
 
-Information checked: December 28, 2026
+Information checked: December 29, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
@@ -159,4 +191,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY HEALTHCARE**
 
-Bangkok's published private-hospital packages offer a useful place to begin, with posted prices from about $926 for people over 60. But the price is only the front door: most expire within weeks, and treatment after an abnormal result is extra. Ask for the list price, the contents, and the follow-up terms before you book.
+Bangkok's published packages are a useful place to start, with prices from about $926 for people over 60. But the prices end soon, eligibility differs by hospital, and treatment after an abnormal result costs extra. Get the test list, your price and the exclusions in writing before you book.
