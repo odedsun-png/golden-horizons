@@ -1,160 +1,205 @@
 ---
-title: "What Everyday Costs Look Like in Manta, Ecuador"
+title: "What $1,500 a Month Covers in Manta, Ecuador — Rent, Visa Bar, and the Safety Catch"
 category: Cost
 slug: what-1500-mo-manta-ecuador
 date: 2026-12-28
 image: https://images.unsplash.com/photo-1603854690030-13b18ce2a495?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxFY3VhZG9yJTIwY29hc3R8ZW58MHwwfHx8MTc5ODQ3MjA4Nnww&ixlib=rb-4.1.0&q=80&w=1080
-description: "Manta uses U.S. dollars, but current information cannot build a dependable $1,500 one-person retirement budget."
+description: "Manta rent near $424, $0.48 bus fares, U.S. dollars, and a $1,446 pension bar for the Ecuador retiree visa. What $1,500 a month covers in Manta."
 featured: false
 ---
 
-# What Everyday Costs Look Like in Manta, Ecuador
+# What $1,500 a Month Covers in Manta, Ecuador — Rent, Visa Bar, and the Safety Catch
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY COSTS
 
-> **THE SHORT ANSWER:** Manta’s official household consumption basket was $852.24 in September 2026, and Ecuador uses the U.S. dollar. But that figure represents a four-person household basket, not a single retiree’s rent, groceries, utilities, and daily spending. Without dependable current prices for those major pieces, $1,500 cannot be responsibly labeled enough—or not enough—for a retiree in Manta.
+> **THE SHORT ANSWER:** For one person, this budget covers the basics in Manta. Numbeo lists a one-bedroom at $424 in the city center, utilities at $94, internet at $22, and a bus ride under $0.50. Core costs land near $960 before health insurance, so you keep about $540. The catch: Ecuador's retiree visa asks for a pension of $1,446 a month, so your budget clears it by only $54 and falls short for a couple. Manabí Province, where Manta sits, is also Level 3, "Reconsider travel."
+
+Ecuador uses the U.S. dollar, so your Social Security check arrives in the same money you spend at the market. Manta is a Pacific port city, and its prices run low next to most U.S. cities.
+
+This is a thin-data city. Numbeo's Manta page (updated December 14, 2026) draws on 12 contributors over 18 months, and the city-center rent is a single entry. Treat every figure below as a starting point to confirm on the ground.
 
 ## Retirement Snapshot
 
-**Primary decision:** Can a $1,500 monthly retirement budget cover ordinary life in Manta?
+**Primary decision:**
+Whether a low-cost dollar port city leaves enough room for health insurance, a visa pension bar, and a safety picture that needs attention.
 
-**Best fit:** A careful planner who is willing to collect current, unit-specific quotes before treating Manta as a budget destination.
+**Best fit:**
+A single retiree who meets the pension bar and who will rent for a month first and checks the safety advisory before booking.
 
-**Biggest warning:** The available official cost figure applies to a four-person household. It cannot stand in for one person’s housing, groceries, utilities, or medical needs.
+**Biggest warning:**
+The State Department lists Manabí Province, including Manta, at Level 3, "Reconsider travel," due to crime and terrorism.
 
-**Planning-budget lens:** Ecuador’s legal currency is the U.S. dollar, so your retirement budget arrives in the same currency used for local spending.
+**Planning-budget lens:**
+Core costs run about $960 a month for one person before health insurance, using the Numbeo prices and the planning allowances below.
 
-**Housing / daily life:** A listing in Ciudadela Universitaria, in Sur de Manta, describes a semi-furnished suite with internet and basic utilities included. It is a useful clue about what to ask a landlord—not a rent benchmark.
+**Residency:**
+Ecuador's temporary retiree residence needs a foreign pension of at least three Salarios Básicos Unificados. With the 2026 salary at $482, that is $1,446 a month, plus $250 a month for each person you cover.
 
-**Safety:** The U.S. State Department lists Ecuador at Level 2, while Manabí Province, including Manta, is listed at Level 3, “Reconsider travel,” due to terrorism and crime.
+**Safety:**
+Ecuador is Level 2, "Exercise increased caution," in the August 2026 advisory. Manabí is listed at Level 3.
 
-## The Number That Helps—Without Answering the Whole Question
+**Healthcare:**
+Public options in Manta include Hospital General Rodríguez Zambrano (225 beds) and the IESS Hospital General Manta. Private options need to be confirmed with written quotes.
 
-Manta has one major advantage for an American weighing a move: there is no exchange-rate calculation between your monthly income and the currency used at the grocery store or with a landlord. Ecuador uses the U.S. dollar.
+## Why Manta Gets a Second Look
 
-The city’s official household consumption basket came in at **$852.24** in September 2026. That is a meaningful local reference point, and it is far more useful than guessing from prices in another Ecuadorian city.
+Manta works as a budget test because the costs are low and the currency is familiar. Outside the center, a one-bedroom averages a few hundred dollars on Numbeo, and Ecuador's national statistics office put Manta's September 2026 household consumption basket at $852.24.
 
-But it answers a different question from the one most retirees are asking. INEC’s measure covers a broader basket for a four-person reference household whose main income comes from paid work. It is not a single-person grocery bill, and it is not a retirement budget that can be divided into four with confidence.
+That basket is a different measure from a retiree budget. INEC builds it for households whose main income comes from paid work, so use it as a sanity check, not a grocery allowance.
 
-That distinction matters. The dollar is familiar. The household figure is real. Yet neither one tells you what your own apartment, food routine, transport, healthcare, and personal preferences would cost.
+Bottom line: Manta is cheap enough that $1,500 leaves room, but the visa bar and the safety advisory decide whether it is a fit.
 
-## Why Your $1,500 Plan Starts With Rent and Groceries
+## The Monthly Budget Test in Manta
 
-Retirement budgets are rarely decided by a headline number. They are decided by the ordinary things that repeat every month: the lease, the supermarket receipts, electricity, water, internet, transportation, and the care you may need.
+Prices come from Numbeo's Manta page, last updated December 14, 2026, with 12 contributors in the past 18 months. Expatistan's Manta page could not be loaded today, so there is no second price source. Where Numbeo has no figure, this guide uses a labeled planning allowance, not a price.
 
-For Manta, those pieces cannot be responsibly combined into a sound one-person monthly total from the available information. The gap begins with housing. A RE/MAX listing in Ciudadela Universitaria/Sur de Manta describes an approximately 43.9-square-meter semi-furnished suite with internet and basic utilities included. That tells you the right questions to ask about a rental. It does not provide a current asking price or establish a typical one-bedroom range for Manta.
+**Rent:** $424 for a one-bedroom in the city center (a single entry) and $241 outside the center, with a range of $80–$321 (Numbeo).
 
-Food requires the same discipline. The official household basket should not become a personal grocery allowance simply because it is the clearest city-level figure available. Before you decide that a monthly plan works, keep a receipt log for the foods and quantities you actually buy.
+**Utilities:** $94 a month for basic utilities in an 85 m² apartment, with a range of $62–$180 (Numbeo). Cooling pushes the high end.
 
-Utilities, health coverage, routine care, taxes, flights, deposits, furnishing, emergency savings, and price changes also need room in your planning. The rent may be the first figure you find. It should not be the last figure you check.
+**Internet:** $22 a month for 60+ Mbps, with a range of $18–$35.
+
+**Groceries:** plan about $300 a month for one person (a Golden Horizons planning allowance). Reference prices: milk $1.01 a liter, a dozen eggs $2.12, chicken fillets $2.56 a pound.
+
+**Eating out:** plan about $100 a month. An inexpensive meal is $3.00 and a mid-range dinner for two is $41.
+
+**Transportation:** a one-way ticket is $0.48, so 44 rides come to about $21 a month. A taxi starts at $1.75.
+
+**Health insurance:** not priced here. Ecuador's retiree visa requires a policy valid for the visa period, so get written quotes before you count your buffer.
+
+**Estimated core monthly spend:** $960 with city-center rent ($424 + $94 + $22 + $300 + $100 + $21), or about $778 with a rent near the outside-center average. Both figures exclude health insurance and flights.
+
+**Remaining buffer vs the $1,500 budget:** about $540 with city-center rent and about $720 with outside-center rent, before health insurance.
+
+**Income requirement:** a foreign pension of at least three Salarios Básicos Unificados, which is $1,446 a month at the 2026 salary of $482, plus $250 a month for each dependent. A couple needs about $1,696.
+
+**How your money compares to the US:** the 2026 Medicare Part B premium is $202.90 a month, and the Part B deductible is $283. Medicare usually does not pay for care outside the U.S., so you would pay for local care yourself or through a local plan.
 
 **A Typical Day in Manta**
 
-Your transportation test could begin with a bus ride: a June 2026 local report said the general urban fare had changed to **$0.50**, with a reported preferential fare of **$0.25** for eligible riders. Against a **$1,500** monthly plan, those small daily decisions may look simple—but confirm the current fare and routes with the municipal mobility authority before assigning them a place in your budget.
+A bus ride costs about half a dollar. A $3.00 lunch is the low end of Numbeo's range, and a cappuccino is $2.78. A dozen eggs is $2.12 and a liter of milk is $1.01.
 
-The rest of an ordinary Tuesday needs your own current receipts. Food, restaurant meals, utility use, and errands all belong in the notebook before they belong in a retirement spreadsheet.
+Bottom line: the monthly budget holds with room to spare if you rent modestly. The visa pension bar is the tighter number.
 
-## Safety Context Belongs in the Same Folder as Costs
+## Healthcare and Residency in Manta
 
-Cost is only one part of the Manta decision. The U.S. State Department’s Ecuador advisory, issued August 18, 2026, places the country at Level 2, “Exercise Increased Caution.” Manabí Province is separately listed at Level 3, “Reconsider travel,” due to terrorism and crime.
+**Hospitals:** Hospital General Rodríguez Zambrano is a public hospital that the Ministry of Public Health reopened on January 26, 2023, with 225 beds and more than 35 specialties. IESS Hospital General Manta is the social security hospital, which serves IESS members. Ask which private clinics accept foreign insurance before you rely on any of them.
 
-That is province-level guidance, not a city-by-city ranking of Manta. Still, it belongs beside your rental notes and grocery receipts. Check the current advisory immediately before travel, and let the conditions at that time shape how you plan an exploratory stay.
+**Medicare:** Original Medicare usually does not cover care outside the U.S. At home in 2026, you would owe a $283 Part B deductible and a $1,736 Part A deductible per hospital benefit period, so for some procedures home may cost less than you expect.
+
+**Residency:** the Ministry of Foreign Affairs lists the retiree visa as requiring a monthly pension of at least three Salarios Básicos Unificados from an institution abroad, health insurance valid for the visa period, and an apostilled criminal record certificate. Fees are $50 to apply and $270 on grant, with a 50% discount for applicants 65 and older. Confirm the current amount with an Ecuadorian consulate or attorney, since the salary figure is reset each January.
+
+Bottom line: the pension bar is the number to confirm first.
 
 ## Practical Comparison
 
-### Rent
+### City-center rent vs. outside-center rent
 
-**What the evidence says:**  
-A representative current one-bedroom rent range for Manta is not established. Individual listings identify areas such as Ciudadela Universitaria/Sur de Manta and Zona Sur, but they do not establish a citywide monthly benchmark.
+**What the evidence says:**
+Numbeo lists a one-bedroom in the center and outside it, about $183 apart. The center figure is a single entry, so treat it as a rough guide.
 
-**What to check next:**  
-Gather current annual-lease asking prices for comparable one-bedroom homes. Separate furnished from unfurnished units, and note deposits, lease terms, and included services.
+**What to check next:**
+Tour at least 3 rentals in each area. Ask whether water, internet, and furniture are included, and what the deposit is.
 
-### Food
+### Bus vs. taxi
 
-**What the evidence says:**  
-Manta’s official household consumption basket is a household measure, not a one-person grocery budget.
+**What the evidence says:**
+A bus ticket is under a dollar and a taxi starts at $1.75.
 
-**What to check next:**  
-Build a personal grocery basket using your usual quantities. Record the current price, the market or store, and the date.
+**What to check next:**
+For one week, ride the bus from your rental to the market and the hospital. Note the fare you actually pay.
 
-### Utilities
+### Home care vs. care in Manta
 
-**What the evidence says:**  
-A rental may include some utilities or internet, but comparable current bills for a one-bedroom Manta home are not established.
+**What the evidence says:**
+Medicare usually does not pay abroad. At home you would owe a $283 Part B deductible in 2026.
 
-**What to check next:**  
-Ask landlords for recent electricity and water bills. Confirm whether internet, water, or association charges are included in the rent.
+**What to check next:**
+Ask 2 insurers for written quotes at your exact age, and ask each what happens if you need a specialist outside Manta.
 
-### Transportation
+### One person vs. a couple
 
-**What the evidence says:**  
-A June 2026 local report described a changed urban-bus fare, but confirm a current official fare schedule before using it in a monthly plan.
+**What the evidence says:**
+The retiree visa needs a monthly pension plus $250 for each dependent, so a couple needs about $1,696.
 
-**What to check next:**  
-Confirm current fares and routes with Manta’s municipal mobility authority, then try the routes you would use for errands and appointments.
+**What to check next:**
+Ask an Ecuadorian consulate whether a spouse's pension counts toward the total.
 
 ## The Trade-Off
 
-Manta gives you a welcome convenience: local expenses are already in U.S. dollars, and there is a clear official household-cost reference for the city.
+**What you may gain:**
 
-What it does not give you yet is a dependable solo-retiree budget. You cannot confidently identify a typical one-person rent, food bill, or monthly remainder without doing some of the work yourself. That makes Manta less of a spreadsheet decision and more of a place to test carefully.
+- Rent from the low $200s outside the center and the mid-$400s inside it.
+- U.S. dollars, so no exchange-rate risk on your Social Security check.
+- A low bus fare and modest utilities.
+- A visa fee discount of 50% if you are 65 or older.
+
+**What you may give up:**
+
+- Safety margin. Manabí Province is Level 3, "Reconsider travel."
+- Visa cushion. The bar leaves only a $54 margin.
+- Price certainty. Manta's Numbeo data comes from 12 contributors.
+- Medicare coverage for everyday care abroad.
 
 ![Manta, Ecuador neighborhood scene](https://images.unsplash.com/photo-1701478008247-b6621b423867?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxNYW50YSUyMEVjdWFkb3IlMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTg0NzIwODZ8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Review current one-bedroom listings in Ciudadela Universitaria/Sur de Manta and other Manta areas. Record lease length, furnished status, deposits, and included utilities.  
-2. Keep short-stay furnished prices separate from long-term lease quotes; they answer different budget questions.  
-3. Ask prospective landlords for recent electricity and water bills for the specific dwelling, especially if air conditioning is included or likely to be used.  
-4. Keep a dated receipt log for a one-person grocery basket, including quantities and the market or store.  
-5. Confirm bus fares and routes with Manta’s municipal mobility authority before building transportation into a monthly plan.  
-6. Get written current quotes for private health coverage and routine care. Check the State Department advisory and emergency-service constraints before travel. A 30-day stay does not confirm entry permission; check applicable entry conditions before you go.
+1. Rent a furnished one-bedroom in Manta for 30 days and compare the real rent with Numbeo's center and outside-center figures.
+2. Keep every utility receipt. If your bill passes $94 with the air conditioning on, adjust the plan now.
+3. Track a month of groceries and total it against the $300 allowance.
+4. Visit Hospital General Rodríguez Zambrano and ask how foreign residents are seen and referred.
+5. Get written quotes from 2 insurers that cover Ecuador, at your exact age.
+6. Check the State Department's Ecuador advisory the week before you fly and again on arrival, and ask your consulate to confirm the pension bar.
 
 ![Manta, Ecuador cityscape](https://images.unsplash.com/photo-1701478008146-68d5df7f5511?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNYW50YSUyMEVjdWFkb3IlMjBzdHJlZXQlMjBsaWZlfGVufDB8MHx8fDE3OTg0NzIwODZ8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## Frequently Asked Questions
 
-### Does $1,500 a month cover a retiree’s life in Manta?
+### Does $1,500 a month cover a retiree's life in Manta?
 
-A dependable answer cannot be calculated from the current comparable cost information. You would need current one-person figures for housing, groceries, utilities, transportation, and healthcare before testing a $1,500 plan honestly. Start with the household context, then build a file of current quotes for your own routine. ([INEC](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Inflacion/2026/septiembre/PRESENTACION_RESULTADOS_IPC_2026_09.pdf#page=17))
+Yes for one person, with a thin margin on the visa. Core costs land near $960 a month before health insurance, using $424 rent, $94 utilities, and $22 internet, so about $540 remains. A couple would need about $1,696 a month to meet the visa bar. ([numbeo.com](https://www.numbeo.com/cost-of-living/in/Manta))
 
-### What is Manta’s official monthly cost figure?
+### How much pension do I need for Ecuador's retiree visa?
 
-INEC reported a **$852.24** Canasta Familiar Básica de Consumo for Manta in September 2026. It is a monthly household consumption-basket measure, not an individual retiree budget. ([INEC](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Inflacion/2026/septiembre/PRESENTACION_RESULTADOS_IPC_2026_09.pdf#page=17))
+You need a foreign pension of at least three Salarios Básicos Unificados, which is $1,446 a month at the 2026 salary of $482, plus $250 for each dependent. The visa fees are $50 plus $270, with a 50% discount at 65 and over. Confirm the amount with a consulate. ([gob.ec](https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado))
 
-### Is the $852.24 figure a grocery bill for one person?
+### Is Manta safe for American retirees?
 
-No. The figure covers a broader household basket and uses a four-person reference household. Do not treat it as a solo grocery estimate or divide it into a personal monthly food allowance. ([INEC](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Inflacion/2026/septiembre/PRESENTACION_RESULTADOS_IPC_2026_09.pdf#page=17))
+Manta sits in Manabí Province, which the State Department lists at Level 3, "Reconsider travel," due to crime and terrorism, while Ecuador overall is Level 2. The advisory was issued in August 2026. Check the live advisory before you book. ([travel.state.gov](https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ecu.html))
 
-### Does Manta use U.S. dollars?
+### Will Medicare pay for care in Manta?
 
-Yes. Ecuador’s legal currency is the U.S. dollar, and domestic transactions are expressed in U.S. dollars. That makes the currency side of planning simpler, though you still need current local quotes for the life you expect to lead. ([Banco Central del Ecuador](https://www.bce.fin.ec/storage/JPRM/resoluciones/JPRM-2023-015-M.pdf#page=3))
+Usually not. Medicare usually does not cover care outside the U.S., with narrow emergency exceptions. In 2026 the Part B premium is $202.90 and the Part B deductible is $283, which you would owe at home. Price a local plan before you move. ([medicare.gov](https://www.medicare.gov/basics/costs/medicare-costs))
 
-### What safety advisory applies to Manta?
+### What hospitals serve Manta?
 
-The U.S. State Department lists Ecuador at Level 2 overall, while Manabí Province is listed at Level 3, “Reconsider travel,” due to terrorism and crime. The cited advisory does not separately rank Manta within the province, so check the live advisory before making travel plans. ([U.S. Department of State](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html))
+Hospital General Rodríguez Zambrano has 225 beds and more than 35 specialties, and the Ministry of Public Health reopened it on January 26, 2023. IESS Hospital General Manta also serves members. Ask which private clinics take foreign insurance. ([salud.gob.ec](https://www.salud.gob.ec/el-presidente-lasso-entrego-el-hospital-general-rodriguez-zambrano-en-manta/))
 
-## Check Today’s Information Before You Decide
+## Check Today's Information Before You Decide
 
-- [INEC: Manta household consumption basket, September 2026](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Inflacion/2026/septiembre/PRESENTACION_RESULTADOS_IPC_2026_09.pdf#page=17)
-- [Banco Central del Ecuador: Legal-currency resolution](https://www.bce.fin.ec/storage/JPRM/resoluciones/JPRM-2023-015-M.pdf#page=3)
-- [U.S. Department of State: Ecuador Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html)
-- [RE/MAX Ecuador: Sur de Manta suite listing](https://www.remax.com.ec/listings/suite-de-renta-en-manta-sector-sur-universitaria)
+- [Numbeo: Cost of Living in Manta](https://www.numbeo.com/cost-of-living/in/Manta)
+- [U.S. State Department: Ecuador Travel Advisory](https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ecu.html)
+- [Ecuador Ministry of Foreign Affairs: Retiree residence visa](https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado)
+- [Medicare.gov: Medicare costs](https://www.medicare.gov/basics/costs/medicare-costs)
 
 ## Sources & Verification
 
-- [INEC, “Canasta Familiar Básica de Consumo por ciudades: septiembre 2026”](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Inflacion/2026/septiembre/PRESENTACION_RESULTADOS_IPC_2026_09.pdf#page=17) — supports Manta’s September 2026 $852.24 household consumption-basket figure and its household reference basis.
-- [Junta de Política y Regulación Monetaria / Banco Central del Ecuador, Resolution JPRM-2023-015-M](https://www.bce.fin.ec/storage/JPRM/resoluciones/JPRM-2023-015-M.pdf#page=3) — supports Ecuador’s use of the U.S. dollar as legal currency.
-- [U.S. Department of State, Ecuador Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html) — supports the country-level Level 2 advisory and Manabí Province’s Level 3 designation.
-- [RE/MAX Ecuador, Manta suite listing](https://www.remax.com.ec/listings/suite-de-renta-en-manta-sector-sur-universitaria) — supports the listing description for a semi-furnished suite in Ciudadela Universitaria/Sur de Manta with internet and basic utilities.
+- [Numbeo: Cost of Living in Manta](https://www.numbeo.com/cost-of-living/in/Manta) — rent, utilities, internet, groceries, meals, and transport (updated December 14, 2026; 12 contributors in 18 months; small sample).
+- [U.S. Department of State: Ecuador Travel Advisory](https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ecu.html) — Level 2 for Ecuador, Manabí listed under Reconsider Travel (feed dated August 17, 2026, read through https://cadataapi.state.gov/api/TravelAdvisories).
+- [Ecuador Ministry of Foreign Affairs: Retiree temporary residence visa](https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-jubilado) — three-salary pension bar, $250 per dependent, fees, and the 50% discount at 65+.
+- [El Universo: Salario básico 2026 de $482](https://www.eluniverso.com/noticias/economia/salario-basico-unificado-2026-482-ecuador-servicio-incrementos-multas-nota/) — 2026 basic salary of $482 effective January 2026.
+- [Medicare.gov: Medicare costs](https://www.medicare.gov/basics/costs/medicare-costs) — 2026 Part B premium, Part B deductible, and Part A deductible.
+- [Medicare.gov: Travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — Medicare usually does not cover care abroad.
+- [Ecuador Ministry of Public Health: Hospital General Rodríguez Zambrano](https://www.salud.gob.ec/el-presidente-lasso-entrego-el-hospital-general-rodriguez-zambrano-en-manta/) — beds, specialties, and reopening date.
+- [INEC: Canasta Familiar Básica de Consumo, September 2026](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Inflacion/2026/septiembre/PRESENTACION_RESULTADOS_IPC_2026_09.pdf) — Manta household basket of $852.24.
 
-Information checked: December 28, 2026
+Information checked: December 29, 2026
 
 ## Related Golden Horizons Guides
 
 - [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans-retiring-abroad)
+- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
 - [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
 - [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
 
@@ -166,6 +211,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY COSTS**
 
-Manta’s use of U.S. dollars removes one familiar complication, and the official household basket gives you a useful piece of local context. But it cannot tell you what one retiree will spend each month.
-
-Manabí Province’s Level 3 “Reconsider travel” designation also belongs in any decision about an exploratory stay. This is a fit for someone who enjoys doing the practical legwork before committing: checking long-term rents, reading utility bills, buying a real week of groceries, getting healthcare quotes, and watching the current safety picture. If that sounds like a sensible way to begin, Manta may be worth a month of careful attention—not a leap based on one appealing number.
+Your budget covers daily life in Manta for one person, with about $540 left before health insurance. The tight spots are the pension bar, which leaves a $54 cushion, and a Level 3 advisory for Manabí Province. Rent a place for 30 days, price insurance in writing, and confirm the visa amount with a consulate before you decide.
