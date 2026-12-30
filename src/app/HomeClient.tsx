@@ -1,5 +1,4 @@
 "use client";
-import { SUBSCRIBE_URL } from "@/lib/subscribe";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import SubscribeBox from "@/components/SubscribeBox";
@@ -129,7 +128,7 @@ export default function HomeClient({
           <Link href="/destinations">Destinations</Link>
           <Link href="/food">Food</Link>
           <Link href="/tax-guide">TAX GUIDE</Link>
-          <Link href={SUBSCRIBE_URL}>Subscribe Free</Link>
+          <Link href="/subscribe">Subscribe Free</Link>
         </nav>
         <div className="hero-wrap">
           {slides.map((slide, i) => (
@@ -187,7 +186,7 @@ export default function HomeClient({
             Twenty-six countries researched. Four hundred and thirty-three reports
 indexed. One sent to you tomorrow morning, free.
           </p>
-          <Link href={SUBSCRIBE_URL} className="read-more">
+          <Link href="/subscribe" className="read-more">
             Get tomorrow&apos;s destination report →
           </Link>
           {" · "}

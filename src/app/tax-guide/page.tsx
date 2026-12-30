@@ -1,4 +1,3 @@
-import { SUBSCRIBE_URL } from "@/lib/subscribe";
 import type { Metadata } from "next";
 import Link from "next/link";
 import TaxGuideClient from "./TaxGuideClient";
@@ -236,7 +235,7 @@ export default function TaxGuidePage() {
           <Link href="/tax-guide" className="active">
             Tax Guide
           </Link>
-          <Link href={SUBSCRIBE_URL}>Subscribe Free</Link>
+          <Link href="/subscribe">Subscribe Free</Link>
         </nav>
 
         {/* CLIENT COMPONENT — ALL INTERACTIVE CONTENT */}

@@ -1,4 +1,3 @@
-import { SUBSCRIBE_URL } from "@/lib/subscribe";
 import type { Metadata } from "next";
 import Link from "next/link";
 import RetirementFinder from "@/components/RetirementFinder";
@@ -139,7 +138,7 @@ export default function DestinationsPage() {
           </Link>
           <Link href="/food">Food</Link>
           <Link href="/tax-guide">TAX GUIDE</Link>
-          <Link href={SUBSCRIBE_URL}>Subscribe Free</Link>
+          <Link href="/subscribe">Subscribe Free</Link>
         </nav>
         {/* BRIGHT EDITORIAL HERO - NO TEXT BOX */}
         <section
@@ -497,7 +496,7 @@ export default function DestinationsPage() {
             people who made the move. No fluff. Just the truth about what&rsquo;s
             possible.
           </p>
-          <Link href={SUBSCRIBE_URL} className="sub-btn">
+          <Link href="/subscribe" className="sub-btn">
             Start My Free Subscription {"→"}
           </Link>
           <div className="sub-trust">

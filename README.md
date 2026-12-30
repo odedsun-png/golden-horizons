@@ -34,3 +34,15 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+## Newsletter signups
+
+Every signup form posts to `/api/subscribe`, which adds the person to beehiiv.
+
+Set these in Netlify under Environment variables. Each needs a value for Production and for Deploy Previews, and a new value only takes effect on the next build.
+
+- `BEEHIIV_API_KEY`: a beehiiv API key. Paste it in the value field, never in the name field, because names can appear in build logs.
+- `BREVO_API_KEY`: used only by `netlify/functions/save-answers.js`.
+
+To check a deploy, open `/api/subscribe` in a browser. `{"ready":true}` means beehiiv accepts the key.
