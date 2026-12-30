@@ -302,7 +302,7 @@ export default async function FoodPage() {
             best places to live well abroad.
           </p>
           <div className={styles.newsletterForm}>
-            <BeehiivForm />
+            <BeehiivForm linkColor="#faf5e9" />
           </div>
           <p className={styles.trustLine}>No spam. Unsubscribe anytime.</p>
           <ul className={styles.benefitList}>
