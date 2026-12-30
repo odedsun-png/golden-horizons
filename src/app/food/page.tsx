@@ -1,10 +1,10 @@
+import { SUBSCRIBE_URL } from "@/lib/subscribe";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Search, Check } from "lucide-react";
 import { getAllArticleSlugs, getArticleBySlug } from "@/lib/articles";
 import { getMagazineMasthead } from "@/lib/masthead";
 import FoodClient, { type SlimArticle } from "./FoodClient";
-import FoodNewsletterForm from "./FoodNewsletterForm";
 import styles from "./Food.module.css";
 
 const CATEGORY_TILES = [
@@ -220,7 +220,7 @@ export default async function FoodPage() {
             Food
           </Link>
           <Link href="/tax-guide">TAX GUIDE</Link>
-          <Link href="/subscribe">Subscribe Free</Link>
+          <Link href={SUBSCRIBE_URL}>Subscribe Free</Link>
         </nav>
 
         {/* Hero */}
@@ -300,7 +300,15 @@ export default async function FoodPage() {
             Practical insights on food, cost of living, healthcare, and the
             best places to live well abroad.
           </p>
-          <FoodNewsletterForm />
+          <div className={styles.newsletterForm}>
+            <a
+              href={SUBSCRIBE_URL}
+              className={styles.newsletterBtn}
+              style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", textDecoration: "none" }}
+            >
+              Subscribe Free
+            </a>
+          </div>
           <p className={styles.trustLine}>No spam. Unsubscribe anytime.</p>
           <ul className={styles.benefitList}>
             <li>
