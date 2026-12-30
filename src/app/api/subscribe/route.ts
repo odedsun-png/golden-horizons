@@ -5,7 +5,8 @@
 import { NextRequest, NextResponse } from "next/server";
 
 const BEEHIIV_PUBLICATION_ID = "pub_e7ca4fb8-9208-45ba-b22a-b59bc28ae154";
-const SUBSCRIPTIONS_URL = `https://api.beehiiv.com/v2/publications/${BEEHIIV_PUBLICATION_ID}/subscriptions`;
+const PUBLICATION_URL = `https://api.beehiiv.com/v2/publications/${BEEHIIV_PUBLICATION_ID}`;
+const SUBSCRIPTIONS_URL = `${PUBLICATION_URL}/subscriptions`;
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const TRY_AGAIN = "We could not sign you up just now. Please try again.";
 const REJECTED =
@@ -104,4 +105,28 @@ export async function POST(req: NextRequest) {
   }
 
   return NextResponse.json({ error: TRY_AGAIN }, { status: 502 });
+}
+
+export const dynamic = "force-dynamic";
+
+// Health check: open /api/subscribe in a browser to see whether signups can
+// reach beehiiv. It adds nobody and never shows the key.
+export async function GET() {
+  const notReady = (reason: string) =>
+    NextResponse.json({ ready: false, reason }, { status: 503 });
+
+  const apiKey = process.env.BEEHIIV_API_KEY;
+  if (!apiKey) return notReady("key not set");
+  try {
+    const res = await fetch(PUBLICATION_URL, {
+      headers: { Authorization: `Bearer ${apiKey}` },
+      cache: "no-store",
+      signal: AbortSignal.timeout(CHECK_TIMEOUT_MS),
+    });
+    return res.ok
+      ? NextResponse.json({ ready: true })
+      : notReady(`beehiiv replied ${res.status}`);
+  } catch {
+    return notReady("beehiiv unreachable");
+  }
 }

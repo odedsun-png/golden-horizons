@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { afterEach, beforeEach, test } from "node:test";
 import { NextRequest } from "next/server";
-import { POST } from "./route";
+import { GET, POST } from "./route";
 
 const realFetch = globalThis.fetch;
 const realError = console.error;
@@ -182,4 +182,26 @@ test("a failed status check does not turn into success or a lost signup", async 
   }) as typeof fetch;
   const res = await submit({ email: "reader@example.com" });
   assert.equal(res.status, 202);
+});
+
+test("health check says ready when beehiiv accepts the key", async () => {
+  beehiivReplies(200, { data: { id: "pub", name: "private detail" } });
+  const res = await GET();
+  assert.equal(res.status, 200);
+  assert.deepEqual(await res.json(), { ready: true });
+  assert.equal(
+    calls[0].url,
+    "https://api.beehiiv.com/v2/publications/pub_e7ca4fb8-9208-45ba-b22a-b59bc28ae154"
+  );
+});
+
+test("health check says why signups would fail", async () => {
+  beehiivReplies(401);
+  let res = await GET();
+  assert.equal(res.status, 503);
+  assert.deepEqual(await res.json(), { ready: false, reason: "beehiiv replied 401" });
+  delete process.env.BEEHIIV_API_KEY;
+  res = await GET();
+  assert.equal(res.status, 503);
+  assert.deepEqual(await res.json(), { ready: false, reason: "key not set" });
 });
