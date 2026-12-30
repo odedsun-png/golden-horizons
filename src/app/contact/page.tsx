@@ -1,3 +1,4 @@
+import { SUBSCRIBE_URL } from "@/lib/subscribe";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -57,7 +58,7 @@ export default function ContactPage() {
           <Link href="/destinations">Destinations</Link>
           <Link href="/food">Food</Link>
           <Link href="/tax-guide">TAX GUIDE</Link>
-          <Link href="/subscribe">Subscribe Free</Link>
+          <Link href={SUBSCRIBE_URL}>Subscribe Free</Link>
         </nav>
 
         <article

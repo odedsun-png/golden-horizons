@@ -1,6 +1,4 @@
-"use client";
-
-import { useState } from "react";
+import { SUBSCRIBE_URL } from "@/lib/subscribe";
 import Link from "next/link";
 import s from "./subscribe.module.css";
 
@@ -8,38 +6,6 @@ const TICKER_TEXT =
   "◆  Today's issue goes out at 7:30 AM EST  ◆  This morning's story: Retire in Portugal on $1,750/month  ◆  Real costs · Real visas · Real life  ◆  Free every morning";
 
 export default function SubscribeClient() {
-  const [heroEmail, setHeroEmail] = useState("");
-  const [heroLoading, setHeroLoading] = useState(false);
-  const [heroSuccess, setHeroSuccess] = useState(false);
-  const [heroError, setHeroError] = useState("");
-
-  async function handleHeroSubmit(e: React.FormEvent) {
-    e.preventDefault();
-    if (!heroEmail || !heroEmail.includes("@")) return;
-    setHeroLoading(true);
-    setHeroError("");
-    try {
-      const res = await fetch("/api/subscribe", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email: heroEmail }),
-      });
-      if (res.ok) {
-        setHeroSuccess(true);
-        if (typeof window !== "undefined" && window.fbq) {
-          window.fbq("track", "Subscribe", { value: 0, currency: "USD" });
-        }
-      } else {
-        const data = await res.json();
-        setHeroError(data.error || "Something went wrong. Please try again.");
-      }
-    } catch {
-      setHeroError("Network error. Please check your connection and try again.");
-    } finally {
-      setHeroLoading(false);
-    }
-  }
-
   return (
     <main className="mag-page">
       {/* 1. FOMO TICKER */}
@@ -93,35 +59,15 @@ export default function SubscribeClient() {
               Free. In your inbox by 7:30 AM. Takes 5 minutes to read.
             </p>
 
-            {heroSuccess ? (
-              <p className={s.heroSuccess}>
-                ✓ You&rsquo;re in — check your inbox for the Starter Kit and
-                watch for tomorrow&rsquo;s stories by 7:30 AM EST.
-              </p>
-            ) : (
-              <>
-                <form onSubmit={handleHeroSubmit} className={s.heroForm}>
-                  <input
-                    type="email"
-                    required
-                    placeholder="Email address"
-                    value={heroEmail}
-                    onChange={(e) => setHeroEmail(e.target.value)}
-                    className={s.heroInputEmail}
-                    autoComplete="email"
-                    aria-label="Email address"
-                  />
-                  <button
-                    type="submit"
-                    disabled={heroLoading}
-                    className={s.heroBtn}
-                  >
-                    {heroLoading ? "Sending…" : "Get Tomorrow's Story Free →"}
-                  </button>
-                </form>
-                {heroError && <p className={s.heroErrorMsg}>{heroError}</p>}
-              </>
-            )}
+            <div className={s.heroForm}>
+              <a
+                href={SUBSCRIBE_URL}
+                className={s.heroBtn}
+                style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", textDecoration: "none" }}
+              >
+                Get Tomorrow&rsquo;s Story Free →
+              </a>
+            </div>
 
             <p className={s.heroTrust}>
               <em>
@@ -178,7 +124,7 @@ export default function SubscribeClient() {
             </video>
           </div>
           <div className={s.videoCta}>
-            <a href="#subscribe" className={s.videoCtaBtn}>
+            <a href={SUBSCRIBE_URL} className={s.videoCtaBtn}>
               Get Tomorrow&rsquo;s Story Free →
             </a>
           </div>

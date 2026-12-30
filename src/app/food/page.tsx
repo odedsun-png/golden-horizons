@@ -1,3 +1,4 @@
+import { SUBSCRIBE_URL } from "@/lib/subscribe";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Search, Check } from "lucide-react";
@@ -219,7 +220,7 @@ export default async function FoodPage() {
             Food
           </Link>
           <Link href="/tax-guide">TAX GUIDE</Link>
-          <Link href="/subscribe">Subscribe Free</Link>
+          <Link href={SUBSCRIBE_URL}>Subscribe Free</Link>
         </nav>
 
         {/* Hero */}
@@ -299,31 +300,15 @@ export default async function FoodPage() {
             Practical insights on food, cost of living, healthcare, and the
             best places to live well abroad.
           </p>
-          <form className={styles.newsletterForm} action="/subscribe">
-            <label
-              htmlFor="newsletter-email"
-              style={{
-                position: "absolute",
-                width: 1,
-                height: 1,
-                overflow: "hidden",
-                clip: "rect(0 0 0 0)",
-              }}
+          <div className={styles.newsletterForm}>
+            <a
+              href={SUBSCRIBE_URL}
+              className={styles.newsletterBtn}
+              style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", textDecoration: "none" }}
             >
-              Email address
-            </label>
-            <input
-              id="newsletter-email"
-              type="email"
-              name="email"
-              required
-              placeholder="Enter your email address"
-              className={styles.newsletterInput}
-            />
-            <button type="submit" className={styles.newsletterBtn}>
               Subscribe Free
-            </button>
-          </form>
+            </a>
+          </div>
           <p className={styles.trustLine}>No spam. Unsubscribe anytime.</p>
           <ul className={styles.benefitList}>
             <li>

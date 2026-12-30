@@ -1,13 +1,12 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { usePathname } from 'next/navigation';
+import { SUBSCRIBE_URL } from "@/lib/subscribe";
 
 const STORAGE_KEY = 'gh_popup_dismissed';
 
 export default function NewsletterPopup() {
   const [visible, setVisible] = useState(false);
-  const pathname = usePathname();
 
   useEffect(() => {
     if (localStorage.getItem(STORAGE_KEY)) return;
@@ -22,17 +21,7 @@ export default function NewsletterPopup() {
 
   function handleCTA() {
     dismiss();
-    if (pathname === '/') {
-      const box = document.getElementById('subscribe-box');
-      if (box) {
-        box.scrollIntoView({ behavior: 'smooth' });
-        setTimeout(() => {
-          (document.getElementById('sb-email') as HTMLInputElement | null)?.focus();
-        }, 650);
-      }
-    } else {
-      window.location.href = '/subscribe';
-    }
+    window.location.href = SUBSCRIBE_URL;
   }
 
   if (!visible) return null;

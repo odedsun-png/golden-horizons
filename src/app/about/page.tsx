@@ -1,3 +1,4 @@
+import { SUBSCRIBE_URL } from "@/lib/subscribe";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Link from "next/link";
@@ -190,7 +191,7 @@ export default function AboutPage() {
                 One idea at a time.
               </p>
               <Link
-                href="/subscribe"
+                href={SUBSCRIBE_URL}
                 className="inline-block px-8 py-4 bg-amber-400 text-black font-bold rounded hover:bg-amber-300 transition-colors"
                 style={{ fontSize: "15px" }}
               >

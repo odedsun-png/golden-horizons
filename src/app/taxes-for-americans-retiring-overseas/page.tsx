@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next";
+import { SUBSCRIBE_URL } from "@/lib/subscribe";
 import Link from "next/link";
 import { getCountryById } from "@/lib/countries";
 import { getMagazineMasthead } from "@/lib/masthead";
@@ -132,7 +133,7 @@ export default function TaxesPage() {
           <Link href="/destinations">Destinations</Link>
           <Link href="/food">Food</Link>
           <Link href="/tax-guide">Tax Guide</Link>
-          <Link href="/subscribe">Subscribe Free</Link>
+          <Link href={SUBSCRIBE_URL}>Subscribe Free</Link>
         </nav>
 
         <div className="breadcrumb">
@@ -351,7 +352,7 @@ export default function TaxesPage() {
               <p style={{ fontFamily: "EB Garamond, serif", fontSize: 16, color: "#f5edd8", lineHeight: 1.6, marginBottom: 14 }}>
                 Golden Horizons delivers calm, practical retirement-abroad guidance to your inbox each morning. No noise. No pressure.
               </p>
-              <Link href="/subscribe" className="mag-btn" style={{ display: "inline-block" }}>
+              <Link href={SUBSCRIBE_URL} className="mag-btn" style={{ display: "inline-block" }}>
                 Start My Free Subscription →
               </Link>
             </div>
@@ -407,7 +408,7 @@ export default function TaxesPage() {
               <div className="mag-sub-eyebrow">Free Subscription</div>
               <div className="mag-sub-headline">Start reading Golden Horizons every morning</div>
               <div className="mag-sub-body">Real costs. Real places. One story, every morning.</div>
-              <Link href="/subscribe" className="mag-btn">Start My Free Subscription →</Link>
+              <Link href={SUBSCRIBE_URL} className="mag-btn">Start My Free Subscription →</Link>
               <div className="mag-trust">◆ Join 5,000+ readers ◆</div>
             </div>
 

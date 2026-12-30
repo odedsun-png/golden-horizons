@@ -1,5 +1,6 @@
 "use client";
 
+import { SUBSCRIBE_URL } from "@/lib/subscribe";
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { faqItems, taxGuideCountries, type TaxCategory } from "./taxGuideData";
@@ -446,7 +447,7 @@ export default function TaxGuideClient() {
           Compare costs, healthcare, visas, taxes, and lifestyle across top retirement countries.
         </p>
 
-        <Link href="/subscribe" className="tg-newsletter-link">
+        <Link href={SUBSCRIBE_URL} className="tg-newsletter-link">
           Get the Free Guide →
         </Link>
       </div>
