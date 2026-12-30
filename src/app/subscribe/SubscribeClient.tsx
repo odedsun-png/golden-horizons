@@ -125,8 +125,8 @@ export default function SubscribeClient() {
 
             <p className={s.heroTrust}>
               <em>
-                Plus a free Starter Kit: budget checklist, visa questions,
-                healthcare comparison, and country shortlist. No card. No
+                Plus a free Starter Kit: real monthly costs, visa options,
+                healthcare comparison, and a planning checklist. No card. No
                 spam. Unsubscribe anytime.
               </em>
             </p>
