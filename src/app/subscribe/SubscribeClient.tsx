@@ -22,7 +22,7 @@ export default function SubscribeClient() {
       const res = await fetch("/api/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email: heroEmail }),
+        body: JSON.stringify({ email: heroEmail, source: "subscribe-page" }),
       });
       if (res.ok) {
         setHeroSuccess(true);

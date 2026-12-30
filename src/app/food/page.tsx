@@ -4,6 +4,7 @@ import { Search, Check } from "lucide-react";
 import { getAllArticleSlugs, getArticleBySlug } from "@/lib/articles";
 import { getMagazineMasthead } from "@/lib/masthead";
 import FoodClient, { type SlimArticle } from "./FoodClient";
+import FoodNewsletterForm from "./FoodNewsletterForm";
 import styles from "./Food.module.css";
 
 const CATEGORY_TILES = [
@@ -299,31 +300,7 @@ export default async function FoodPage() {
             Practical insights on food, cost of living, healthcare, and the
             best places to live well abroad.
           </p>
-          <form className={styles.newsletterForm} action="/subscribe">
-            <label
-              htmlFor="newsletter-email"
-              style={{
-                position: "absolute",
-                width: 1,
-                height: 1,
-                overflow: "hidden",
-                clip: "rect(0 0 0 0)",
-              }}
-            >
-              Email address
-            </label>
-            <input
-              id="newsletter-email"
-              type="email"
-              name="email"
-              required
-              placeholder="Enter your email address"
-              className={styles.newsletterInput}
-            />
-            <button type="submit" className={styles.newsletterBtn}>
-              Subscribe Free
-            </button>
-          </form>
+          <FoodNewsletterForm />
           <p className={styles.trustLine}>No spam. Unsubscribe anytime.</p>
           <ul className={styles.benefitList}>
             <li>

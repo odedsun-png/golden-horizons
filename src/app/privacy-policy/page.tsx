@@ -85,7 +85,7 @@ export default function PrivacyPolicyPage() {
           </h1>
 
           <p style={{ fontSize: 16, opacity: 0.75, marginBottom: 28 }}>
-            Last updated: May 4, 2026 · Effective date: May 4, 2026
+            Last updated: December 30, 2026 · Effective date: May 4, 2026
           </p>
 
           <div
@@ -213,18 +213,21 @@ export default function PrivacyPolicyPage() {
           <section>
             <h2>5. Email Service Provider</h2>
             <p>
-              We use Brevo, formerly Sendinblue, to manage newsletter
-              subscriptions and send emails.
+              We use beehiiv to manage newsletter subscriptions and send emails.
             </p>
             <p>
               When you subscribe, your email address may be stored and processed
-              by Brevo in accordance with its privacy and data protection
-              practices. You can review Brevo&rsquo;s privacy policy on
-              Brevo&rsquo;s official website.
+              by beehiiv in accordance with its privacy and data protection
+              practices. You can review beehiiv&rsquo;s privacy policy on
+              beehiiv&rsquo;s official website.
             </p>
             <p>
-              We rely on Brevo and similar service providers to help operate our
-              newsletter, manage subscriber lists, send emails, process
+              We previously used Brevo, formerly Sendinblue, which may still
+              store details of people who subscribed through it.
+            </p>
+            <p>
+              We rely on beehiiv and similar service providers to help operate
+              our newsletter, manage subscriber lists, send emails, process
               unsubscribe requests, and support email compliance.
             </p>
           </section>

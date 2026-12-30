@@ -82,7 +82,7 @@ body{background:#e8e0d0;font-family:'EB Garamond',Georgia,serif;color:#1a0f00;fo
 .ornament{text-align:center;font-size:14px;color:#c9a84c;letter-spacing:8px;padding:16px 0;border-top:1px solid #c9a84c;border-bottom:1px solid #c9a84c;margin:0 36px;}
 
 /* ═══════════════════════════════════════════
-   FREE GUIDE SECTION — full width Brevo form
+   FREE GUIDE SECTION — full width signup form
    ═══════════════════════════════════════════ */
 .guide-section{
   border-top:3px double #c9a84c;
@@ -108,7 +108,7 @@ body{background:#e8e0d0;font-family:'EB Garamond',Georgia,serif;color:#1a0f00;fo
 .guide-right{background:#2b2318;padding:38px 34px;}
 .guide-form-title{font-family:'Playfair Display',serif;font-size:21px;font-weight:700;color:#fdf8ee;margin-bottom:18px;line-height:1.3;}
 
-/* Brevo form fields — dark panel */
+/* Signup form fields — dark panel */
 .gf-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px;}
 .gf-input{width:100%;padding:13px 14px;font-size:15px;border:1px solid #4a3820;background:#3a2e1e;color:#fdf8ee;font-family:'EB Garamond',serif;outline:none;border-radius:3px;transition:border-color .15s;}
 .gf-input::placeholder{color:#9a8060;}
@@ -312,7 +312,7 @@ body{background:#e8e0d0;font-family:'EB Garamond',Georgia,serif;color:#1a0f00;fo
 <!-- ═══════════════════════════════════════════════════════════
      FREE GUIDE SECTION — anchor #free-guide
      This is where all "Get Free Guide" links scroll to.
-     Brevo form submits here.
+     Signup form submits to /api/subscribe.
      ═══════════════════════════════════════════════════════════ -->
 <section class="guide-section" id="free-guide">
   <div class="guide-wrap">
@@ -332,28 +332,10 @@ body{background:#e8e0d0;font-family:'EB Garamond',Georgia,serif;color:#1a0f00;fo
       </div>
     </div>
 
-    <!-- RIGHT PANEL — Brevo form -->
+    <!-- RIGHT PANEL — signup form -->
     <div class="guide-right">
       <div class="guide-form-title">Send me the free guide</div>
 
-      <!--
-        ═══════════════════════════════════════════════════
-        BREVO CONNECTION INSTRUCTIONS (read before going live)
-        ═══════════════════════════════════════════════════
-        OPTION A — Brevo Embed Form (easiest, no backend needed):
-        1. Brevo → Contacts → Forms → Create a new subscription form
-        2. Select List ID 7
-        3. Add fields: EMAIL (required), FIRSTNAME, LASTNAME
-        4. Copy the form's action URL (sibforms.com/serve/MUIEA...)
-        5. Replace the value of BREVO_URL below with that URL
-
-        OPTION B — Netlify Function (more control + better error handling):
-        1. Create /netlify/functions/subscribe.js in your GitHub repo
-        2. Use the Brevo API to add contact to list 7
-        3. Set BREVO_URL to '/.netlify/functions/subscribe'
-        4. Set USE_NETLIFY to true
-        ═══════════════════════════════════════════════════
-      -->
       <form id="gfForm" onsubmit="submitGuide(event)">
         <div class="gf-row">
           <input class="gf-input" type="text" name="FIRSTNAME" placeholder="First name" required autocomplete="given-name">
@@ -395,20 +377,6 @@ body{background:#e8e0d0;font-family:'EB Garamond',Georgia,serif;color:#1a0f00;fo
 
 <script>
 /* ─────────────────────────────────────────────
-   BREVO FORM URL
-   Replace with your actual Brevo embed form URL
-   Format: https://sibforms.com/serve/MUIEA...
-   ─────────────────────────────────────────────
-   To get this URL:
-   1. Login to Brevo → Contacts → Subscription Forms
-   2. Click "Create a new form"
-   3. Choose your list (List 7)
-   4. Add fields: Email (required), First name, Last name
-   5. Save and copy the form action URL shown in the embed code
-   ───────────────────────────────────────────── */
-var BREVO_URL = 'https://sibforms.com/serve/REPLACE_WITH_YOUR_BREVO_FORM_URL';
-
-/* ─────────────────────────────────────────────
    FULL-PAGE GUIDE FORM SUBMIT
    ───────────────────────────────────────────── */
 function submitGuide(e) {
@@ -418,7 +386,7 @@ function submitGuide(e) {
   var data = new FormData(form);
   btn.textContent = 'Sending\u2026';
   btn.disabled = true;
-  sendToBrevo(data, function(ok) {
+  sendSignup(data, function(ok) {
     if (ok) {
       form.style.display = 'none';
       document.getElementById('gfOk').style.display = 'block';
@@ -430,18 +398,20 @@ function submitGuide(e) {
 }
 
 /* ─────────────────────────────────────────────
-   BREVO API CALL
-   Uses no-cors because Brevo embed forms don't
-   send CORS headers. The response is always
-   opaque — we treat any completed fetch as success.
+   SIGNUP CALL — same endpoint as the rest of the site (adds to beehiiv)
    ───────────────────────────────────────────── */
-function sendToBrevo(formData, cb) {
-  fetch(BREVO_URL, {
+function sendSignup(formData, cb) {
+  fetch('/api/subscribe', {
     method: 'POST',
-    body: formData,
-    mode: 'no-cors'
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      email: formData.get('EMAIL'),
+      firstName: formData.get('FIRSTNAME'),
+      lastName: formData.get('LASTNAME'),
+      source: 'mag-page-1'
+    })
   })
-  .then(function() { cb(true); })
+  .then(function(res) { cb(res.ok); })
   .catch(function() { cb(false); });
 }
 

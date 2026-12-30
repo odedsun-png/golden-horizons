@@ -40,6 +40,7 @@ export default function SubscribeBox({
         body: JSON.stringify({
           email,
           firstName: firstName || "",
+          source: "subscribe-box",
         }),
       });
 
@@ -47,7 +48,7 @@ export default function SubscribeBox({
 
       if (res.ok) {
         setStatus("success");
-        setMessage("Welcome! Check your inbox to confirm.");
+        setMessage("Welcome! Check your inbox for your free guide.");
         setEmail("");
         setFirstName("");
         setShowThankYou(true);
@@ -357,9 +358,9 @@ export default function SubscribeBox({
 
               <div className="space-y-3">
                 {[
-                  "Check your inbox for confirmation.",
-                  "Confirm your subscription.",
-                  "Receive your free starter kit.",
+                  "Open the welcome email from Golden Horizons.",
+                  "Download your free starter kit.",
+                  "Get your first daily story in the next edition.",
                 ].map((item, index) => (
                   <div key={item} className="flex items-start gap-3">
                     <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#a68d5c] text-xs font-bold text-[#faf5e9]">
