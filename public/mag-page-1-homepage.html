@@ -312,7 +312,7 @@ body{background:#e8e0d0;font-family:'EB Garamond',Georgia,serif;color:#1a0f00;fo
 <!-- ═══════════════════════════════════════════════════════════
      FREE GUIDE SECTION — anchor #free-guide
      This is where all "Get Free Guide" links scroll to.
-     The button goes to the beehiiv subscribe page.
+     Signup form submits to /api/subscribe.
      ═══════════════════════════════════════════════════════════ -->
 <section class="guide-section" id="free-guide">
   <div class="guide-wrap">
@@ -336,9 +336,22 @@ body{background:#e8e0d0;font-family:'EB Garamond',Georgia,serif;color:#1a0f00;fo
     <div class="guide-right">
       <div class="guide-form-title">Send me the free guide</div>
 
-      <a class="gf-btn" style="display:block;text-align:center;text-decoration:none;" href="https://goldenhorizons.beehiiv.com/subscribe?utm_source=golden-horizons.org&amp;utm_medium=website">Get My Free Guide &rarr;</a>
-      <div class="gf-fine">
-        Instant access <span>&middot;</span> No spam <span>&middot;</span> Unsubscribe anytime <span>&middot;</span> 100% free
+      <form id="gfForm" onsubmit="submitGuide(event)">
+        <div class="gf-row">
+          <input class="gf-input" type="text" name="FIRSTNAME" placeholder="First name" required autocomplete="given-name">
+          <input class="gf-input" type="text" name="LASTNAME" placeholder="Last name" autocomplete="family-name">
+        </div>
+        <input class="gf-email" type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email">
+        <button type="submit" class="gf-btn" id="gfBtn">Get My Free Guide &rarr;</button>
+        <div class="gf-fine" id="gfErr" role="alert" style="display:none"></div>
+        <div class="gf-fine">
+          Instant access <span>&middot;</span> No spam <span>&middot;</span> Unsubscribe anytime <span>&middot;</span> 100% free
+        </div>
+      </form>
+
+      <div class="gf-ok" id="gfOk">
+        <strong>Guide on its way ✦</strong>
+        <p>Check your inbox — it should arrive within a few minutes.<br>Welcome to Golden Horizons.</p>
       </div>
     </div>
 
@@ -364,6 +377,50 @@ body{background:#e8e0d0;font-family:'EB Garamond',Georgia,serif;color:#1a0f00;fo
 </div>
 
 <script>
+/* ─────────────────────────────────────────────
+   FULL-PAGE GUIDE FORM SUBMIT
+   ───────────────────────────────────────────── */
+function submitGuide(e) {
+  e.preventDefault();
+  var form = e.target;
+  var btn  = document.getElementById('gfBtn');
+  var data = new FormData(form);
+  btn.textContent = 'Sending\u2026';
+  btn.disabled = true;
+  sendSignup(data, function(ok, error) {
+    if (ok) {
+      form.style.display = 'none';
+      document.getElementById('gfOk').style.display = 'block';
+    } else {
+      var err = document.getElementById('gfErr');
+      err.textContent = error || 'Something went wrong. Please try again.';
+      err.style.display = 'block';
+      btn.textContent = 'Try again \u2192';
+      btn.disabled = false;
+    }
+  });
+}
+
+/* ─────────────────────────────────────────────
+   SIGNUP CALL — same endpoint as the rest of the site (adds to beehiiv)
+   ───────────────────────────────────────────── */
+function sendSignup(formData, cb) {
+  fetch('/api/subscribe', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      email: formData.get('EMAIL'),
+      firstName: formData.get('FIRSTNAME'),
+      lastName: formData.get('LASTNAME'),
+      source: 'mag-page-1'
+    })
+  })
+  .then(function(res) {
+    return res.json().then(function(data) { cb(res.ok && data.success === true, data.error); });
+  })
+  .catch(function() { cb(false); });
+}
+
 /* ─────────────────────────────────────────────
    SMOOTH SCROLL — all #free-guide links
    ───────────────────────────────────────────── */

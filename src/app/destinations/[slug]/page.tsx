@@ -1,4 +1,3 @@
-import { SUBSCRIBE_URL } from "@/lib/subscribe";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -347,7 +346,7 @@ export default async function DestinationDetailPage({
           </Link>
           <Link href="/food">Food</Link>
           <Link href="/tax-guide">TAX GUIDE</Link>
-          <Link href={SUBSCRIBE_URL}>Subscribe Free</Link>
+          <Link href="/subscribe">Subscribe Free</Link>
         </nav>
 
         <div className="breadcrumb">
@@ -1314,7 +1313,7 @@ export default async function DestinationDetailPage({
                 Real costs. Real places. One story, every morning.
               </div>
 
-              <Link href={SUBSCRIBE_URL} className="mag-btn">
+              <Link href="/subscribe" className="mag-btn">
                 Start My Free Subscription →
               </Link>
 
