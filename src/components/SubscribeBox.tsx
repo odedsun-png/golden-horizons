@@ -1,5 +1,5 @@
 // src/components/SubscribeBox.tsx
-import BeehiivForm from "@/components/BeehiivForm";
+import { SUBSCRIBE_URL } from "@/lib/subscribe";
 
 interface SubscribeBoxProps {
   variant?: "sidebar" | "inline";
@@ -79,7 +79,18 @@ export default function SubscribeBox({
               lifestyle before you move.
             </p>
 
-            <BeehiivForm />
+            <a
+              href={SUBSCRIBE_URL}
+              className={[
+                "block w-full border-2 border-[#2d2416] bg-[#2d2416] text-center uppercase tracking-[0.1em] text-[#faf5e9] no-underline transition-colors hover:border-[#1e1408] hover:bg-[#1e1408]",
+                isSidebar
+                  ? "px-4 py-2.5 text-xs"
+                  : "px-6 py-5 text-base font-bold md:px-5 md:py-3 md:text-xs md:font-normal",
+              ].join(" ")}
+              style={{ fontFamily: "var(--font-playfair), Georgia, serif" }}
+            >
+              Get the Free Starter Kit →
+            </a>
 
             <p
               className={[
