@@ -1,4 +1,4 @@
-import { SUBSCRIBE_URL } from "@/lib/subscribe";
+import BeehiivForm from "@/components/BeehiivForm";
 import Link from "next/link";
 import s from "./subscribe.module.css";
 
@@ -60,13 +60,7 @@ export default function SubscribeClient() {
             </p>
 
             <div className={s.heroForm}>
-              <a
-                href={SUBSCRIBE_URL}
-                className={s.heroBtn}
-                style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", textDecoration: "none" }}
-              >
-                Get Tomorrow&rsquo;s Story Free →
-              </a>
+              <BeehiivForm linkColor="#faf5e9" />
             </div>
 
             <p className={s.heroTrust}>
@@ -124,7 +118,7 @@ export default function SubscribeClient() {
             </video>
           </div>
           <div className={s.videoCta}>
-            <a href={SUBSCRIBE_URL} className={s.videoCtaBtn}>
+            <a href="#subscribe" className={s.videoCtaBtn}>
               Get Tomorrow&rsquo;s Story Free →
             </a>
           </div>

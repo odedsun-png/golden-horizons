@@ -29,12 +29,14 @@
 /* ── HERO ────────────────────────────────────────────── */
 .hero {
   position: relative;
-  height: 420px;
+  min-height: 420px;
   overflow: hidden;
   background: #1e1408;
 }
 
 .heroImg {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -55,12 +57,10 @@
 }
 
 .heroContent {
-  position: absolute;
+  position: relative;
   z-index: 3;
-  left: 44px;
-  right: 44px;
-  bottom: 40px;
-  max-width: 700px;
+  padding: 40px 44px;
+  max-width: 788px;
 }
 
 .heroH1 {
@@ -403,8 +403,8 @@
 
 /* ── RESPONSIVE ──────────────────────────────────────── */
 @media (max-width: 768px) {
-  .hero { height: 340px; }
-  .heroContent { left: 16px; right: 16px; bottom: 20px; max-width: 100%; }
+  .hero { min-height: 340px; }
+  .heroContent { padding: 20px 16px; max-width: 100%; }
   .heroH1 { font-size: 24px; letter-spacing: -0.5px; margin-bottom: 8px; }
   .heroSub { font-size: 14px; margin-bottom: 4px; }
   .heroForm { flex-direction: column; max-width: 100%; gap: 8px; margin-top: 10px; }

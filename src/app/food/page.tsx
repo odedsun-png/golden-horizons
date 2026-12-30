@@ -1,3 +1,4 @@
+import BeehiivForm from "@/components/BeehiivForm";
 import { SUBSCRIBE_URL } from "@/lib/subscribe";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -301,13 +302,7 @@ export default async function FoodPage() {
             best places to live well abroad.
           </p>
           <div className={styles.newsletterForm}>
-            <a
-              href={SUBSCRIBE_URL}
-              className={styles.newsletterBtn}
-              style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", textDecoration: "none" }}
-            >
-              Subscribe Free
-            </a>
+            <BeehiivForm linkColor="#faf5e9" />
           </div>
           <p className={styles.trustLine}>No spam. Unsubscribe anytime.</p>
           <ul className={styles.benefitList}>
