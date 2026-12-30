@@ -11,11 +11,11 @@ export default function SubscribeBox({
   const isSidebar = variant === "sidebar";
 
   const bonusItems = [
-    "Monthly budget checklist",
-    "Visa questions to ask first",
-    "Healthcare comparison guide",
-    "Housing and rental red flags",
-    "Country shortlist worksheet",
+    "Monthly costs for 5 destinations",
+    "Visa options and difficulty",
+    "Healthcare costs and comparison",
+    "Typical rents in each place",
+    "8-step planning checklist",
   ];
 
   return (
