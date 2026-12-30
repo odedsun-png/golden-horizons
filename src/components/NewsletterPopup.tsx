@@ -1,14 +1,12 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { usePathname } from 'next/navigation';
 import { SUBSCRIBE_URL } from "@/lib/subscribe";
 
 const STORAGE_KEY = 'gh_popup_dismissed';
 
 export default function NewsletterPopup() {
   const [visible, setVisible] = useState(false);
-  const onSubscribePage = usePathname() === '/subscribe';
 
   useEffect(() => {
     if (localStorage.getItem(STORAGE_KEY)) return;
@@ -26,8 +24,7 @@ export default function NewsletterPopup() {
     window.location.href = SUBSCRIBE_URL;
   }
 
-  // The signup form is already on this page.
-  if (!visible || onSubscribePage) return null;
+  if (!visible) return null;
 
   return (
     <div
