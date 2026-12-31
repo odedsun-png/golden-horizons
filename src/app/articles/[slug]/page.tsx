@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Script from "next/script";
 import { notFound } from "next/navigation";
 import { getArticleBySlug, getAllArticleSlugs } from "@/lib/articles";
 import { getMagazineMasthead } from "@/lib/masthead";
+import { addAffiliateBox, AFFILIATE_BOX_EVENT } from "@/lib/affiliate-box";
 
 type PageParams = Promise<{ slug: string }>;
 
@@ -434,7 +436,9 @@ export default async function ArticleDetailPage({
 
             <div
               className="art-article-body"
-              dangerouslySetInnerHTML={{ __html: cleanedArticleContent }}
+              dangerouslySetInnerHTML={{
+                __html: addAffiliateBox(cleanedArticleContent, category),
+              }}
             />
 
             <div className="ornament">— ✦ —</div>
@@ -531,6 +535,23 @@ export default async function ArticleDetailPage({
           </p>
         </footer>
       </div>
+
+      <Script id="affiliate-box-analytics" strategy="afterInteractive">
+        {`
+          if (!window.__affBoxTracked) {
+            window.__affBoxTracked = true;
+            document.addEventListener('click', function(e){
+              var link = e.target.closest && e.target.closest('[data-analytics-event="${AFFILIATE_BOX_EVENT}"]');
+              if (link && typeof window.gtag === 'function') {
+                window.gtag('event', '${AFFILIATE_BOX_EVENT}', {
+                  event_category: 'affiliate',
+                  event_label: 'squaremouth'
+                });
+              }
+            });
+          }
+        `}
+      </Script>
     </main>
   );
 }

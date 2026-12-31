@@ -667,6 +667,12 @@ body {
 .dyk-icon { color: #c9a84c; font-size: 18px; flex-shrink: 0; margin-top: 3px; }
 .dyk-label { font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: #8b6914; margin-bottom: 5px; font-family: 'EB Garamond', serif; }
 .dyk-text { font-size: 16px; font-style: italic; color: #1a0f00; line-height: 1.6; font-family: 'EB Garamond', serif; }
+.aff-box { background: #fffdf8; border: 1px solid #cbb47b; padding: 22px 20px; margin: 32px 0; text-align: center; }
+.aff-box .aff-label { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: #5e4b32; font-family: Arial, sans-serif; font-weight: 700; margin-bottom: 8px; }
+.aff-box .aff-title { font-size: 24px; font-weight: 700; line-height: 1.25; color: #1f1a16; margin-bottom: 10px; }
+.aff-box p { font-size: 18px; line-height: 1.5; color: #3a332a; margin: 0 auto 18px; max-width: 500px; }
+.art-article-body .aff-box a.aff-btn { display: inline-block; background: #a8481f; color: #fff; padding: 14px 24px; border-radius: 6px; font-size: 18px; font-weight: 700; text-decoration: none; }
+.aff-box p.aff-note { font-size: 14px; color: #5e4b32; margin: 16px auto 0; font-family: Arial, sans-serif; }
 .section-hdr { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: #faf5e9; background: #1e1408; padding: 6px 12px; display: inline-block; margin: 26px 0 16px; font-family: 'EB Garamond', serif; }
 .mid-img { width: 100%; display: block; height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin: 24px 0 6px; filter: contrast(1.05) saturate(1.1) brightness(0.97) sepia(0.03); }
 .mid-caption { font-size: 12px; font-style: italic; color: #8b6914; margin-bottom: 18px; font-family: 'EB Garamond', serif; }
