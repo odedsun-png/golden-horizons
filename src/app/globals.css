@@ -645,7 +645,7 @@ body {
    ARTICLE DETAIL PAGE
    =================================================== */
 .article-layout { display: grid; grid-template-columns: 1fr 300px; border-bottom: 2px solid #1e1408; }
-.article-main { border-right: 1px solid #c9a84c; padding: 28px 32px; }
+.article-main { min-width: 0; border-right: 1px solid #c9a84c; padding: 28px 32px; }
 .art-kicker { font-size: 11px; letter-spacing: 3.5px; text-transform: uppercase; color: #8b6914; margin-bottom: 12px; font-family: 'EB Garamond', serif; }
 .art-headline { font-family: 'Playfair Display', serif; font-size: 38px; font-weight: 700; line-height: 1.14; color: #1a0f00; margin-bottom: 16px; letter-spacing: -0.5px; }
 .art-meta { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; font-size: 12px; color: #8b6914; border-top: 1px solid #c9a84c; border-bottom: 1px solid #c9a84c; padding: 9px 0; margin-bottom: 20px; font-family: 'EB Garamond', serif; }
