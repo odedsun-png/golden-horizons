@@ -93,7 +93,7 @@ Wikipedia says cooks use marbled pork shoulder, simmer it in lard over low heat,
 
 ### Where did carnitas originate?
 
-Most writers credit Quiroga, Michoacan, though no year can be pinned to it, and Mexico News Daily calls the story of a banquet for Cortes a legend. ([mexiconewsdaily.com](https://mexiconewsdaily.com/food/state-by-plate-carnitas-michoacan))
+Most writers credit Quiroga, Michoacan, though no year can be pinned to it, and a cookbook from 1845 already used the name "carnitas." ([mexiconewsdaily.com](https://mexiconewsdaily.com/food/state-by-plate-carnitas-michoacan))
 
 ### How long are carnitas cooked?
 
