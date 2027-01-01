@@ -4,7 +4,7 @@ category: Healthcare
 slug: va-health-care-abroad-veterans-coverage
 date: 2026-12-31
 image: https://images.unsplash.com/photo-1771478752039-2f80ba167fcd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxzdW5ueSUyMHJldGlyZW1lbnQlMjBsaWZlc3R5bGV8ZW58MHwwfHx8MTc5ODcyNzk4NXww&ixlib=rb-4.1.0&q=80&w=1080
-description: "How VA’s Foreign Medical Program may cover qualifying care abroad—and where Medicare and VA coverage leave important gaps."
+description: "VA's Foreign Medical Program covers only care tied to a service-connected disability. Claims are due in 2 years. Medicare Part B has a $283 deductible at home."
 featured: false
 ---
 
@@ -12,104 +12,87 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
 
-> **THE SHORT ANSWER:** VA’s Foreign Medical Program may cover medically necessary care abroad for a VA-rated service-connected disability, certain related conditions, and specified Veteran Readiness and Employment care. It is not comprehensive overseas health insurance: unrelated care, travel costs, long-term assisted living, and several other expenses are excluded. Medicare generally offers little help overseas, too.
-
-The reassuring part is that VA care can travel with you in a meaningful way. The crucial limitation is that the benefit follows the qualifying condition—not simply the veteran or the destination.
-
-That distinction matters before you make an overseas move around a benefit you assume will handle every doctor visit, prescription, or hospital stay. VA’s Foreign Medical Program can be valuable. It is also narrow enough that you will want to know exactly where its protection ends.
+> **THE SHORT ANSWER:** VA's Foreign Medical Program (FMP) pays for medically necessary care abroad only when it treats a VA-rated service-connected disability, a condition that worsens it, or care tied to the Veteran Readiness and Employment program. You can use any licensed provider, with no referral, and you have 2 years from treatment or discharge to file a claim, and denials can be appealed within 1 year. The catch: FMP is not health insurance for everything else, and Medicare usually pays nothing abroad, so an unrelated illness is yours to cover. At home, the 2026 Medicare Part B deductible is $283.
 
 ## Retirement Snapshot
 
-**Primary decision:** Determine whether your expected medical needs relate to a VA-rated service-connected condition before relying on VA benefits abroad.  
-**Best fit:** Veterans whose anticipated care is medically necessary for a qualifying service-connected disability or associated condition.  
-**Biggest warning:** FMP is condition-specific, and a licensed foreign provider or an emergency visit does not automatically mean VA will pay.  
-**Healthcare:** FMP may cover qualifying care abroad, but Medicare generally does not cover routine foreign care or prescription drugs purchased outside the United States.
+- **Primary decision:** whether your likely care is tied to a VA-rated service-connected condition.
+- **Best fit:** veterans with a rated disability who expect to need care for that condition abroad.
+- **Biggest warning:** FMP follows the condition, not the veteran. A licensed provider or an emergency visit does not guarantee payment.
+- **Healthcare:** the Manila VA Outpatient Clinic, at 1501 Roxas Boulevard in Pasay City, is the only VA clinic outside the United States, and it treats only service-connected conditions.
+- **Safety backdrop:** the Philippines is Level 2 of 4 with the State Department, updated August 31, 2026.
+- **Residency:** FMP is a VA benefit and does not give you a visa. Check each country's residency rules separately.
 
-## What VA’s Foreign Medical Program Covers—and Excludes
+## What FMP Covers and Excludes
 
-The question overseas is not simply, “Am I a veteran?” It is, “Is this treatment medically necessary for a condition VA recognizes as service-connected?” That is the line that shapes the benefit.
+VA says FMP covers medically necessary care outside the United States that meets 1 of 3 conditions: it treats a VA-rated service-connected disability, it treats a condition that worsens one, or it is part of Veteran Readiness and Employment care.
 
-VA’s Foreign Medical Program, usually called FMP, may cover medically necessary care outside the United States for a VA-rated service-connected disability. It may also apply when VA determines that a condition is associated with and aggravates that disability, as well as for certain care needed to participate in Veteran Readiness and Employment.
+Covered services include outpatient and inpatient care, emergency and urgent care, skilled nursing, physical therapy, medical equipment and FDA-approved prescription medicines. Dental care is covered only when it treats a service-connected disability, with limited exceptions.
 
-For a qualifying condition, the range of listed care is broader than many people expect. It can include outpatient and inpatient care, emergency and urgent care, physical therapy, skilled nursing care, prescribed medical equipment, and FDA-approved prescription medicines.
+VA lists exclusions too. They include care unrelated to your rated condition, experimental treatment, long-term care, non-medical home care, travel costs and care received in the United States. FMP does not mail medicines to you.
 
-But the name of the service does not settle the claim. A hospital stay may be among the listed services, for example, but it must still be medically necessary and tied to a condition FMP covers.
+## Claims and Reimbursement
 
-The gaps deserve just as much attention. VA lists exclusions that include experimental treatment, non-FDA-approved medicines, long-term nursing-home and assisted-living care, non-medical home care, luxury equipment features, travel costs, and certain billing-related charges.
+You may use any licensed provider in the foreign country, and VA says you do not need a referral or prior approval. If you are unsure a service is covered, ask VA through Ask VA before you pay.
 
-That makes FMP a useful benefit for the right medical need, not a complete overseas health plan. If you expect care for an unrelated condition, ongoing assisted-living support, or travel-related medical expenses, plan for those needs separately.
+Download your FMP benefits letter from VA.gov and give it to your provider, who may file the claim. If the provider will not, you file it yourself, within 2 years of treatment, or of discharge for a hospital stay.
 
-## Claims, Reimbursement, and Medicare Abroad
+Send an itemized bill with proof of payment. For hospital care, add the discharge summary and any operation report. VA converts the claim to dollars at the exchange rate on the date you got care. A denied claim can be appealed within 1 year.
 
-FMP does not send you into a small overseas VA network. You may use any licensed provider in the foreign country where you receive care, and VA generally does not require a referral or prior authorization for FMP care.
+## Manila: A Clinic Plus FMP
 
-That flexibility can make daily life abroad more manageable. Still, a licensed provider is not a guarantee that a claim will be paid. Before non-emergency treatment, send VA the diagnosis and proposed service details and ask whether the care appears eligible. It is far easier to ask before treatment than to sort out a claim afterward.
+The Manila VA Outpatient Clinic is open Monday through Friday, 7:30 a.m. to 4:30 p.m., and treats only service-connected conditions, or conditions that worsen them. The clinic's page says it does not offer cancer screening or endoscopy and colonoscopy procedures.
 
-A foreign provider may submit an FMP claim. If it does not, you may need to pay first and submit the claim with supporting documents yourself. VA states that claims generally must be filed within two years of treatment or hospital discharge. Keep that timeline and your paperwork in view if reimbursement is part of your plan.
+Bring photo ID and your Veteran Health Identification Card. Phones and laptops are not allowed inside the Embassy compound. Call the clinic at +63 (2) 8550-3888 before you go.
 
-Then there is Medicare, which is a separate benefit with its own limits. Medicare generally does not pay for care abroad except in narrow circumstances, and Medicare drug plans do not cover prescription medicines purchased outside the United States. Review any Medigap, Medicare Advantage, travel, or separate medical policy in writing rather than assuming Medicare will close the gap.
+## Medicare Will Not Fill the Gap
 
-## Manila VA Care Is a Separate, Limited Option
+Medicare says it usually does not cover health care outside the United States. It lists narrow exceptions, such as certain emergencies where a foreign hospital is closer than a U.S. one, and some Medigap plans cover emergency care abroad. Medicare drug plans do not cover medicines bought abroad.
 
-The Manila VA Outpatient Clinic is the only VA facility located in a foreign country. It is not part of a broad overseas VA clinic network; it is a single Manila-specific option with its own eligibility rules.
-
-The clinic provides care for service-connected disabilities and conditions that VA determines are associated with and aggravate them. If Manila care is part of your plan, contact the clinic directly to confirm current eligibility, appointment arrangements, identification requirements, and whether a particular service is available.
+At home in 2026, the Part B deductible is $283 and the Part A inpatient deductible is $1,736 per benefit period, according to CMS. For a veteran whose care is not tied to a rated condition, home may cost less than paying abroad out of pocket.
 
 ## Practical Comparison
 
 ### Covered condition
 
-**What the evidence says:**  
-FMP is tied to medically necessary care for a VA-rated service-connected disability, a qualifying associated condition, or specified Veteran Readiness and Employment care.
+**What the evidence says:** FMP covers care for a VA-rated service-connected disability, a condition that worsens it, or Veteran Readiness and Employment care.
 
-**What to check next:**  
-Review your current FMP benefits letter in VA.gov and compare the listed conditions with the care you expect to need.
+**What to check next:** Download your FMP benefits letter and compare the conditions listed with the care you expect to need.
 
 ### Provider choice
 
-**What the evidence says:**  
-VA allows veterans to use any licensed provider in the foreign country for potentially eligible FMP care.
+**What the evidence says:** VA says you can use any licensed provider in the country, with no referral or prior approval.
 
-**What to check next:**  
-Confirm the provider’s licensure, ask whether it can submit an FMP claim, and request itemized documentation.
+**What to check next:** Ask the provider to confirm its license and whether it will file the claim with VA.
 
-### Upfront payment
+### Paying first
 
-**What the evidence says:**  
-If a provider does not file the claim, the veteran may need to pay first and seek reimbursement from VA.
+**What the evidence says:** If the provider will not file, you file the claim yourself with an itemized bill and proof of payment, within 2 years.
 
-**What to check next:**  
-Ask both the provider and VA what documents will be needed, and make sure you could manage an upfront medical bill if necessary.
+**What to check next:** Ask the provider for an itemized bill in English, and confirm you could cover the bill until VA pays.
 
 ### Medicare abroad
 
-**What the evidence says:**  
-Medicare generally does not pay for foreign care except in narrow circumstances, and Medicare drug plans do not cover medicines bought abroad.
+**What the evidence says:** Medicare usually pays nothing outside the United States, and the 2026 Part B deductible at home is $283.
 
-**What to check next:**  
-Read your Medicare plan materials and request written terms from any Medigap, Medicare Advantage, travel, or medical insurer you may use.
+**What to check next:** Ask your Medigap or Medicare Advantage insurer for written terms on emergency care abroad.
 
 ## The Trade-Off
 
-The appeal is real: if your care qualifies, you can seek medically necessary treatment from a licensed provider in the country where you live or travel. A provider may file the claim directly, or VA may reimburse an eligible claim later.
+**What you may gain:** Payment for care of a rated condition from any licensed provider, with no referral and no VA network to join.
 
-The hard part is planning around what the benefit does not do. FMP does not provide blanket coverage for unrelated conditions, long-term or non-medical services, or travel costs. And even eligible care may require you to pay the provider first, preserve the paperwork, and submit the claim yourself.
+**What you may give up:** Coverage for everything else, and cash flow, since you may pay first and wait for reimbursement.
 
 ![Health care abroad daily life](https://images.unsplash.com/photo-1682623764632-d92c4891fbc7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxWZXRlcmFucyUyMGhlYWx0aGNhcmUlMjBhYnJvYWR8ZW58MHwwfHx8MTc5ODcyNzk4Nnww&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Download and review your current FMP benefits letter through VA.gov. Confirm which service-connected conditions it lists.
-
-2. Before arranging non-emergency care, send VA the diagnosis and proposed treatment details through Ask VA and request guidance on whether the service appears eligible.
-
-3. Ask a prospective foreign provider to confirm its licensure and whether it will submit an FMP claim.
-
-4. Request an itemized estimate and supporting documentation in English where possible. Keep copies with your medical and benefits records.
-
-5. If you may need to pay first, review your available funds and organize the documents needed for a claim. Note VA’s stated two-year filing deadline from treatment or hospital discharge.
-
-6. Review Medicare’s current foreign-travel exceptions and ask any Medigap or Medicare Advantage insurer for written plan-specific coverage terms. If Manila care is under consideration, contact the clinic directly about current arrangements.
+1. Download your FMP benefits letter from VA.gov and list the conditions it covers.
+2. Ask VA through Ask VA whether your expected care fits, before you arrange non-emergency treatment.
+3. Ask a provider in your target country to confirm its license and whether it files FMP claims.
+4. Request an itemized price estimate in English and keep copies.
+5. Check that you could pay a medical bill up front and wait for reimbursement.
+6. Ask your Medigap or Medicare Advantage insurer for written terms on care abroad.
 
 ![Health care abroad neighborhood](https://images.unsplash.com/photo-1682623764505-2090c0cd7e41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxWZXRlcmFucyUyMGhlYWx0aGNhcmUlMjBhYnJvYWR8ZW58MHwwfHx8MTc5ODcyNzk4Nnww&ixlib=rb-4.1.0&q=80&w=1080)
 
@@ -117,41 +100,43 @@ The hard part is planning around what the benefit does not do. FMP does not prov
 
 ### Does VA cover all medical care for veterans living abroad?
 
-No. FMP is limited to medically necessary care for qualifying service-connected conditions, associated conditions VA determines aggravate them, and certain Veteran Readiness and Employment care. It is not blanket overseas health insurance. ([VA Foreign Medical Program](https://www.va.gov/health-care/foreign-medical-program/))
+No. FMP pays only for care tied to a VA-rated service-connected disability, a condition that worsens it, or Veteran Readiness and Employment care, which is 1 of 3 conditions. ([va.gov](https://www.va.gov/health-care/foreign-medical-program/))
 
-### Can FMP cover an emergency or hospital visit abroad?
+### Can FMP be used in the Philippines?
 
-Emergency and urgent care, as well as inpatient care, are among the service types VA lists for FMP. The treatment must still meet medical-necessity rules and relate to a covered condition. ([VA guidance on FMP care](https://www.va.gov/resources/getting-care-through-the-foreign-medical-program/))
-
-### Must a veteran use a VA-approved foreign doctor?
-
-No. VA says a veteran may use any licensed provider in the foreign country. That flexibility does not guarantee that VA will approve or pay a particular claim. ([VA guidance on FMP care](https://www.va.gov/resources/getting-care-through-the-foreign-medical-program/))
+Yes. Federal regulation 38 CFR 17.35 makes the same care available in the Philippines, and the Manila clinic treats service-connected conditions within 1 set of limits. ([law.cornell.edu](https://www.law.cornell.edu/cfr/text/38/17.35))
 
 ### Will Medicare pay for routine care abroad?
 
-Generally, no. Medicare has limited foreign-coverage exceptions, but it does not routinely pay for planned overseas care, and Medicare drug plans do not cover prescription drugs bought outside the United States. ([Medicare: Travel Outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.))
+Generally not. Medicare lists only narrow exceptions, such as 1 emergency case where a foreign hospital is closer than a U.S. one. ([medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.))
 
-### What if the foreign provider does not bill VA?
+### Is the Philippines safe for retirees?
 
-You may need to pay the provider and submit an FMP claim with supporting documents yourself. VA states that claims generally must be filed within two years after treatment or hospital discharge. ([File a VA Foreign Medical Program Claim](https://www.va.gov/health-care/file-foreign-medical-program-claim/))
+The Philippines is Level 2 of 4, Exercise Increased Caution, in an advisory updated August 31, 2026. ([cadataapi.state.gov](https://cadataapi.state.gov/api/TravelAdvisories))
 
-## Check Today’s Information Before You Decide
+### What would a hospital stay cost me at home under Medicare?
 
-- [VA Foreign Medical Program eligibility and overview](https://www.va.gov/health-care/foreign-medical-program/)
-- [VA guidance on covered and excluded FMP care](https://www.va.gov/resources/getting-care-through-the-foreign-medical-program/)
-- [VA Foreign Medical Program claims guidance](https://www.va.gov/health-care/file-foreign-medical-program-claim/)
-- [Medicare coverage outside the United States](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
-- [Manila VA Clinic information](https://www.va.gov/manila-health-care/locations/manila-va-clinic/)
+The 2026 Part A inpatient deductible is $1,736 per benefit period, and the Part B deductible is $283. ([cms.gov](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles))
+
+## Check Today's Information Before You Decide
+
+- FMP rules and the claim process can change. Confirm with VA before you pay for care.
+- Ask VA whether a specific treatment is covered before you arrange it.
+- Confirm Manila clinic hours and services by phone.
+- The State Department can change an advisory at any time. Check travel.state.gov before you travel.
 
 ## Sources & Verification
 
-- [VA, Foreign Medical Program (FMP)](https://www.va.gov/health-care/foreign-medical-program/) — eligibility for medically necessary qualifying service-connected care abroad and certain VR&E-related care.
-- [VA, Getting Care Through the Foreign Medical Program](https://www.va.gov/resources/getting-care-through-the-foreign-medical-program/) — covered service types, exclusions, provider choice, and general authorization guidance.
-- [VA, File a VA Foreign Medical Program Claim](https://www.va.gov/health-care/file-foreign-medical-program-claim/) — provider filing, veteran-submitted claims, supporting documents, and the stated two-year deadline.
-- [Medicare, Travel Outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — Medicare’s limited foreign-care exceptions and prescription-drug limits abroad.
-- [VA Manila Health Care, Manila VA Clinic](https://www.va.gov/manila-health-care/locations/manila-va-clinic/) — the Manila clinic’s status as the only VA facility in a foreign country and its eligibility limits.
+- [VA: Foreign Medical Program (updated October 8, 2026)](https://www.va.gov/health-care/foreign-medical-program/)
+- [VA: Getting care through the Foreign Medical Program (updated November 9, 2026)](https://www.va.gov/resources/getting-care-through-the-foreign-medical-program/)
+- [VA: File a Foreign Medical Program claim](https://www.va.gov/health-care/file-foreign-medical-program-claim/)
+- [VA: Manila VA Clinic](https://www.va.gov/manila-health-care/locations/manila-va-clinic/)
+- [Cornell LII: 38 CFR 17.35](https://www.law.cornell.edu/cfr/text/38/17.35)
+- [Medicare: Travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
+- [CMS: 2026 Medicare Parts A and B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles)
+- [U.S. State Department travel advisories data feed (Philippines, Level 2)](https://cadataapi.state.gov/api/TravelAdvisories)
 
-Information checked: December 31, 2026
+Information checked: January 1, 2027
 
 ## Related Golden Horizons Guides
 
@@ -168,4 +153,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY HEALTHCARE**
 
-FMP can be a meaningful overseas benefit if your expected care is medically necessary for a qualifying service-connected condition. Its freedom to use licensed providers in foreign countries is a genuine advantage. But it does not turn VA into comprehensive overseas health insurance, and Medicare usually will not fill the gaps. This works best for veterans who can match their likely care to their FMP benefits letter, handle the claims process when needed, and make separate plans for everything FMP leaves outside the line.
+FMP is valuable if your expected care ties to a rated condition, and you can choose any licensed provider. It is not general health insurance, and Medicare will not fill the gap. Check your benefits letter and ask VA before you pay for care.
