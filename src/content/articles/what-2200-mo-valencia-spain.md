@@ -4,114 +4,112 @@ category: Cost
 slug: what-2200-mo-valencia-spain
 date: 2026-12-13
 image: "https://images.unsplash.com/photo-1549540645-759ebceaf645?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxWYWxlbmNpYSUyMFNwYWluJTIwY29hc3R8ZW58MHwwfHx8MTc5NzIwMDQxM3ww&ixlib=rb-4.1.0&q=80&w=1080"
-description: "What $2,200 a month buys a retiree in Valencia: rent, groceries, utilities, transit, health coverage, taxes, and Spain's non-lucrative visa income test."
+description: "What $2,200 a month buys a retiree in Valencia: rent, groceries, health coverage, taxes, and the non-lucrative visa income test of about $2,597 a month."
 featured: false
 ---
 
 # Valencia Rent and Everyday Costs for Retirees
 
-**Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY COSTS
+**Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY RESIDENCY
 
-> **THE SHORT ANSWER:** A single retiree can cover Valencia's everyday costs on $2,200 a month, with core spending of about $1,680 to $1,830 outside the center and $370 to $520 left, before health coverage and Spanish tax. The harder hurdle is residency: secondary sources put the non-lucrative visa income test at about €2,400 a month, or $2,597.
+> **THE SHORT ANSWER:** $2,200 a month covers Valencia's everyday costs outside the center, with about $1,698 of core spending and $502 left over. The catch is residency: Spain's non-lucrative visa needs about $2,597 a month, so this income falls $397 short. A central rent shrinks the buffer to $129, and health coverage and Spanish tax come on top.
 
 ## Retirement Snapshot
 
-**Primary decision:** Whether $2,200 covers Valencia's costs after health coverage and tax, and whether it meets the visa income test.  
-**Best fit:** A renter willing to look outside the center and to prove a higher income or savings for residency.  
-**Biggest warning:** The income test for the non-lucrative visa is about €2,400 a month, above $2,200 at today's rate.  
-**Planning-budget lens:** $2,200 is about €2,033 at the ECB reference rate of 1.0820 dollars per euro on December 11, 2026.  
-**Housing / daily life:** Listing prices run roughly €14 to €22 per square meter across Valencia's districts, and rents are rising about 5% a year.  
-**Estimated core monthly spend:** About $1,680 to $1,830 outside the center, and about $2,042 in the center on the lower estimate.  
-**Remaining buffer vs the $2,200 budget:** About $370 to $520 outside the center and about $158 in the center.  
-**How your money compares to the US:** Outside-center rent of about $1,072 is $136 to $454 below a typical U.S. one-bedroom.  
-**Income requirement:** About €2,400 a month for the non-lucrative visa, per secondary sources.
+**Primary decision:** Whether your income covers Valencia's costs after health coverage and tax, and whether it clears the visa income test.  
+**Best fit:** A renter who will live outside the center and can show a higher income or savings for residency.  
+**Biggest warning:** The visa income bar sits above this budget.  
+**Residency:** The non-lucrative visa requires 400% of Spain's monthly public income indicator (IPREM), which the Spanish consulate in Washington sets for 2026 at about $649 a month at the current rate.  
+**Safety:** The U.S. State Department rates Spain Level 2, "Exercise increased caution," for terrorism and unrest, issued July 31, 2026. It lists no separate level for Valencia.  
+**Housing / daily life:** A one-bedroom averages $1,082 outside the center and $1,455 in it.  
+**Healthcare:** Public-system access through a paid scheme starts after one year of residence, and the visa itself requires private insurance with no co-payments.  
 
 ## The $2,200 Monthly Test
 
-Prices come from Numbeo ([numbeo.com](https://www.numbeo.com)), updated December 2026 from 1,277 contributions by 121 contributors, converted at the ECB's December 11 rate of 1.0820 dollars per euro.
+Prices come from Numbeo, based on 1,247 entries from 111 contributors over 12 months, last updated December 14, 2026. They are converted at the European Central Bank's reference rate of 1.0820 dollars per euro on December 11, 2026.
 
-**Headline budget:** $2,200 a month (about €2,033)  
-**1-bedroom long-term rent:** $1,072 outside the center (€991), $1,434 in the center (€1,326)  
-**Groceries / basic food:** $117 (€108, a fixed monthly basket and a floor)  
-**Utilities + internet + mobile:** $212 ($168 utilities for an 85-square-meter flat, $32 internet, and $12 mobile)  
-**Local transportation:** $38 (the regular €35 monthly pass)  
-**Dining / everyday extras:** $241 (assumption: 12 inexpensive meals at €17 and 8 cappuccinos at €2.34)  
-**Estimated core monthly spend:** $1,680 outside the center on the lower estimate, $2,042 in the center  
-**Remaining buffer versus the headline budget:** $520 outside the center, $158 in the center  
+**Headline budget:** $2,200 a month for one person  
+**1-bedroom long-term rent:** $1,082 outside the center, $1,455 in the center (averages, not quotes)  
+**Groceries / basic food:** $122 (a fixed monthly basket, so a floor)  
+**Utilities + internet + mobile:** $215 ($171 utilities for a 915-square-foot apartment, $32 internet, $12 mobile)  
+**Local transportation:** $38 for the regular monthly pass  
+**Dining / everyday extras:** $241 (assumption: 12 inexpensive restaurant meals at $18 and 8 cappuccinos at $2.53)  
+**Estimated core monthly spend:** $1,698 outside the center, $2,071 in the center  
+**Remaining buffer vs the $2,200 budget:** $502 outside the center, $129 in the center  
 **Income requirement:** About $2,597 a month for the non-lucrative visa  
-**Evidence confidence:** MODERATE  
+**Data confidence:** MODERATE  
 **GH Budget Read:** COULD WORK  
 
-The basket is hypothetical but identical to the one in our other comparisons: 8 liters of milk, 8 loaves of bread, 2 kg of rice, 24 eggs, 0.5 kg of cheese, 4 kg of chicken, 1 kg of beef, 3 kg each of apples, bananas, tomatoes, and potatoes, 2 kg of onions, and 4 heads of lettuce. It leaves out oil, coffee, fish, drinks, and snacks, so it understates real grocery spending.
+The grocery basket is hypothetical: 8 liters of milk, 8 loaves of bread, 2 kg of rice, 24 eggs, 0.5 kg of cheese, 4 kg of chicken, 1 kg of beef, 3 kg each of apples, bananas, tomatoes, and potatoes, 2 kg of onions, and 4 heads of lettuce. It leaves out oil, coffee, fish, drinks, and snacks, so real grocery spending runs higher. Budget extra for those.
 
-A published model built on Numbeo prices puts one person's groceries at €247 a month, against €108 here. Using it adds about $150, which brings core spending outside the center to about $1,830 and the buffer to about $370.
-
-Rents differ by source. LivingCost shows €716 for a one-bedroom outside the center and €962 in the center, which would put core spending near $1,418 and the buffer at $782. A listings index shows €14 to €22 per square meter, so a 50-square-meter flat runs about €700 to €1,100.
-
-Health coverage and tax come on top. After a year of residence, public healthcare access through the *convenio especial* costs €157 a month at 65 or older, about $170, which leaves $200 to $350. Keeping Medicare Part B, which doesn't cover care in Spain, would cut that by $203 more.
+Not in these totals: health coverage, Spanish tax, flights, and moving costs. After a year of residence, the *convenio especial* gives access to the public system for $170 a month from age 65, which leaves $332 outside the center. Keeping Medicare Part B adds $203 on top of that and leaves $129. The buffer is unallocated, not spending money.
 
 ## How Your Money Compares to the US
 
-**How your money compares to the US:** An outside-center one-bedroom in Valencia averages about $1,072, against a U.S. one-bedroom median of $1,208 (Apartment List, November 2026) to $1,526 (Zumper, November 2026). A central Valencia rent of $1,434 falls inside that range. The indexes measure differently, so treat this as direction, not a precise gap.
+**How your money compares to the US:** An outside-center one-bedroom in Valencia averages $1,082, against a U.S. one-bedroom median of $1,208 (Apartment List, November 2026), about 10% less. A central Valencia rent of $1,455 sits above that median. The indexes measure differently, so treat this as direction, not a precise gap.
 
 ## A Typical Day in Valencia
 
-A cappuccino runs about $2.53, an inexpensive restaurant lunch about $18.39, two local trips about $4.33, and groceries about $3.89 a day over a month. That adds up to about $29 for the day before rent and utilities. These are averages, not a specific café.
+**A Typical Day in Valencia**
+
+A cappuccino runs about $2.53, an inexpensive restaurant lunch about $18, two local bus or metro trips about $4, and groceries about $4 a day over a month. That adds up to roughly $29 before rent and utilities. These are averages, not prices at a specific café.
 
 ## Residency, Health Coverage, and Taxes
 
-**Residency.** The non-lucrative visa needs passive income of 400% of the monthly IPREM, which is €600 in 2026. That is €2,400 a month, or €28,800 a year, plus €600 for each additional family member. Applicants show 12 months of bank statements. At 1.0820, that is about $2,597, so $2,200 falls about $397 short. These figures come from secondary guides, so confirm the amount with the consulate.
+**Residency.** The Spanish consulate in Washington says the non-lucrative visa needs 400% of the IPREM, which is about $649 a month at 1.0820, so about $31,162 a year, or $2,597 a month, plus 100% of the IPREM for each dependent family member. Your income falls about $397 short each month. The consulate asks for bank statements from the last 3 months and certificates showing your balances and 12-month average. Ask your consulate whether savings can make up the gap.
 
-**Health coverage.** The visa requires private insurance with no co-payments and no waiting periods. After one year of residence and registration, the *convenio especial* gives access to the public system for €60 a month under 65 and €157 from 65, according to secondary guides.
+**Health coverage.** The visa requires insurance that covers everything Spain's public system covers, with no co-payment or coverage limit. We found no sourced price for that plan, so get quotes before you count on the buffer. After one year of residence and registration, the *convenio especial* costs about $65 a month under 65 and $170 from age 65, according to a secondary guide that quotes the fees in euros. It covers the public basic basket of care but not outpatient prescription medicines.
 
-**Taxes.** Spain taxes residents on worldwide income. Under Article 20(1)(b) of the U.S.–Spain treaty, Social Security paid to a resident of the other country may be taxed in both, and the residence state gives relief for the tax paid. This budget excludes Spanish tax, so estimate it before you rely on your $2,200. You still file a U.S. return, as our [guide to U.S. taxes abroad](https://golden-horizons.org/us-taxes-after-retiring-abroad) explains.
+**Medicare at home.** In 2026, Original Medicare Part B costs $202.90 a month with a $283 yearly deductible, and the Part A deductible is $1,736 per hospital benefit period. [Original Medicare usually doesn't cover care outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.) Staying home may cost less than paying Part B and Spanish coverage at once, so price both.
+
+**Taxes.** Under Article 20 of the U.S.–Spain treaty, Social Security paid to a resident of the other country may be taxed by both, and the country of residence gives relief for tax paid. This budget excludes Spanish tax, so estimate it before you rely on your income. You still file a U.S. return.
 
 ## Practical Comparison
 
 ### Rent
 **What the evidence says:**  
-Outside the center, a one-bedroom averages €991 ($1,072) on Numbeo and €716 ($775) on LivingCost. In the center it's €1,326 ($1,434) or €962 ($1,041).  
+Outside the center, a one-bedroom averages $1,082, and in the center $1,455.  
 **What to check next:**  
-Collect three dated long-term listings in the districts you'd consider, with deposit and lease terms.
+Collect three dated long-term listings in the districts you would consider, with deposit and lease terms.
 
 ### Everyday costs
 **What the evidence says:**  
-Utilities run about €155, internet about €30, and the fixed grocery basket about €108, though a published model puts groceries at €247.  
+Utilities run about $171, internet $32, mobile $12, and the fixed grocery basket $122.  
 **What to check next:**  
 Ask landlords for recent utility bills and price a week of your own groceries.
 
 ### Healthcare
 **What the evidence says:**  
-The *convenio especial* is €157 a month from age 65 after a year of residence, and private insurance is required before that.  
+The visa requires private insurance with no co-payments, and the *convenio especial* costs about $170 a month from age 65 after a year of residence.  
 **What to check next:**  
-Get written private-insurance quotes that meet the visa rules, and ask whether your plan qualifies.
+Get written private-insurance quotes that meet the consulate's rules, and ask whether your plan qualifies.
 
 ### Residency and exchange rate
 **What the evidence says:**  
-The non-lucrative visa needs about €2,400 a month, and $2,200 is about €2,033 at the ECB rate.  
+The visa needs about $2,597 a month, and the ECB rate is 1.0820 dollars per euro.  
 **What to check next:**  
 Ask the Spanish consulate for its current income figure and request actual transfer quotes.
 
 ## The Trade-Off
 
 **What you may gain:**  
-- Rent about 11% to 30% below a typical U.S. one-bedroom outside the center.  
-- A modest transit pass and low-cost staples.  
+- Rent about 10% below the U.S. one-bedroom median outside the center.  
+- A $38 monthly transit pass, and $23 under the 2026 fare cut on the metro operator's page.  
 - Public healthcare access after a year of residence.  
 
 **What you may give up:**  
 - A budget that clears the visa income test.  
-- Predictable rent, since prices are rising about 5% a year.  
+- A cushion once health coverage and tax are added.  
 - Tax simplicity, since both countries may tax Social Security.  
 
 ![Valencia street scene](https://images.unsplash.com/photo-1729847903440-7c83794fc7f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxWYWxlbmNpYSUyMFNwYWluJTIwc3RyZWV0JTIwbGlmZXxlbnwwfDB8fHwxNzk3MjAwNDE0fDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Collect three dated long-term rental listings outside the center and compare them with $1,072.
+1. Collect three dated long-term rental listings outside the center and compare them with $1,082.
 2. Ask landlords for recent utility bills and confirm whether internet is included.
-3. Price a month of your own groceries from current store prices and compare it with $117 and $267.
-4. Confirm the regular Metrovalencia fare, since the €21 pass is a 2026 reduction.
+3. Price a month of your own groceries from current store prices and compare it with $122.
+4. Confirm the current Metrovalencia monthly fare, since the $23 pass is a 2026 reduction from $38.
 5. Ask the Spanish consulate for its current non-lucrative income figure and insurance requirements.
 6. Ask a cross-border tax professional how Spain would tax your Social Security, and get actual transfer quotes.
 
@@ -121,54 +119,50 @@ Ask the Spanish consulate for its current income figure and request actual trans
 
 ### How much is $2,200 in euros?
 
-About €2,033 at the ECB reference rate of 1.0820 dollars per euro on December 11, 2026. Banks and card providers apply their own rates. [European Central Bank](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html)
+One euro cost $1.082 at the ECB reference rate on December 11, 2026, so $2,200 converts to roughly 2,033 in euros. Banks and card providers apply their own rates. ([ecb.europa.eu](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html))
 
 ### What does a one-bedroom apartment cost in Valencia?
 
-Numbeo's December 2026 averages are €991 outside the center and €1,326 in the center. [Numbeo Valencia](https://es.numbeo.com/coste-de-vida/ciudad/Valencia)
+Numbeo's December 2026 averages are about $1,082 outside the center and $1,455 in the center. ([numbeo.com](https://www.numbeo.com/cost-of-living/in/Valencia))
 
 ### Does $2,200 meet Spain's non-lucrative visa income test?
 
-Not according to secondary guides, which put the test at about €2,400 a month, or $2,597. Confirm with your consulate. [Settlr](https://mysettlr.com/guides/non-lucrative-visa-spain/)
+No. The consulate sets the test at 400% of the 600-euro monthly IPREM, about $2,597 a month, so this income falls $397 short. ([exteriores.gob.es](https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx))
 
 ### What does public healthcare cost for a retiree?
 
-After a year of residence, the *convenio especial* costs €157 a month at 65 or older, and private insurance is required before that. [How to Spain](https://www.how-to-spain.com/insurance/convenio-especial)
+After one year of residence, the *convenio especial* costs about $170 a month from age 65, and the visa requires private insurance before that. ([how-to-spain.com](https://www.how-to-spain.com/insurance/convenio-especial))
 
 ### How is U.S. Social Security taxed in Spain?
 
-The treaty allows both countries to tax it, and Spain gives relief for the tax paid. [IRS treaty explanation](https://www.irs.gov/pub/irs-trty/spain-te-1990.pdf)
+Article 20 of the treaty lets both countries tax it, and Spain gives relief for the tax paid, so budget for a second return. ([irs.gov](https://www.irs.gov/pub/irs-trty/spain-te-1990.pdf))
 
 ## Check Today's Information Before You Decide
 
-- [European Central Bank: exchange-rate reference](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html)
-- [Numbeo Valencia](https://es.numbeo.com/coste-de-vida/ciudad/Valencia)
-- [Metrovalencia fares](https://www.metrovalencia.es/es/nuestras-tarifas-temporales/)
-- [U.S. Department of State: Spain advisory](https://travel.state.gov/en/international-travel/travel-advisories/spain.html)
+- [U.S. State Department: Spain advisory](https://travel.state.gov/en/international-travel/travel-advisories/spain.html)
+- [Spanish consulate in Washington: non-working residence visa](https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx)
+- [Metrovalencia: temporary 2026 fares](https://www.metrovalencia.es/es/nuestras-tarifas-temporales/)
+- [Medicare.gov: what you pay in 2026](https://www.medicare.gov/basics/costs/medicare-costs)
 
 ## Sources & Verification
 
-- [Numbeo Valencia](https://es.numbeo.com/coste-de-vida/ciudad/Valencia) — rent, utilities, internet, transit, food, and restaurant prices, December 2026.
-- [LivingCost Valencia](https://www.livingcost.net/spain/valencia) — the same lines as a cross-check, updated December 11, 2026.
+- [Numbeo Valencia](https://www.numbeo.com/cost-of-living/in/Valencia) — rent, utilities, internet, mobile, transit, food, and restaurant prices, last updated December 14, 2026.
 - [European Central Bank](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html) — 1.0820 dollars per euro on December 11, 2026.
-- [Metrovalencia: temporary fares](https://www.metrovalencia.es/es/nuestras-tarifas-temporales/) — the 2026 reduction from €35 to €21.
-- [Fotocasa: Ciutat Universitària](https://www.fotocasa.es/es/indice-precio-vivienda/alquiler/valencia-capital/ciutat-universitaria) and [La Seu](https://www.fotocasa.es/es/indice-precio-vivienda/alquiler/valencia-capital/la-seu) — €/m² listing prices by district (credible).
-- [Expansión: rent growth](https://www.expansion.com/economia/2026/12/12/pequenas-capitales-lideran-crecimiento-precio-alquiler.html) — Valencia's 5.4% annual rent rise.
+- [Spanish consulate in Washington: non-working residence visa](https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx) — 400% of IPREM rule, 600 euro monthly IPREM, documents and insurance requirements.
+- [U.S. State Department: Spain](https://travel.state.gov/en/international-travel/travel-advisories/spain.html) — Level 2 advisory issued July 31, 2026, via the department's advisory data feed.
+- [Medicare.gov: Medicare costs](https://www.medicare.gov/basics/costs/medicare-costs) — 2026 Part B premium and deductible, Part A deductible.
 - [IRS: U.S.–Spain treaty technical explanation](https://www.irs.gov/pub/irs-trty/spain-te-1990.pdf) — Social Security under Article 20.
-- [Settlr: non-lucrative visa](https://mysettlr.com/guides/non-lucrative-visa-spain/) — income test and insurance requirement (secondary).
-- [How to Spain: convenio especial](https://www.how-to-spain.com/insurance/convenio-especial) — €60 and €157 monthly fees (secondary).
-- [LexTax: U.S. Social Security in Spain](https://lextax.es/the-definitive-guide-how-us-social-security-is-taxed-for-expats-in-spain/) — Spanish tax on residents' benefits (secondary).
-- [Expatica: cost of living in Valencia](https://www.expatica.com/es/cost-of-living/valencia/) — a model built on Numbeo prices as of June 1, 2026 (secondary).
-- [Apartment List](https://www.apartmentlist.com/research/national-rent-data) and [Zumper](https://www.zumper.com/rent-research/national-rent-report) — U.S. one-bedroom medians, November 2026.
+- [How to Spain: convenio especial](https://www.how-to-spain.com/insurance/convenio-especial) — 60 and 157 euro monthly fees, updated October 2026 (secondary).
+- [Apartment List](https://www.apartmentlist.com/research/national-rent-data) — U.S. one-bedroom median, November 2026.
 
-Information checked: December 13, 2026
+Information checked: December 14, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
@@ -176,6 +170,6 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 ## Final Verdict
 
-**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY COSTS**
+**Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY RESIDENCY**
 
-Valencia's everyday costs fit within $2,200, with about $370 to $520 to spare outside the center before health coverage and tax. The harder questions are residency, health coverage, and tax, since the visa income test sits above $2,200. Confirm the consulate's figure and get written insurance quotes before you plan around the rent.
+Valencia's everyday costs fit your budget outside the center, with about $502 to spare before health coverage and tax. The harder question is residency, since the visa income test sits $397 above this income. Confirm the consulate's figure, get written insurance quotes, and price a tax return before you plan around the rent.
