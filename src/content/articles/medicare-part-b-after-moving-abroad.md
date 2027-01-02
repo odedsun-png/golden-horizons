@@ -12,51 +12,54 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
 
-Medicare Part B costs $202.90 a month in 2026 and $209.40 from January 1, 2027, which is about $2,513 a year. For that premium, it generally pays nothing toward a doctor's visit in Mexico City.
+Medicare Part B costs $202.90 a month in 2026 and $209.40 from January 1, 2027, which is about $2,513 a year. For that premium, Medicare generally pays nothing toward a doctor's visit in Mexico City.
 
-So what are you buying? Continued enrollment in the U.S. coverage you'd want if you visit, return, or change your plans. Dropping it can cost you months without coverage and a penalty that lasts as long as you hold Part B.
+So what are you buying? Continued enrollment in the U.S. coverage you would want if you visit, return, or change your plans. Dropping it can leave you waiting for a sign-up window and paying a penalty for as long as you hold Part B.
 
-> **THE SHORT ANSWER:** You can generally keep Part B while living abroad, but it usually won't pay for routine care in Mexico City. Dropping it saves the premium now, but re-enrolling may mean waiting until January 1 to March 31, with coverage starting the month after, plus a lasting late penalty. Ask Social Security exactly when you could re-enroll and whether an exception applies.
+> **THE SHORT ANSWER:** Part B costs $202.90 a month in 2026 and $209.40 in 2027, with a $283 deductible this year and $292 next year. You can keep it while living in Mexico City, but Medicare usually does not pay for care outside the United States. The catch is that if you drop it, you may wait for the January 1 to March 31 sign-up window and then pay 10% more for each year you went without. Ask Social Security exactly when you could re-enroll before you cancel.
 
 ## Retirement Snapshot
 
-**Primary decision:** Whether the cost of keeping Part B is worth it, given your U.S. return plans, other coverage, and tolerance for an enrollment gap.  
-**Best fit for keeping it:** Retirees who may need covered U.S. care, who hold a Medigap or Medicare Advantage plan, or who want flexibility if the move doesn't work out.  
-**Biggest warning:** Returning to the United States does not let you switch canceled Part B back on right away.  
-**Planning-budget lens:** The premium is $202.90 in 2026 and $209.40 in 2027, and yours may be higher based on income. Budget separately for Mexican care and any U.S. cost-sharing.  
-**Healthcare:** You need a plan for local treatment and emergencies in Mexico whether or not you keep Part B.  
+**Primary decision:** Whether keeping Part B is worth the premium, given your U.S. return plans, other coverage, and tolerance for an enrollment gap.  
+**Best fit for keeping it:** Retirees who may need covered U.S. care, who hold a Medigap or Medicare Advantage plan, or who want flexibility if the move does not work out.  
+**Biggest warning:** Canceling Part B does not let you switch it back on whenever you like.  
+**Planning-budget lens:** Your premium may be higher than the standard amount if your income is high. Budget separately for Mexican care and for any U.S. cost-sharing.  
+**Healthcare:** You need a plan for local treatment and emergencies in Mexico whether or not you keep Part B. Named options to call include Hospital Médica Sur and Hospital Ángeles.  
+**Safety:** The State Department lists Mexico at Level 2, "Exercise increased caution," updated May 28, 2026. The advisory sets levels state by state, so read the Mexico City entry on the State Department page before you book.  
 **Residency:** Mexican residence permission and Medicare enrollment are separate systems.  
 
-## What Part B Preserves and What It Doesn't
+## What Part B Preserves and What It Does Not
 
-Part B helps cover doctors' services, outpatient care, and medical equipment. Original Medicare generally doesn't cover care outside the United States, with narrow exceptions, so it isn't a healthcare plan for living in Mexico City. If Part B stays active, it can still pay for covered care when you're in the United States, subject to the deductible and 20% coinsurance.
+Part B helps cover doctors' services, outpatient care, and medical equipment. Medicare says it usually doesn't cover health care while you're traveling outside the United States, with narrow exceptions, so it is not a healthcare plan for living in Mexico City. If Part B stays active, it can still pay for covered care when you are in the United States, after the deductible and 20% coinsurance.
 
-The 2026 deductible is $283, rising to $292 in 2027. You pay the premium every month, even if you get no covered services. [Medicare.gov](https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/what-does-medicare-cost)
+The 2026 deductible is $283, rising to $292 in 2027. You pay the premium every month, even if you get no covered services. Part A's inpatient deductible is $1,736 per benefit period in 2026, per CMS. Medicare drug plans also don't cover prescriptions bought outside the United States, so price your medicines in Mexico before you move.
 
 ## Dropping Part B Affects Your Other Coverage
 
 Part B often holds up other plans. Medicare says you must keep paying your Part B premium to stay in a Medicare Advantage plan or to keep a Medigap policy. Dropping Part B may therefore end those policies too. Tell each plan about your move and ask what happens to your coverage.
 
-Some Medigap policies include emergency coverage when you travel outside the country, so check your own policy's terms before you assume it does or doesn't help.
+Medicare says Medigap policies may cover emergency care when you travel outside the country, so check your own policy's terms before you assume it does or does not help.
 
 ## The Late Penalty and the Gap
 
 If you drop Part B and want it back, you may face two costs:
 
-- **A gap.** Unless you qualify for a Special Enrollment Period, you may have to wait for the General Enrollment Period, January 1 to March 31, and coverage starts the month after you sign up. Someone who needs Part B in September could be uncovered until February.
-- **A penalty.** Without an exception, you pay an extra 10% of the standard premium for each full 12-month period you could have had Part B but didn't. A single year adds about $20.94 a month at the 2027 rate, two years about $41.88, and it lasts as long as you have Part B.
+- **A gap.** Unless you qualify for a Special Enrollment Period, you may have to wait until the General Enrollment Period, January 1 to March 31 each year.
+- **A penalty.** You pay an extra 10% for each year you could have had Part B but did not. On the 2027 premium, that is about $20.94 a month for one year and $41.88 for two, and Medicare says you pay it for as long as you have Part B.
 
-The Special Enrollment Period that avoids the penalty requires that you or your spouse are still working and have health coverage through that job. Living abroad, a Mexican policy, or retiree coverage doesn't establish it. [Medicare.gov](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/ready-to-sign-up-for-part-a-part-b/how-to-drop-part-a-part-b)
+Medicare's example of an exception is still working and having health coverage through that job. Ask Social Security whether anything else you have would count.
 
 ## How to Drop Part B
 
-Don't just stop paying. Contact Social Security, and expect to send a signed written request. Coverage ends at the end of the month after you file, so a request filed April 5 ends May 31. If you change your mind, contact Social Security before that date.
+Do not just stop paying. Contact Social Security, and expect to send a signed written request. Coverage ends at the end of the month after you file, so a request filed April 5 ends May 31. If you change your mind, contact Social Security before that date.
 
-Keep the official notice, and ask when you'd be able to re-enroll.
+Keep the official notice, and ask when you would be able to re-enroll.
 
 ## Planning Care in Mexico City
 
-Build the local plan around your own needs. If you take regular prescriptions, confirm the medicine, how it's prescribed, and the cost. If you see a specialist, identify a provider and ask about availability before you move.
+Build the local plan around your own needs. Mexico News Daily lists seven hospital names for Mexico City, including Hospital Médica Sur, which has a Department of International Medicine, and Hospitales Ángeles. Hospital Ángeles' own services page lists cardiology, oncology, orthopedics and emergency programs in Mexico City. Neither source gives prices or says which U.S. plans they accept, so call and ask.
+
+If you take regular prescriptions, confirm the medicine, how it is prescribed, and the cost. If you see a specialist, identify a provider and ask about availability before you move.
 
 For private insurance, get a quote for your age, history, and address, and check:
 
@@ -66,9 +69,7 @@ For private insurance, get a quote for your age, history, and address, and check
 - Emergency treatment and evacuation terms.
 - Renewal conditions.
 
-For self-pay care, request written estimates and ask what payment is required before treatment. A consultation price doesn't tell you what an admission or emergency costs.
-
-![Mexico City street scene](https://images.unsplash.com/photo-1508963493744-76fce69379c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080)
+For self-pay care, request written estimates and ask what payment is required before treatment. A consultation price does not tell you what an admission or emergency costs.
 
 ## Practical Comparison
 
@@ -82,38 +83,51 @@ Compare the premium with your expected U.S. visits and supplemental coverage.
 ### Dropping Part B
 
 **What the evidence says:**  
-You stop paying the premium after the confirmed end date, but may face a gap, a penalty, and the loss of plans that require Part B.  
+You stop paying the premium after the end date, but may face a gap, a 10% per year penalty, and the loss of plans that require Part B.  
 **What to check next:**  
-Ask Social Security when coverage ends and how you'd re-enroll.
+Ask Social Security when coverage ends and how you would re-enroll.
 
 ### Relying on Mexican insurance
 
 **What the evidence says:**  
-A local policy covers different needs and doesn't protect you from the late penalty.  
+A local policy covers different needs from Medicare, and Medicare's stated penalty exception is a job-based plan.  
 **What to check next:**  
 Get written policy terms, and ask Social Security about your Medicare rights separately.
 
 ### Medigap and Medicare Advantage
 
 **What the evidence says:**  
-Both require you to keep paying Part B, and some Medigap policies include limited travel coverage.  
+Both require you to keep paying Part B, and Medicare says some Medigap policies may cover emergency care abroad.  
 **What to check next:**  
 Ask each insurer what your move does to eligibility, service area, and premiums.
 
 ## The Trade-Off
 
-Keeping Part B preserves flexibility. You avoid a gap and a penalty, and you keep plans that depend on it. You also keep paying $2,513 a year for coverage you may rarely use, and you still need a separate plan in Mexico.
+Keeping Part B preserves flexibility. Dropping it saves about $2,513 a year at the 2027 rate and puts the cost in the future.
 
-Dropping it saves that money now and puts the cost in the future. If you later need Part B and can't re-enroll right away, the saving can disappear quickly.
+**What you may gain:**
+
+- No gap in Part B if you return to the United States.
+- No late penalty from dropping and re-enrolling.
+- Your Medigap or Medicare Advantage plan stays in place.
+
+**What you may give up:**
+
+- About $2,513 a year for coverage you may rarely use.
+- Money you would still need for a separate plan in Mexico.
+
+If you later need Part B and cannot re-enroll right away, the saving from dropping it can disappear quickly.
+
+![Mexico City street scene](https://images.unsplash.com/photo-1508963493744-76fce69379c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
 1. List your coverage: Parts A and B, any Medicare Advantage, Part D, or Medigap plan, and any employer or international coverage.
-2. Find your actual premium on your latest notice, and check whether it's deducted from your Social Security payment so you don't count it twice.
+2. Find your actual premium on your latest notice, and check whether it is deducted from your Social Security payment so you do not count it twice.
 3. Ask Social Security, in writing if possible, when coverage would end, how and when you could re-enroll, and whether a penalty would apply.
 4. Ask your Medigap or Medicare Advantage insurer what dropping Part B would do to your plan.
-5. Contact Mexico City providers and insurers about your prescriptions, ongoing care, emergencies, exclusions, and payment terms.
-6. Write down your decision, what remains uncertain, and when you'll review it.
+5. Contact Hospital Médica Sur and Hospital Ángeles about your prescriptions, ongoing care, emergencies, and payment terms before treatment.
+6. Read the Mexico City entry on the State Department advisory the day you book, then write down your decision and when you will review it.
 
 ![Mexico City daily life](https://images.unsplash.com/photo-1508963493744-76fce69379c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080)
 
@@ -121,37 +135,41 @@ Dropping it saves that money now and puts the cost in the future. If you later n
 
 ### Can I keep Medicare Part B if I move to Mexico City?
 
-Generally, yes. It usually won't pay for routine Mexican care, but continued enrollment can matter for covered U.S. care. ([Medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.))
+Generally yes, and you keep paying the $202.90 monthly premium. Medicare usually doesn't cover care outside the United States, so Part B mainly matters for covered U.S. care. ([medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.))
 
-### What is the Part B premium?
+### What are the 2026 Part B premium and deductible?
 
-The standard premium is $202.90 a month in 2026 and $209.40 in 2027, or higher depending on your income. ([Medicare.gov](https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/what-does-medicare-cost))
+The standard Part B premium is $202.90 a month and the deductible is $283 in 2026. Part A's inpatient deductible is $1,736 per benefit period. ([cms.gov](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles))
 
-### Can I drop Part B and restart when I return?
+### Which hospitals in Mexico City should I call about care?
 
-Not necessarily. Without an applicable Special Enrollment Period, you may have to wait for January 1 to March 31, and coverage starts the month after you sign up. ([Medicare.gov](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/ready-to-sign-up-for-part-a-part-b/how-to-drop-part-a-part-b))
+Mexico News Daily names seven Mexico City hospitals or systems, including Hospital Médica Sur, which has a Department of International Medicine. It gives no prices, so request written quotes from at least 2. ([mexiconewsdaily.com](https://mexiconewsdaily.com/lifestyle/best-hospitals-in-mexico-city))
 
-### Does Mexican insurance protect me from the Part B penalty?
+### Is Mexico safe enough to live in as a retiree?
 
-No. The exception requires that you or your spouse is still working and has health coverage through that job. ([Medicare.gov](https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/what-does-medicare-cost))
+The State Department rates Mexico Level 2, "Exercise increased caution," updated May 28, 2026, and sets some levels state by state. Check the Mexico City entry before you book. ([travel.state.gov](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html))
 
-### Will dropping Part B affect my Medigap or Medicare Advantage plan?
+### Will Hospital Ángeles take my U.S. coverage?
 
-Probably. Medicare says you must keep paying the Part B premium to stay in a Medicare Advantage plan or keep a Medigap policy, so ask your insurer first. ([Medicare.gov](https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/what-does-medicare-cost))
+Ask before treatment. Its services page lists many services in Mexico City but does not say which U.S. plans it accepts, and Medicare generally doesn't pay abroad, so get 1 written payment policy first. ([en.hospitalangeles.com](https://en.hospitalangeles.com/servicios))
 
 ## Check Today's Information Before You Decide
 
 - [Medicare: What does Medicare cost?](https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/what-does-medicare-cost)
 - [Medicare: How to drop Part A and Part B](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/ready-to-sign-up-for-part-a-part-b/how-to-drop-part-a-part-b)
-- [Medicare: Coverage outside the United States](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
+- [State Department: Mexico travel advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html)
 
 ## Sources & Verification
 
-- [Medicare.gov, What does Medicare cost?](https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/what-does-medicare-cost) — the 2026 and 2027 premiums and deductibles, the penalty rule, and the Part B requirement for Medigap and Medicare Advantage.
+- [Medicare.gov, What does Medicare cost?](https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/what-does-medicare-cost) — 2026 and 2027 premiums and deductibles, the penalty rule, and the Part B requirement for Medigap and Medicare Advantage.
 - [Medicare.gov, How to drop Part A and Part B](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/ready-to-sign-up-for-part-a-part-b/how-to-drop-part-a-part-b) — the written request, the end date, and the General Enrollment Period.
-- [Medicare.gov, Coverage outside the United States](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — the limits on foreign coverage.
+- [Medicare.gov, Coverage outside the United States](https://www.medicare.gov/coverage/travel-outside-the-u.s.) — the limits on foreign coverage, Medigap emergency coverage, and prescriptions.
+- [CMS, 2026 Medicare Parts A and B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles) — $202.90, $283 and $1,736.
+- [U.S. State Department, Mexico travel advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html) — Level 2, updated May 28, 2026, per the department's advisory data feed.
+- [Mexico News Daily, best hospitals in Mexico City](https://mexiconewsdaily.com/lifestyle/best-hospitals-in-mexico-city) — hospital names and Médica Sur's international department.
+- [Hospital Ángeles, services](https://en.hospitalangeles.com/servicios) — services listed in Mexico City.
 
-Information checked: December 28, 2026
+Information checked: December 29, 2026
 
 ## Related Golden Horizons Guides
 
