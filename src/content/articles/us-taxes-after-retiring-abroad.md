@@ -4,7 +4,7 @@ category: Finance
 slug: us-taxes-after-retiring-abroad
 date: 2026-12-13
 image: "https://images.unsplash.com/photo-1771478752039-2f80ba167fcd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxzdW5ueSUyMHJldGlyZW1lbnQlMjBsaWZlc3R5bGV8ZW58MHwwfHx8MTc5NzIwNDUwOHww&ixlib=rb-4.1.0&q=80&w=1080"
-description: "Moving abroad doesn't end U.S. tax filing. See the IRS thresholds, how Social Security counts, FBAR and Form 8938 rules, and the extension dates."
+description: "Moving abroad doesn't end U.S. filing. A single filer 65+ must file at $17,750 of 2025 gross income, and FBAR starts at $10,000 in foreign accounts."
 featured: false
 ---
 
@@ -12,7 +12,7 @@ featured: false
 
 **Golden Horizons Status:** 🟢 STRONG FIT TO TEST
 
-> **THE SHORT ANSWER:** Generally, yes. U.S. citizens and residents abroad file the same way as those at home, based on gross income, filing status, and age. For 2025 returns, a single filer aged 65 or older must file at $17,750 of gross income. A retiree living only on Social Security often owes nothing, but foreign-account reports can still apply.
+> **THE SHORT ANSWER:** Generally, yes. For 2025 returns, a single filer aged 65 or older must file at $17,750 of gross income, the same bar as at home, and you must file an FBAR if foreign accounts top $10,000 combined at any time. Form 8938 adds a $200,000 year-end bar for a single filer living abroad. The catch: the Social Security you receive often doesn't count toward gross income, so a retiree on benefits alone may owe nothing, yet the foreign-account reports apply even when no return is due.
 
 ## Retirement Snapshot
 
@@ -32,13 +32,13 @@ The IRS says a U.S. citizen or resident living outside the United States general
 - **Married filing jointly, both 65 or older:** $34,700.
 - **Married filing separately:** $5.
 
-Those are the 2025 figures. For 2026, the standard deduction is $16,100 for single filers, plus $2,050 for age 65 or older, so the single 65-and-older threshold is about $18,150. Published summaries of the IRS adjustments give those figures, so confirm them in the 2026 Publication 501 when it appears.
+Those are the 2025 figures in Publication 501. For 2026, the IRS sets the standard deduction at $16,100 for single filers (Rev. Proc. 2025-32), plus $2,050 at 65 or older, or $18,150. Expect the single 65-and-older filing bar to follow that figure, and confirm it in the 2026 Publication 501 when it appears.
 
-Gross income includes income from sources outside the United States, but it counts Social Security only when part of it is taxable.
+Gross income includes income from worldwide sources, and it includes income you exclude as foreign earned income. It counts Social Security only when part of it is taxable.
 
 ## Does Social Security Make You File?
 
-Part of your Social Security is taxable only if one-half of your benefits plus your other income exceeds a base amount: $25,000 for single filers and $32,000 for joint filers. Publication 915 has the worksheet, and up to 50% of benefits can be taxable at lower totals and up to 85% above $34,000 ($44,000 joint). These illustrative examples use a single filer aged 65 or older with 2025 figures:
+Part of your Social Security is taxable only if one-half of your benefits plus your other income exceeds a base amount: $25,000 for single filers and $32,000 for joint filers. Publication 915 has the worksheet. Up to 50% of benefits can be taxable above those amounts, and up to 85% above $34,000 ($44,000 joint). These illustrative examples use a single filer aged 65 or older with 2025 figures:
 
 - **$21,600 a year of Social Security only.** One-half of benefits is $10,800, well under $25,000, so none of it is taxable and gross income is zero. No return is required.
 - **Add $10,000 of interest.** Combined income is $20,800, still under the base amount, and gross income is $10,000, under $17,750. No return is required.
@@ -46,11 +46,11 @@ Part of your Social Security is taxable only if one-half of your benefits plus y
 
 The third filer still may owe nothing. The 2025 standard deduction for a single filer aged 65 or older is $17,750, and the enhanced deduction for seniors adds $6,000 for 2025 through 2028. That deduction phases out above $75,000 of modified adjusted gross income ($150,000 if married filing jointly). Together they total $23,750, which exceeds $22,900, so taxable income is zero. Filing and owing are different questions.
 
-**Treaties.** Foreign pensions and other income can change the picture, and a treaty may help. For example, the U.S.–Mexico treaty says Social Security benefits paid by one country to a resident of the other, or to a U.S. citizen, are taxable only in the paying country. The U.S. generally still taxes its citizens, so ask a cross-border preparer how your country's treaty applies.
+**Treaties.** Foreign pensions and other income can change the picture, and a treaty may help. For example, Article 19 of the U.S.–Mexico treaty says Social Security benefits paid by one country to a resident of the other, or to a U.S. citizen, are taxable only in the paying country. For a U.S. retiree in Mexico, that means Mexico doesn't tax the benefit. Treaties differ and generally let the U.S. tax its own citizens, so ask a cross-border preparer how your country's treaty applies.
 
 ## Earned Income Exclusion and Foreign Taxes
 
-**The foreign earned income exclusion** covers qualifying earned income. It isn't a retirement exemption: the IRS instructions for Form 2555 say foreign earned income doesn't include pensions, annuities, or Social Security.
+**The foreign earned income exclusion** covers qualifying earned income from work. It isn't a retirement exemption: the IRS instructions for Form 2555 say foreign earned income doesn't include pensions, annuities, or Social Security.
 
 **Foreign taxes.** If you pay foreign income tax on income that is also subject to U.S. tax, you may be able to take a credit on Form 1116 or an itemized deduction. The credit isn't allowed for income you exclude, and the amount depends on the tax and the limits. Paying tax abroad doesn't automatically erase a U.S. bill.
 
@@ -63,11 +63,11 @@ The third filer still may owe nothing. The 2025 standard deduction for a single 
 - **Single or filing separately:** More than $200,000 on the last day of the year, or more than $300,000 at any time during the year.
 - **Married filing jointly:** More than $400,000 at year-end, or more than $600,000 at any time.
 
-The form attaches to your return, and missing it extends the statute of limitations. The IRS also says Form 3520 can apply to certain foreign trusts and gifts.
+The form attaches to your return. The IRS lists penalties for failing to file it, and missing it extends the statute of limitations. The IRS also says Form 3520 can apply to certain foreign trusts, which can include a foreign pension plan, and to gifts above $100,000 from a nonresident alien.
 
 ## Deadlines and Extensions
 
-A taxpayer living outside the U.S. with a main place of business outside the U.S. gets an automatic two-month extension to file and pay, to June 15 for calendar-year filers. Interest still runs from April 15, so extra time to file isn't extra time to pay. You can request four more months, to October 15, for a six-month total. Check the instructions for your tax year before relying on a date.
+If your tax home and abode are both outside the U.S. on April 15, you get an automatic two-month extension to file, to June 15 for calendar-year filers. Interest still runs from April 15 on any tax due. You can request four more months with Form 4868, to October 15 for a six-month total, and that extra time isn't time to pay. Check the instructions for your tax year before relying on a date.
 
 ## If You Haven't Filed
 
@@ -128,55 +128,53 @@ List every foreign account with its owner, signature authority, and highest bala
 
 ### Do U.S. citizens still have tax obligations after moving abroad?
 
-Generally, yes. U.S. citizens and residents abroad file the same way as those at home, based on income, filing status, and age. [IRS: filing requirements abroad](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad-filing-requirements)
+Yes. For 2025, a single filer aged 65 or older must file a return at $17,750 of worldwide gross income, the same bar as at home. ([irs.gov](https://www.irs.gov/publications/p501))
 
-### At what income must I file?
+### Is Social Security taxable if I live abroad?
 
-For tax year 2025, a single filer must file at $15,750 of gross income, or $17,750 at age 65 or older. [IRS Publication 501](https://www.irs.gov/publications/p501)
-
-### Does the foreign earned income exclusion cover Social Security or a pension?
-
-No. The IRS instructions for Form 2555 say foreign earned income doesn't include pension, annuity, or Social Security income. [IRS Instructions for Form 2555](https://www.irs.gov/instructions/i2555)
+It can be. Up to 50% of benefits become taxable once your income plus half your benefits passes $25,000 single or $32,000 joint, and up to 85% above $34,000 or $44,000. ([congress.gov](https://www.congress.gov/crs_external_products/RL/PDF/RL32552/RL32552.45.pdf))
 
 ### Is an FBAR the same as filing a tax return?
 
-No. FBAR is a separate report to FinCEN, required when foreign accounts exceed $10,000 combined at any time during the year. [FinCEN](https://www.fincen.gov/report-foreign-bank-and-financial-accounts)
+No. The FBAR is a separate report to FinCEN, required when your foreign accounts exceed $10,000 combined at any time during the year. ([fincen.gov](https://www.fincen.gov/report-foreign-bank-and-financial-accounts))
 
 ### Do I also report foreign assets on Form 8938?
 
-If you must file a return, live abroad, and your specified foreign assets exceed $200,000 at year-end or $300,000 at any time if you're single, yes. [IRS: FATCA reporting](https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers)
+If you must file a return and live abroad, yes, once specified foreign assets pass $200,000 at year-end or $300,000 at any time as a single filer. ([law.cornell.edu](https://www.law.cornell.edu/cfr/text/26/1.6038D-2))
+
+### Do I still pay Medicare Part B while living abroad?
+
+If you keep Part B, you still pay the 2026 standard premium of $202.90 a month, and Medicare usually doesn't cover care outside the U.S. ([cms.gov](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles))
 
 ## Check Today's Information Before You Decide
 
-- [IRS Publication 54](https://www.irs.gov/publications/p54)
-- [IRS Publication 501](https://www.irs.gov/publications/p501)
-- [IRS Publication 915](https://www.irs.gov/publications/p915)
-- [FinCEN: Report of Foreign Bank and Financial Accounts](https://www.fincen.gov/report-foreign-bank-and-financial-accounts)
+- [IRS: Instructions for Form 2555](https://www.irs.gov/instructions/i2555)
 - [IRS: Foreign Tax Credit](https://www.irs.gov/individuals/international-taxpayers/foreign-tax-credit)
+- [IRS: enhanced deduction for seniors](https://www.irs.gov/newsroom/check-your-eligibility-for-the-new-enhanced-deduction-for-seniors)
+- [IRS: Streamlined filing compliance procedures](https://www.irs.gov/individuals/international-taxpayers/streamlined-filing-compliance-procedures)
+- [IRS: Rev. Proc. 2025-32 (2026 inflation adjustments)](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf)
+- [IRS: U.S.–Mexico income tax convention](https://www.irs.gov/pub/irs-trty/mexico.pdf)
+- [Medicare.gov: travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.)
 
 ## Sources & Verification
 
-- [IRS: U.S. citizens and residents abroad, filing requirements](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad-filing-requirements) — filing rules and Form 8938.
-- [IRS Publication 501 (2025)](https://www.irs.gov/publications/p501) — 2025 gross-income filing thresholds and standard deduction.
-- [IRS Publication 915 (2026)](https://www.irs.gov/publications/p915) — the taxable Social Security worksheet and base amounts.
-- [IRS Publication 54 (12/2025)](https://www.irs.gov/publications/p54) — automatic extensions and the FBAR deadline.
-- [IRS: Social Security income](https://www.irs.gov/faqs/social-security-income) — the $25,000 and $32,000 base amounts.
-- [IRS: enhanced deduction for seniors](https://www.irs.gov/newsroom/check-your-eligibility-for-the-new-enhanced-deduction-for-seniors) — the $6,000 deduction and phase-outs.
-- [IRS: Summary of FATCA reporting](https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers) — Form 8938 thresholds and streamlined procedures.
+- [IRS: U.S. citizens and residents abroad, filing requirements](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad-filing-requirements) — worldwide gross income, FBAR and Form 3520 basics (page updated September 28, 2026).
+- [IRS Publication 501 (2025)](https://www.irs.gov/publications/p501) — 2025 gross-income filing thresholds and standard deductions.
+- [IRS Publication 54](https://www.irs.gov/publications/p54) — the two-month and six-month extensions and the FBAR deadline.
+- [IRS Publication 915 (2026)](https://www.irs.gov/publications/p915) — the taxable Social Security worksheet and the $34,000 and $44,000 tiers.
+- [IRS: Summary of FATCA reporting](https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers) — Form 8938 thresholds, penalties, and the 330-day abroad test.
 - [FinCEN: FBAR](https://www.fincen.gov/report-foreign-bank-and-financial-accounts) — the $10,000 aggregate threshold.
-- [IRS: Instructions for Form 2555](https://www.irs.gov/instructions/i2555) — the foreign earned income definition.
-- [IRS: Foreign Tax Credit](https://www.irs.gov/individuals/international-taxpayers/foreign-tax-credit) — credit and deduction rules.
-- [IRS: U.S.–Mexico income tax convention](https://www.irs.gov/pub/irs-trty/mexico.pdf) — Article 19 on Social Security.
-- [20SomethingFinance: standard deduction amounts](https://20somethingfinance.com/standard-deduction/) — 2026 standard deduction (secondary).
+- [Congressional Research Service: Taxation of Social Security benefits](https://www.congress.gov/crs_external_products/RL/PDF/RL32552/RL32552.45.pdf) — the $25,000 and $32,000 base amounts (report updated June 12, 2020).
+- [CMS: 2026 Medicare Parts A and B premiums and deductibles](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles) — Part B premium $202.90 and deductible $283 for 2026.
 
-Information checked: December 13, 2026
+Information checked: December 14, 2026
 
 ## Related Golden Horizons Guides
 
-- [Healthcare Abroad for American Retirees](https://golden-horizons.org/healthcare-abroad-for-american-retirees)
-- [Retiring Abroad Checklist for Americans](https://golden-horizons.org/retiring-abroad-checklist-for-americans)
-- [Visa Rules for Americans Retiring Abroad](https://golden-horizons.org/visa-rules-for-americans-retiring-abroad)
-- [Taxes for Americans Retiring Overseas](https://golden-horizons.org/taxes-for-americans-retiring-overseas)
+- [Healthcare Abroad for American Retirees](/healthcare-abroad-for-american-retirees)
+- [Retiring Abroad Checklist for Americans](/retiring-abroad-checklist-for-americans)
+- [Visa Rules for Americans Retiring Abroad](/visa-rules-for-americans-retiring-abroad)
+- [Taxes for Americans Retiring Overseas](/taxes-for-americans-retiring-overseas)
 
 ## About Golden Horizons
 
