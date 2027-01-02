@@ -4,7 +4,7 @@ category: Healthcare
 slug: physical-therapy-cost-mexico-portugal-colombia
 date: 2026-12-28
 image: https://images.unsplash.com/photo-1668844524956-3f11b984bfbf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwyfHxNZXhpY28lMjBjb2FzdHxlbnwwfDB8fHwxNzk4NDY2Nzg0fDA&ixlib=rb-4.1.0&q=80&w=1080
-description: "Published physical therapy price examples from providers in Mexico City, Lisbon, and Bogotá, with key coverage and comparison limits."
+description: "A physical therapy session costs about $28 in Mexico City, $53 in Lisbon and $12–$25 in Bogotá at three published clinic prices. Here is the catch."
 featured: false
 ---
 
@@ -12,110 +12,117 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY HEALTHCARE
 
-A physical therapy price can look reassuringly simple—until you ask what the appointment actually includes. Is it an hour of hands-on treatment? Does the first visit include an assessment? Is there a separate charge for specialist care, imaging, or follow-up?
+A physical therapy price looks simple until you ask what the appointment includes. Is it an hour of hands-on treatment? Does the first visit include an assessment? Is follow-up billed separately?
 
-That is the useful lesson in these published listings from Mexico City, Lisbon, and Bogotá. CFMAM in Mexico City lists MXN 550 for physiotherapy or physical habilitation. Lisboa Physio lists €50 for a 60-minute session, about **$53.45** using a dated European Central Bank reference rate. In Bogotá, Clínica Eusalud lists COP 42,000 for an individual session including an initial assessment, while another provider lists COP 85,000. The services are not described in the same way—and that difference matters more than a tempting headline number.
+The published clinic prices below answer part of that. They are clinic listings, not national averages.
 
-> **THE SHORT ANSWER:** Published provider examples include MXN 550 at CFMAM in Mexico City, €50 for a 60-minute session at Lisboa Physio, and COP 42,000 to COP 85,000 at two Bogotá providers. The available listings do not describe equivalent services, and a qualifying official COP-to-USD reference was not available for Bogotá. These are clinic examples, not national averages or coverage guarantees.
+> **THE SHORT ANSWER:** A one-hour session costs about $28 at CFMAM in Mexico City, $53 at Lisboa Physio in Lisbon, and $12 to $25 at two Bogotá clinics. A U.S. hospital study put median commercial rates for a physical therapy evaluation at $151 to $215. The catch: Original Medicare does not pay for this care abroad, and the clinics do not list the same services, so the prices are not a ranking.
 
 ## Retirement Snapshot
 
-**Primary decision:** Whether a published clinic price is a useful starting point for arranging self-pay physical therapy abroad.  
-**Best fit:** Retirees willing to request written, like-for-like quotes before booking care.  
-**Biggest warning:** Session length, initial assessment, follow-up charges, insurance reimbursement, and public-system eligibility are not consistently established across these examples.  
-**Healthcare:** The published listings are self-pay provider prices, not proof that Medicare, a U.S. insurer, or a local public program will pay.  
-**Safety:** Check the current U.S. State Department advisory and location-specific guidance before travel; country conditions can vary by region.  
+**Primary decision:**
+Whether a published clinic price is a useful starting point for self-pay physical therapy abroad.
 
-## Published Session Prices by City, With Provider and Service-Inclusion Caveats
+**Best fit:**
+A retiree who will ask for a written, like-for-like quote before booking each clinic.
 
-The question is not really, “Which country is cheapest?” It is, “What am I getting for this particular appointment?” The published examples give you a starting point, but not a winner’s podium.
+**Biggest warning:**
+Medicare usually does not cover health care outside the U.S. If you have Part B, you pay a $283 deductible in 2026, then 20% of the Medicare-approved amount at home, with no yearly visit cap. Care at home may cost you less than cash abroad.
 
-In Lisbon, Lisboa Physio lists a 60-minute session for €50, approximately **$53.45** using the European Central Bank’s December 22, 2026 reference rate. The clinic also says it has no agreements or conventions. That makes Lisbon the clearest example here on appointment length, though you should still ask whether the rate applies to an initial visit and whether the clinic can provide paperwork your insurer may require.
+**Healthcare:**
+These are self-pay prices at private clinics. None of the three clinics says it bills Medicare or a U.S. insurer.
 
-Mexico City’s CFMAM publishes a price of MXN 550 for physiotherapy or physical habilitation. What is not clear from the listing is just as important: session length, whether an initial assessment is included, and whether other charges could arise around the visit. Treat it as a reason to call for a written quote, not as a standard Mexico City rate.
+**Safety:**
+The U.S. State Department rates Portugal Level 1 (December 2025), Mexico Level 2 (May 2026) and Colombia Level 3 (March 2026).
 
-Bogotá shows how much prices can vary even within one city. Clínica Eusalud publishes an individual physiotherapy offering at COP 42,000 that includes an initial assessment, along with a separate ten-session package at COP 350,000. Deportólogo Bogotá publishes a session price of COP 85,000. Neither listing represents a citywide rate, and the available material does not support a qualifying official U.S.-dollar conversion for the Colombian examples.
+## Published Physical Therapy Prices in Mexico City, Lisbon and Bogotá
 
-The useful comparison is in the details: one Bogotá clinic includes an initial assessment, while the Lisbon clinic clearly states a 60-minute duration. Those are the details that help you compare appointments honestly.
+These prices come from each clinic's own website, read on December 29, 2026. All figures are in U.S. dollars. They use the European Central Bank reference rate of December 28 for the euro and peso, and Colombia's official exchange rate (TRM) of December 29. Your bank or card rate will differ.
 
-## What Each Listed Price Does—and Does Not—Tell Retirees About Payment and Coverage
+### Mexico City: about $28 for one hour
 
-A posted rate may help you begin the conversation. It cannot answer the larger question of what a course of rehabilitation will cost—or who will pay for it.
+CFMAM, in the Coyoacán Centro area, lists its physical therapy and rehabilitation service at 550 Mexican pesos for 1 hour, or about $28. The page does not say whether an initial assessment is included. Ask before you book.
 
-These listings do not establish whether visitors or residents can use a public healthcare system, whether private insurance reimburses an appointment, or whether planned physical therapy abroad is payable by Medicare. They also do not cover the full path of care. Imaging, specialist consultations, orthotic supplies, invasive procedures, prescriptions, transportation, and additional follow-up may all sit outside a single therapy-session listing.
+### Lisbon: about $53 for 60 minutes
 
-Clínica Eusalud makes that distinction especially clear. Its described physiotherapy offering excludes orthopedic specialist consultations, diagnostic studies, orthotic supplies, and invasive procedures. If you are planning more than one appointment, those boundaries deserve attention before you commit.
+Lisboa Physio lists a 60-minute session at a 50-euro price, or about $53. The clinic states it has no insurance agreements or conventions, so you pay yourself and file any claim on your own.
 
-For Lisbon’s listed price, the ECB’s December 22 reference rate was €1 to $1.0690. That is a useful planning marker, not the rate your bank or card will necessarily provide. Banco de México also publishes official reference observations, but CFMAM’s listing date and service details remain unclear. For Bogotá, keep the provider’s quote in its original terms until you have both a current written price and an appropriate dated exchange reference.
+### Bogotá: $12 to $25 a session, and $103 for ten
 
-### Before You Arrange Care, Check the Practical Details
+Clínica Eusalud lists an individual session including the initial assessment at a 42,000-peso price, about $12. Its ten-session rehabilitation package is a 350,000-peso price, about $103. Deportólogo Bogotá lists a session at an 85,000-peso price, about $25, with no session length stated.
 
-Before you make an appointment, review the current U.S. State Department advisory for the country you plan to visit. Mexico and Colombia have regional differences in conditions and restrictions; Portugal’s guidance also calls attention to petty theft in crowded tourist areas and public transportation.
+The Eusalud price covers assessment, treatment and follow-up. It excludes specialist consultations such as orthopedics, X-rays and ultrasounds, braces and splints, and invasive procedures. Its sites include the Clínica Materno Infantil in Chapinero and the Clínica de Traumatología y Ortopedia in Mandalay.
 
-Then ask the clinic how it works with self-pay visitors. Find out what identification or medical records it needs, whether it can provide an itemized receipt, and whether the therapist can describe the appointment in writing. A short stay is not the same as resident healthcare eligibility.
+## What These Prices Mean If You Have Medicare
+
+Original Medicare generally pays nothing for physical therapy you buy abroad. Medicare.gov says it usually does not cover health care outside the U.S., with narrow exceptions for some hospital stays.
+
+At home, Part B covers medically necessary outpatient therapy. In 2026 you pay the $283 Part B deductible, then 20% of the Medicare-approved amount, and there is no yearly dollar cap on what Medicare pays for therapy. Your Part B premium is $202.90 a month in 2026 whether or not you use it.
+
+For comparison, a Yale study of 1,666 U.S. hospitals found median commercial rates for physical therapy evaluations of $151 to $215. Cash prices at private clinics abroad are lower. But a retiree with Part B and a Medigap plan may pay less at home than the sticker price suggests, so run your own numbers.
+
+## Safety and Advisory Check by Country
+
+**Portugal:** Level 1, "Exercise normal precautions," issued December 22, 2025. The advisory points to petty theft in crowded tourist areas and on public transportation.
+
+**Mexico:** Level 2, "Exercise increased caution," issued May 2026. Conditions vary by state, so read the state-by-state section for the state where you will stay.
+
+**Colombia:** Level 3, "Reconsider travel," issued March 30, 2026. The Do Not Travel list covers Arauca, Cauca, Valle del Cauca and Norte de Santander, plus the Venezuelan border region. Bogotá is not on that list.
 
 ## Practical Comparison
 
-### Mexico City: Start With the Appointment Details
+### Mexico City: One Hour, Assessment Unclear
 
-**What the evidence says:**  
-CFMAM lists MXN 550 for physiotherapy or physical habilitation, but the available listing does not establish appointment length, assessment inclusion, or all follow-up charges.
+**What the evidence says:**
+CFMAM lists 550 Mexican pesos, about $28, for 1 hour. The page does not say whether assessment is included.
 
-**What to check next:**  
-Request a current written quote that states session duration, initial evaluation, and separate fees.
+**What to check next:**
+Call CFMAM and ask for a written quote that states assessment, treatment and any separate fees.
 
-### Lisbon: The Clearest Time-Based Listing
+### Lisbon: The Clearest Self-Pay Listing
 
-**What the evidence says:**  
-Lisboa Physio lists a 60-minute session at €50, approximately $53.45 using the December 22, 2026 ECB reference rate. The clinic says it has no agreements or conventions.
+**What the evidence says:**
+Lisboa Physio lists a 50-euro price, about $53, for 60 minutes. It has no insurance conventions.
 
-**What to check next:**  
-Confirm whether the listed rate applies to an initial visit and whether the clinic can issue documentation for an insurance claim.
+**What to check next:**
+Ask whether the rate covers a first visit and whether the clinic issues a receipt your insurer will accept.
 
-### Bogotá: One City, Different Provider Prices
+### Bogotá: Two Clinics, Two Prices
 
-**What the evidence says:**  
-Clínica Eusalud lists COP 42,000 for an individual session including an initial assessment, while Deportólogo Bogotá lists COP 85,000 for a session. Service details for the latter listing are not fully established.
+**What the evidence says:**
+Clínica Eusalud includes the assessment in its price, and Deportólogo Bogotá states no session length.
 
-**What to check next:**  
-Ask both providers for dated written quotes that separate assessment, treatment, and package charges.
+**What to check next:**
+Ask both for a dated written quote that separates assessment, treatment and package fees.
 
-### Currency: Keep the Quote in Its Own Terms
+### Medicare: What You Pay at Home
 
-**What the evidence says:**  
-Verified official reference observations are available for the euro and Mexican peso, but a qualifying official COP-to-USD observation was not available for this comparison.
+**What the evidence says:**
+Part B outpatient therapy costs the $283 deductible, then 20% of the approved amount. Abroad, Medicare usually pays nothing.
 
-**What to check next:**  
-Keep each provider’s current quote in its quoted currency and use a dated official reference rate only after confirming the appointment details.
-
-### Coverage: The Question a Price Page Cannot Answer
-
-**What the evidence says:**  
-These are provider listings, not determinations of Medicare, private-insurance, visitor, resident, or public-system coverage.
-
-**What to check next:**  
-Check your exact Medicare or insurance terms and ask the clinic what documentation it can provide before arranging planned care.
+**What to check next:**
+Ask your Medigap or Advantage plan what a home therapy course would cost you out of pocket.
 
 ## The Trade-Off
 
 **What you may gain:**
-- A few concrete published self-pay examples to use when requesting comparable quotes.
-- Clearer service clues in selected listings, including a 60-minute Lisbon session and a Bogotá offering that includes an initial assessment.
+- Self-pay session prices from about $12 to $53, against U.S. hospital median commercial evaluation rates of $151 to $215.
+- Clear service details on some listings: 60 minutes in Mexico City and Lisbon, and an included assessment in Bogotá.
 
 **What you may give up:**
-- A reliable national price comparison; these listings do not establish typical countrywide rates.
-- Certainty about identical treatment content, coverage, Medicare payment, or total rehabilitation costs.
+- Medicare payment, since Original Medicare usually does not cover care abroad.
+- A like-for-like comparison, because the three clinics describe different services.
 
 ![Mexico, Portugal and Colombia daily life](https://images.unsplash.com/photo-1785516058937-b8e60d032ddd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwxfHxNZXhpY28lMjBQb3J0dWdhbCUyMENvbG9tYmlhfGVufDB8MHx8fDE3OTg0NjY3ODV8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 ## The Golden Horizons 30-Day Test
 
-1. Contact CFMAM in Mexico City for a current written quote that states the appointment length, whether an initial evaluation is included, and any separate charges.
-2. Ask Lisboa Physio whether its listed 60-minute rate applies to an initial appointment and whether it can provide paperwork for an insurer reimbursement request.
-3. Ask Clínica Eusalud whether its COP 42,000 individual-session offering and COP 350,000 ten-session package remain current, and request a description of what each includes.
-4. Request a dated quote from Deportólogo Bogotá that confirms session length and whether assessment is billed separately.
-5. Record each quote in the provider’s quoted currency and note the date. If you convert funds, distinguish an official reference rate from the bank or card rate you will actually receive.
-6. Review the current U.S. State Department advisory and applicable entry rules before travel, then confirm directly with the clinic how it handles visiting patients.
+1. Call CFMAM in Mexico City and ask for a written quote for a 1-hour session. Compare it with the $28 listing.
+2. Email Lisboa Physio and ask whether its $53 rate applies to a first visit, and whether it issues receipts for insurance claims.
+3. Ask Clínica Eusalud whether its single session and the $103 ten-session package are still current, and what each includes.
+4. Request a dated quote from Deportólogo Bogotá that states session length and whether assessment costs extra.
+5. Ask your Medigap or Medicare Advantage plan what outpatient therapy would cost you at home after the $283 deductible, and write it next to the foreign quotes.
+6. Save each quote with its date, then check the State Department advisory for your destination before you book travel.
 
 ![Mexico, Portugal and Colombia street scene](https://images.unsplash.com/photo-1785294476332-642cbb69e90d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDQ1NTl8MHwxfHNlYXJjaHwzfHxjb2FzdHxlbnwwfDB8fHwxNzk4NDY2Nzg1fDA&ixlib=rb-4.1.0&q=80&w=1080)
 
@@ -123,44 +130,43 @@ Check your exact Medicare or insurance terms and ask the clinic what documentati
 
 ### What does physical therapy cost in Mexico City?
 
-One Mexico City provider, CFMAM, lists MXN 550 for physiotherapy or physical habilitation. The listing does not establish session duration, assessment inclusion, or possible additional charges, so it is not a citywide average. (Source: [CFMAM](https://www.cfmam.com.mx/en/service-page/fisioterapia-o-habilitaci%C3%B3n-f%C3%ADsica-1))
+CFMAM lists 550 Mexican pesos, about $28, for a 1-hour physical therapy session in Coyoacán Centro. The listing does not say whether an initial assessment is included, so ask for a written quote. This is one clinic, not a citywide rate. ([cfmam.com.mx](https://www.cfmam.com.mx/en/service-page/fisioterapia-o-habilitaci%C3%B3n-f%C3%ADsica-1))
 
 ### What does a Lisbon physical therapy session cost?
 
-Lisboa Physio lists a 60-minute session at €50, approximately $53.45 using the ECB’s December 22, 2026 reference rate. Confirm that the rate applies to your appointment type and ask about documentation if you plan to seek insurance reimbursement. (Source: [Lisboa Physio](https://lisboaphysio.com/))
+Lisboa Physio lists a 50-euro price, about $53 at the European Central Bank's December 28, 2026 rate, for a 60-minute session. The clinic says it has no insurance agreements, so you pay and claim on your own. Confirm the rate applies to a first visit. ([lisboaphysio.com](https://lisboaphysio.com/))
 
 ### What does a Bogotá physical therapy session cost?
 
-Clínica Eusalud lists COP 42,000 for an individual session including an initial assessment, while Deportólogo Bogotá lists COP 85,000 for a session. These are provider listings rather than a typical Bogotá rate, and the available material does not support a qualifying official U.S.-dollar conversion for the comparison. (Sources: [Clínica Eusalud](https://clinicaeusalud.com.co/rehabilitacion-y-terapia-fisica/) and [Deportólogo Bogotá](https://www.deportologobogota.com/sesion-fisioterapia))
+Clínica Eusalud lists a 42,000-peso price, about $12, for an individual session with the initial assessment, and a 350,000-peso price, about $103, for ten sessions. Deportólogo Bogotá lists about $25. Eusalud's price excludes specialist visits, X-rays and braces. ([clinicaeusalud.com.co](https://clinicaeusalud.com.co/rehabilitacion-y-terapia-fisica/))
 
-### Do these prices mean Medicare or U.S. insurance will pay?
+### Will Medicare pay for physical therapy abroad?
 
-Clinic price pages do not determine Medicare payment, private-insurance reimbursement, or local public-system eligibility. Check the applicable Medicare rules and your own policy before arranging planned care abroad. (Sources: [Lisboa Physio](https://lisboaphysio.com/) and [Clínica Eusalud](https://clinicaeusalud.com.co/rehabilitacion-y-terapia-fisica/))
+Generally no. Medicare says it usually does not cover health care outside the U.S., apart from rare hospital exceptions. At home, Part B covers outpatient therapy after the $283 deductible in 2026, then you pay 20% of the approved amount. ([medicare.gov](https://www.medicare.gov/coverage/travel-outside-the-u.s.))
 
-### Are the three price examples directly comparable?
+### How do these prices compare with the U.S.?
 
-Not fully. The listings differ in stated session length, assessment inclusion, package options, and visible price dates. Request matching written quotes that describe the same kind of appointment before comparing costs. (Sources: [CFMAM](https://www.cfmam.com.mx/en/service-page/fisioterapia-o-habilitaci%C3%B3n-f%C3%ADsica-1), [Lisboa Physio](https://lisboaphysio.com/), and [Clínica Eusalud](https://clinicaeusalud.com.co/rehabilitacion-y-terapia-fisica/))
+A Yale study of 1,666 U.S. hospitals found median commercial rates of $151 to $215 for physical therapy evaluation services. That is a negotiated hospital rate, not a cash price, so it is a rough guide only. Ask any U.S. provider for its self-pay price before comparing. ([news.yale.edu](https://news.yale.edu/2026/03/05/cost-physical-therapy-varies-widely-state-state))
 
-## Check Today’s Information Before You Decide
+## Check Today's Information Before You Decide
 
-- [Clínica Eusalud](https://clinicaeusalud.com.co/rehabilitacion-y-terapia-fisica/)
-- [Lisboa Physio](https://lisboaphysio.com/)
-- [Banco de México exchange-rate reference page](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp)
-- [European Central Bank euro reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html)
-- [U.S. Department of State Colombia Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/colombia.html)
-- [U.S. Department of State Mexico Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html)
+- [U.S. State Department: Portugal Travel Advisory](https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.prt.html)
+- [U.S. State Department: Mexico Travel Advisory](https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mex.html)
+- [U.S. State Department: Colombia Travel Advisory](https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.col.html)
+- [Medicare.gov: Medicare costs](https://www.medicare.gov/basics/costs/medicare-costs)
 
 ## Sources & Verification
 
-- [Clínica Eusalud, “Fisioterapia en Bogotá: Precios, Citas Particulares y Paquetes”](https://clinicaeusalud.com.co/rehabilitacion-y-terapia-fisica/) — Bogotá provider’s COP 42,000 individual-session listing, COP 350,000 package listing, and stated service exclusions.
-- [Lisboa Physio](https://lisboaphysio.com/) — Lisbon clinic’s listed €50, 60-minute session and no-convention statement.
-- [CFMAM](https://www.cfmam.com.mx/en/service-page/fisioterapia-o-habilitaci%C3%B3n-f%C3%ADsica-1) — Mexico City provider’s MXN 550 physiotherapy or physical-habilitation listing.
-- [Deportólogo Bogotá](https://www.deportologobogota.com/sesion-fisioterapia) — Bogotá provider’s COP 85,000 physiotherapy-session listing.
-- [Banco de México, SIE Mercado cambiario](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp) — official Mexican peso reference observations.
-- [European Central Bank, Euro foreign exchange reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html) — official euro-to-U.S.-dollar reference rate used for the Lisbon example.
-- [U.S. Department of State, Portugal Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/destination.prt.html) — travel guidance to review before arranging care in Portugal.
+- [CFMAM: Fisioterapia o habilitación física](https://www.cfmam.com.mx/en/service-page/fisioterapia-o-habilitaci%C3%B3n-f%C3%ADsica-1) — Mexico City listing of 550 Mexican pesos for 1 hour.
+- [Lisboa Physio](https://lisboaphysio.com/) — Lisbon listing of 50 euros for 60 minutes; no insurance conventions.
+- [Clínica Eusalud: Fisioterapia en Bogotá](https://clinicaeusalud.com.co/rehabilitacion-y-terapia-fisica/) — 42,000 and 350,000 Colombian peso listings, inclusions and exclusions, clinic sites.
+- [Deportólogo Bogotá: Sesión de fisioterapia](https://www.deportologobogota.com/sesion-fisioterapia) — 85,000 Colombian pesos per session.
+- [European Central Bank: euro reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html) — December 28, 2026 rates for the euro and Mexican peso.
+- [Colombia official exchange rate (TRM), datos.gov.co](https://www.datos.gov.co/resource/32sa-8pi3.json) — 3,406.91 pesos per dollar for December 29, 2026.
+- [Yale News: cost of physical therapy varies widely](https://news.yale.edu/2026/03/05/cost-physical-therapy-varies-widely-state-state) — U.S. hospital median evaluation rates of $151 to $215.
+- [Medicare.gov: Physical therapy services](https://www.medicare.gov/coverage/physical-therapy-services) — Part B 20% coinsurance after the deductible.
 
-Information checked: December 28, 2026
+Information checked: December 29, 2026
 
 ## Related Golden Horizons Guides
 
@@ -177,4 +183,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY HEALTHCARE**
 
-These listings are useful first calls, not a three-country price ranking. Lisbon provides the clearest published appointment-length example, while the Mexico City and Bogotá listings show why written details matter. This fits a retiree who is comfortable arranging care carefully, one provider at a time. Before you book, ask the question that can spare you the most trouble: “What, exactly, is included in this appointment?”
+Published clinic prices run about $12 to $25 in Bogotá, $28 in Mexico City and $53 in Lisbon. They are useful first calls, not a ranking. If you have Medicare, price a home course first, because Medicare usually pays nothing abroad. Then get one written quote from each clinic and ask what, exactly, the appointment includes.
