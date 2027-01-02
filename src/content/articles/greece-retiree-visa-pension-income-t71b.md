@@ -12,7 +12,7 @@ featured: false
 
 **Golden Horizons Status:** 🟡 WORTH TESTING — VERIFY COSTS
 
-> **THE SHORT ANSWER:** Greece offers Americans a Financially Independent Person residency route, rather than a general “retirement visa.” Under [Joint Ministerial Decision 225679/2024](https://diavgeia.gov.gr/opendata/decisions/%CE%957%CE%94%CE%A0%CE%97-%CE%A632/document#page=191), Greece requires stable resources of $3,790 (€3,500) monthly for a single applicant, plus increases for dependents. Applicants need a national D visa, proof of lawful resources, and private health insurance. The residency route is clear; local living costs depend heavily on the city, neighborhood, housing, and insurance quote.
+> **THE SHORT ANSWER:** Greece offers Americans a Financially Independent Person (FIP) residence permit, not a general retirement visa. The Joint Ministerial Decision requires stable income of about $3,780 a month for a single applicant, plus 20% for a spouse and 15% for each child. A couple needs about $4,536. The catch is that the permit gives no right to work in Greece, and you still need private health insurance and a national D visa before you travel.
 
 ## Retirement Snapshot
 
@@ -36,13 +36,13 @@ The overlooked detail is that Greece’s Golden Visa and its Financially Indepen
 
 Article 163(8) of Law 5038/2023 provides the FIP route for third-country nationals who can support themselves without working in Greece. The route begins with a national D visa and continues with an application for the residence permit after arrival. The permit is renewable for three years, but it does not provide work authorization for the main permit holder or family members.
 
-Under [Joint Ministerial Decision 225679/2024](https://diavgeia.gov.gr/opendata/decisions/%CE%957%CE%94%CE%A0%CE%97-%CE%A632/document#page=191), Greece requires stable resources of €3,500 monthly for the main applicant. The amount rises by 20% for a spouse and 15% for each child.
+Under Joint Ministerial Decision 225679/2024 (Government Gazette B' 5223/17.09.2024), the main applicant needs a personal, stable, regular income of about $3,780 a month, converted from the euro amount in the decision. The amount rises by 20% for a spouse and 15% for each child ([official decision text](https://migration.gov.gr/wp-content/uploads/2024/10/3_%CE%9A%CE%A5%CE%91-%CE%95%CF%80%CE%B1%CF%81%CE%BA%CF%8E%CE%BD-%CF%80%CF%8C%CF%81%CF%89%CE%BD.pdf)).
 
-Here is the household math using the December 6, 2026 exchange rate of $1 = €0.923851:
+These dollar figures use the European Central Bank's December 4, 2026 reference rate. The household math:
 
-- **Single applicant:** $3,790 (€3,500) monthly  
-- **Couple:** $4,550 (€4,200) monthly  
-- **Couple with one child:** $5,110 (€4,725) monthly  
+- **Single applicant:** about $3,780 a month
+- **Couple:** about $4,536 a month
+- **Couple with one child:** about $5,103 a month
 
 A household living on typical Social Security income alone is unlikely to qualify unless its documented monthly benefit reaches the applicable household threshold.
 
@@ -66,22 +66,6 @@ The FIP threshold is a residency requirement, not a ready-made retirement budget
 
 That distinction matters. Athens and Attica can have sharply different long-term housing quotes by area, while utilities can change with apartment size and season. A furnished exploratory stay is also not equivalent to a long-term lease. Use dated, neighborhood-specific quotes rather than treating a short stay or a nationwide average as a retirement budget.
 
-## A Residency Budget Test
-
-**Headline budget:** No single monthly living budget is supported for all of Greece  
-**1-bedroom long-term rent:** Obtain dated long-term quotes for the chosen city and neighborhood  
-**Groceries / basic food:** Obtain a current local basket estimate  
-**Utilities + internet:** Obtain quotes reflecting the apartment size and season  
-**Local transportation:** Confirm current fares or passes in the intended city  
-**Dining / everyday extras:** Set a personal allowance after reviewing current local prices  
-**Estimated core monthly spend:** Cannot be calculated without dated local cost quotes  
-**Remaining buffer versus the single-applicant threshold:** Cannot be calculated because the threshold is a residency-resource test, not a living-cost allowance  
-**Income requirement:** Greece requires the applicable FIP monthly resource threshold for the household  
-**Evidence confidence:** MODERATE  
-**GH Budget Read:** VARIABLE — PRICE YOUR LOCATION  
-
-The major unpriced items are long-term rent, private health insurance, groceries, utilities, local transportation, travel to the United States, taxes, and residency-related costs. Any money left after a housing estimate would remain unallocated until those expenses are priced.
-
 ## Practical Comparison
 
 ### FIP route versus Golden Visa
@@ -93,7 +77,7 @@ Confirm that your intended route is Financially Independent Person residency und
 
 ### Income requirement
 **What the evidence says:**  
-Greece requires the base FIP resource amount under Joint Ministerial Decision 225679/2024, with a 20% increase for a spouse and a 15% increase for each child.
+Greece requires about $3,780 a month for the main applicant under Joint Ministerial Decision 225679/2024, with a 20% increase for a spouse and 15% for each child.
 
 **What to check next:**  
 Ask the Greek mission handling your D-visa application which income records, bank statements, and translations it requires.
@@ -150,37 +134,40 @@ Review current U.S. State Department guidance before booking a scouting visit or
 
 ### Is there a Greece retirement visa for Americans?
 
-Greece’s retiree-oriented route is the Financially Independent Person residence permit, rather than a broadly named retirement visa. It is tied to Article 163(8) of Law 5038/2023 and involves a national D visa followed by a residence-permit application. [TaxLaw: Financially Independent Person residence permit](https://www.taxlaw.gr/en/special-topics/issuance-of-residence-permit-to-financially-independent-persons-3/) explains the FIP framework.
+No. Greece's route for retirees is the FIP residence permit under Article 163(8) of Law 5038/2023, which starts with a national D visa and gives a permit valid for 3 years and renewable ([taxlaw.gr](https://www.taxlaw.gr/en/special-topics/issuance-of-residence-permit-to-financially-independent-persons-3/))
 
-### What monthly income is required for Greece’s FIP permit?
+### What monthly income is required for Greece's FIP permit?
 
-Under Joint Ministerial Decision 225679/2024, Greece requires $3,790 (€3,500) monthly in stable resources for the main applicant, with a 20% increase for a spouse and 15% for each child. Confirm the current figure and acceptable form of proof with the authority handling your application. [Joint Ministerial Decision documentation](https://diavgeia.gov.gr/opendata/decisions/%CE%957%CE%94%CE%A0%CE%97-%CE%A632/document#page=191) provides the current resource-threshold context.
+The main applicant needs about $3,780 a month, with 20% more for a spouse and 15% more for each child ([migration.gov.gr](https://migration.gov.gr/wp-content/uploads/2024/10/3_%CE%9A%CE%A5%CE%91-%CE%95%CF%80%CE%B1%CF%81%CE%BA%CF%8E%CE%BD-%CF%80%CF%8C%CF%81%CF%89%CE%BD.pdf))
 
 ### Can pension income count toward the FIP requirement?
 
-Foreign pension income can be used as part of the proof of sufficient lawful resources, alongside bank statements or other qualifying resources. The applicant still needs to meet the applicable household threshold and submit the documents requested for the D-visa and permit process. [Attica regional documents](https://apdattikis.gov.gr/en/documents/) provides regional residency guidance.
+Yes. The Attica decentralized administration lists a pension from abroad or a bank account statement as proof of means, and you still need to meet the roughly $3,780 monthly threshold ([apdattikis.gov.gr](https://apdattikis.gov.gr/en/documents/))
 
-### Can an FIP permit holder work in Greece?
+### Is Greece safe for older visitors?
 
-No. The FIP route is intended for people supported by independent resources, and it does not provide employment rights in Greece for the main permit holder or accompanying family members. This is a central trade-off for retirees who may want occasional local employment after moving. [TaxLaw: Financially Independent Person residence permit](https://www.taxlaw.gr/en/special-topics/issuance-of-residence-permit-to-financially-independent-persons-3/) discusses the permit’s non-employment condition.
+The U.S. State Department rates Greece Level 1, Exercise Normal Precautions, in an advisory dated October 22, 2025, and notes that petty crime is common in tourist areas ([cadataapi.state.gov](https://cadataapi.state.gov/api/TravelAdvisories))
 
-## Check Today’s Information Before You Decide
+### What exchange rate do these dollar figures use?
 
-- [Greek Ministry of Migration and Asylum: Golden Visa and residency information](https://migration.gov.gr/en/golden-visa/)
-- [TaxLaw: Financially Independent Person residence permit](https://www.taxlaw.gr/en/special-topics/issuance-of-residence-permit-to-financially-independent-persons-3/)
-- [Attica regional residency documents](https://apdattikis.gov.gr/en/documents/)
-- [Joint Ministerial Decision documentation](https://diavgeia.gov.gr/opendata/decisions/%CE%957%CE%94%CE%A0%CE%97-%CE%A632/document#page=191)
+They use the European Central Bank reference rate from December 4, 2026, and the single-applicant threshold works out to about $3,780 ([ecb.europa.eu](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml))
+
+## Check Today's Information Before You Decide
+
+- Ask the Greek mission for your area for its current D-visa document list and the current income threshold.
+- Check the U.S. State Department advisory for Greece before you travel.
+- Request a private health insurance quote that meets the residence-permit rules.
+- Price long-term rent in your chosen city with 3 dated quotes.
 
 ## Sources & Verification
 
-- [Greek Ministry of Migration and Asylum: Golden Visa and residency information](https://migration.gov.gr/en/golden-visa/) — Greek residency pathways and related entry-and-permit information.
-- [TaxLaw: Financially Independent Person residence permit](https://www.taxlaw.gr/en/special-topics/issuance-of-residence-permit-to-financially-independent-persons-3/) — Article 163(8), the FIP permit, financial-resources requirement, renewals, and employment restrictions.
-- [Attica regional residency documents](https://apdattikis.gov.gr/en/documents/) — regional guidance on financially independent persons and residency documentation.
-- [Joint Ministerial Decision documentation](https://diavgeia.gov.gr/opendata/decisions/%CE%957%CE%94%CE%A0%CE%97-%CE%A632/document#page=191) — current FIP resource-threshold context and dependent increases.
+- [Official decision 225679/2024, Greek Ministry of Migration and Asylum](https://migration.gov.gr/wp-content/uploads/2024/10/3_%CE%9A%CE%A5%CE%91-%CE%95%CF%80%CE%B1%CF%81%CE%BA%CF%8E%CE%BD-%CF%80%CF%8C%CF%81%CF%89%CE%BD.pdf) — single-applicant threshold, 20% spouse and 15% child increases.
+- [TaxLaw, FIP residence permit](https://www.taxlaw.gr/en/special-topics/issuance-of-residence-permit-to-financially-independent-persons-3/) — Article 163(8), 3-year validity, private health insurance, no access to the labor market.
+- [Attica Decentralized Administration, documents](https://apdattikis.gov.gr/en/documents/) — documents and proof of means, such as a pension from abroad. The page also shows an older, lower monthly figure that conflicts with the 2024 decision, so we used the decision.
+- [European Central Bank daily reference rates](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml) — euro-to-dollar reference rate used for conversions.
+- [U.S. State Department travel advisory feed](https://cadataapi.state.gov/api/TravelAdvisories) — Greece Level 1, October 22, 2025.
 
-Currency conversion uses the exchange rate supplied for December 6, 2026: $1 = €0.923851.
-
-Information checked: December 6, 2026
+Information checked: December 7, 2026
 
 ## Related Golden Horizons Guides
 
@@ -197,4 +184,4 @@ Golden Horizons helps Americans approaching retirement or already retired explor
 
 **Golden Horizons Verdict: 🟡 WORTH TESTING — VERIFY COSTS**
 
-Greece’s FIP route gives pension-backed Americans a genuine residency path with a defined financial bar: $3,790 (€3,500) monthly for one applicant, before dependent increases. The larger question is whether your chosen Greek location works after rent, insurance, taxes, and daily expenses are priced. Confirm the documents first, then test the numbers in the neighborhood where you would actually live.
+Greece’s FIP route gives pension-backed Americans a genuine residency path with a defined financial bar: about $3,780 a month for one applicant, before dependent increases. The larger question is whether your chosen Greek location works after rent, insurance, taxes, and daily expenses are priced. Confirm the documents first, then test the numbers in the neighborhood where you would actually live.
